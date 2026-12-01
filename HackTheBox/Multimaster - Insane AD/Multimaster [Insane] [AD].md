@@ -94,3 +94,8 @@ Network Distance: 2 hops
 Service Info: Host: MULTIMASTER; OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
 
+# SMB (445)
+Null auth is enabled, but i cannot use it to enumerate
+
+Guest account is disabled!
+
