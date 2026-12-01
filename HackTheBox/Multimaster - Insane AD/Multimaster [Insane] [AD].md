@@ -99,3 +99,9 @@ Null auth is enabled, but i cannot use it to enumerate
 
 Guest account is disabled!
 
+# HTTP (80)
+
+It looks like the main functionality is a colleague finder
+
+If i send `a` through the proxy i see a request through an API
+
