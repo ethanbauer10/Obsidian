@@ -105,3 +105,7 @@ It looks like the main functionality is a colleague finder
 
 If i send `a` through the proxy i see a request through an API
 
+![](Pasted%20image%2020261201183751.png)
+
+Its using an API to query for users
+
