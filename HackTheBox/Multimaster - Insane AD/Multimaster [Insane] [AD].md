@@ -1,1 +1,1 @@
-ls -al
+# Host file setup
