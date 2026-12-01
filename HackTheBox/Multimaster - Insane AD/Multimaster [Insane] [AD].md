@@ -111,4 +111,7 @@ Its using an API to query for users
 
 # SQL injection
 
-Ill take this request and put it in repeater 
+Ill take this request and put it in repeater and play with it further
+
+It looks to be vulnerable to SQL injection `'` returns a 403 but URL encoding looks to be a valid query
+
