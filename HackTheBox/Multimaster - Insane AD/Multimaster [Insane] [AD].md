@@ -109,3 +109,6 @@ If i send `a` through the proxy i see a request through an API
 
 Its using an API to query for users
 
+# SQL injection
+
+Ill take this request and put it in repeater 
