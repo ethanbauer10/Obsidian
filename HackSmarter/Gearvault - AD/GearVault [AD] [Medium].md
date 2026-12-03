@@ -60,5 +60,7 @@ Navigating to the IP shows me the domain name
 
 There is a few different html pages here, also another subdomain `shop.gearvault.local`
 
+Also going to `http://gearvault.local` redirects to `www`
+
 
 
