@@ -11,4 +11,41 @@ The client has provided you with VPN access to their network, but no credentials
 
 # Enumeration
 
-The lab page g
+The lab page gives me the open ports for both hosts
+
+## Web server
+```python
+PORT     STATE SERVICE
+80/tcp   open  http
+3389/tcp open  ssl/ms-wbt-server
+```
+
+## DC
+```python
+PORT      STATE SERVICE
+53/tcp    open  domain
+88/tcp    open  kerberos-sec
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn 
+389/tcp   open  ldap
+445/tcp   open  microsoft-ds
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http
+636/tcp   open  tcpwrapped
+3268/tcp  open  ldap
+3269/tcp  open  tcpwrapped
+3389/tcp  open  ssl/ms-wbt-server
+5985/tcp  open  http
+9389/tcp  open  mc-nmf
+49664/tcp open  msrpc
+49666/tcp open  msrpc
+49671/tcp open  msrpc
+49674/tcp open  msrpc
+49675/tcp open  msrpc
+49676/tcp open  ncacn_http
+49699/tcp open  msrpc
+49711/tcp open  msrpc
+49714/tcp open  msrpc
+```
+
+From the lab description it tells me to start from th
