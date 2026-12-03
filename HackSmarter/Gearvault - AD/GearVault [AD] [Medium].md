@@ -293,7 +293,6 @@ Since i cannot execute commands directly using `UNION SELECT` ill create a proce
 
 ![](Pasted%20image%2020261203193547.png)
 
-
 Ill then execute it
 
 ```python
