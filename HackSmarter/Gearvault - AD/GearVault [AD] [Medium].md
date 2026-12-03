@@ -56,5 +56,9 @@ From the lab description it tells me to start from the webserver and then move l
 
 Navigating to the IP shows me the domain name
 
+![](Pasted%20image%2020261203173104.png)
+
+There is a few different html pages here, also another subdomain `shop.gearvault.local`
+
 
 
