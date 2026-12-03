@@ -75,5 +75,9 @@ daniel fischer
 
 I have run these names through username anarchy to generate some potential users, after attempting to validate them with kerbrute none of them are valid on the domain
 
+![](Pasted%20image%2020261203174638.png)
+
+Looking at the contact page i find an interesting bit of info `b.brown` is a web admin!
+
 
 
