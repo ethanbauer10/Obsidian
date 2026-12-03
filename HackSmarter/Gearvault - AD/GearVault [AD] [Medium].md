@@ -231,5 +231,5 @@ xp_cmdshell extended procedure does not seem to be available. Do you want sqlmap
 
 As seen here i cannot exploit `xp_cmdshell` to get RCE
 
-
+At this point ill need to switch to manual exploitation since this is as far as mssql goes
 
