@@ -279,4 +279,6 @@ This shows me i am `TRUSTWORTHY` on both `GearVaultShop` and `msdb`
 
 Ill then check the roles and get the owner of those databases i am trustworthy on
 
-Both are owner
+Both are owned by `sa` which is good news, this means this is a vector to get RCE
+
+
