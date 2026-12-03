@@ -194,5 +194,7 @@ I can then dump the customers table
 
 This is the same hash value, so ill attempt to crack it!
 
+I dont think this hash will be helpful anyways since this is from a customers table
+
 
 
