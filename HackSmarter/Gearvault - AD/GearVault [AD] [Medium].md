@@ -52,5 +52,9 @@ From the lab description it tells me to start from the webserver and then move l
 
 # HTTP (80) (Web)
 
+![](Pasted%20image%2020261203172720.png)
+
+Navigating to the IP shows me the domain name
+
 
 
