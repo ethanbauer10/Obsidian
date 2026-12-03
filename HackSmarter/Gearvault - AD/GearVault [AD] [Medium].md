@@ -111,5 +111,7 @@ This page has much more functionality
 
 The categories are being passed into a URL parameter
 
+![](Pasted%20image%2020261203175822.png)
 
+It may be 
 
