@@ -89,5 +89,13 @@ This is a valid domain user, i can tell from the kerberos error
 
 This also gives me a username format
 
+```python
+❯❯❯ nxc smb dc01.gearvault.local -u a.carter -p '' -k
+SMB         dc01.gearvault.local 445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:gearvault.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB         dc01.gearvault.local 445    DC01             [-] gearvault.local\a.carter: KDC_ERR_PREAUTH_FAILED
+```
 
+The other name mentioned is also a valid user!
+
+However there isnt actually contact functionality on
 
