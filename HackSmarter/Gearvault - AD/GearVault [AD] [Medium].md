@@ -62,5 +62,11 @@ There is a few different html pages here, also another subdomain `shop.gearvault
 
 Also going to `http://gearvault.local` redirects to `www`
 
+![](Pasted%20image%2020261203173539.png)
 
+The team page could hold some potential users
+
+```python
+markus
+```
 
