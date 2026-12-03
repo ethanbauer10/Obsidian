@@ -229,5 +229,7 @@ xp_cmdshell extended procedure does not seem to be available. Do you want sqlmap
 [*] ending @ 18:14:25 /2026-12-03/
 ```
 
-As seen here i cannot 
+As seen here i cannot exploit `xp_cmdshell` to get RCE
+
+
 
