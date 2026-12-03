@@ -48,4 +48,9 @@ PORT      STATE SERVICE
 49714/tcp open  msrpc
 ```
 
-From the lab description it tells me to start from th
+From the lab description it tells me to start from the webserver and then move laterally to the DC
+
+# HTTP (80) (Web)
+
+
+
