@@ -7,3 +7,5 @@ Your team learned through social engineering that admins log directly into the D
 
 Your task is to start from the web shop and assess whether an attacker can gain a foothold... move laterally through the network... and eventually escalate privileges to Domain Admin.
 
+The client has provided you with VPN access to their network, but no credentials.
+
