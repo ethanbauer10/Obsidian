@@ -249,4 +249,8 @@ As seen here i can use column 2 to run some queries to enumerate further
 
 https://hacktricks.wiki/en/network-services-pentesting/pentesting-mssql-microsoft-sql-server/index.html
 
+![](Pasted%20image%2020261203183444.png)
+
+As seen here i am running as `shop_svc`
+
 
