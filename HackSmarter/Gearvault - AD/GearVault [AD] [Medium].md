@@ -99,5 +99,11 @@ The other name mentioned is also a valid user!
 
 However there isnt actually contact functionality on this page
 
+At this point ill move into testing `shop` subdomain
+
+![](Pasted%20image%2020261203175055.png)
+
+This page has much more functionality
+
 
 
