@@ -9,3 +9,6 @@ Your task is to start from the web shop and assess whether an attacker can gain 
 
 The client has provided you with VPN access to their network, but no credentials.
 
+# Enumeration
+
+The lab page g
