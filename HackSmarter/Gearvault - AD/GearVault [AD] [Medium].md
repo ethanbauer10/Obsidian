@@ -243,4 +243,10 @@ From this command i can see what the page is actually pulling from, there is 6 c
 
 As seen here i can use the 6 columns to start to form a valid query
 
+![](Pasted%20image%2020261203183350.png)
+
+As seen here i can use column 2 to run some queries to enumerate further
+
+https://hacktricks.wiki/en/network-services-pentesting/pentesting-mssql-microsoft-sql-server/index.html
+
 
