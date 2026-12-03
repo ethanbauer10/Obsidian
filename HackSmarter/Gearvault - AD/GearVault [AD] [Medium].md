@@ -97,5 +97,7 @@ SMB         dc01.gearvault.local 445    DC01             [-] gearvault.local\a.c
 
 The other name mentioned is also a valid user!
 
-However there isnt actually contact functionality on
+However there isnt actually contact functionality on this page
+
+
 
