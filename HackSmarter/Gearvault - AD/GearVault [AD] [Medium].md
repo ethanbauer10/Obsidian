@@ -261,4 +261,6 @@ Going through hacktricks and trying a few things i see i am a db owner
 ' UNION SELECT '1',CAST(IS_ROLEMEMBER('db_owner') AS VARCHAR(10)),'3','4','5','6' -- -
 ```
 
+The next step is to figure out which DB i am ```` on
+
 
