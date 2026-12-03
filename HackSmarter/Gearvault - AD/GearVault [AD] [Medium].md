@@ -79,5 +79,15 @@ I have run these names through username anarchy to generate some potential users
 
 Looking at the contact page i find an interesting bit of info `b.brown` is a web admin!
 
+```python
+❯❯❯ nxc smb dc01.gearvault.local -u b.brown -p '' -k
+SMB         dc01.gearvault.local 445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:gearvault.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB         dc01.gearvault.local 445    DC01             [-] gearvault.local\b.brown: KDC_ERR_PREAUTH_FAILED
+```
+
+This is a valid domain user, i can tell from the kerberos error
+
+This also gives me a username format
+
 
 
