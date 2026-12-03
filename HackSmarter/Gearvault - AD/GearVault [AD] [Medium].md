@@ -105,5 +105,11 @@ At this point ill move into testing `shop` subdomain
 
 This page has much more functionality
 
+![](Pasted%20image%2020261203175329.png)
+
+![](Pasted%20image%2020261203175337.png)
+
+The categories are being passed into a URL parameter
+
 
 
