@@ -263,6 +263,12 @@ Going through hacktricks and trying a few things i see i am a db owner
 
 The next step is to figure out which DB i am `TRUSTWORTHY` on
 
+![](Pasted%20image%2020261203190832.png)
 
+The full output is cut off but i can use the source code
+
+![](Pasted%20image%2020261203190901.png)
+
+This shows me i am `TRUSTWORTHY` on both ``
 
 
