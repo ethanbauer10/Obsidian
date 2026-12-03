@@ -73,5 +73,7 @@ sofia keller
 daniel fischer
 ```
 
+I have run these names through username anarchy to generate some potential users, after attempting to validate them with kerbrute none of them are valid on the domain
+
 
 
