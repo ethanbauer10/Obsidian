@@ -233,5 +233,9 @@ As seen here i cannot exploit `xp_cmdshell` to get RCE
 
 At this point ill need to switch to manual exploitation since this is as far as mssql goes
 
+```python
+❯❯❯ sqlmap -r request.txt --level=4 --risk=3 --flush-session --dbs --batch -D GearVaultShop -T products --dump
+```
 
+From this command i can see what the page is actually pulling from, there is 6 columns in the DB and 
 
