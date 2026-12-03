@@ -67,6 +67,11 @@ Also going to `http://gearvault.local` redirects to `www`
 The team page could hold some potential users
 
 ```python
-markus
+markus brandt
+lena brandt
+sofia keller
+daniel fischer
 ```
+
+
 
