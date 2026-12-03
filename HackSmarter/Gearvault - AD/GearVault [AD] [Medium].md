@@ -192,5 +192,7 @@ Table: customers
 
 I can then dump the customers table
 
+This is the same hash value, so ill attempt to crack it!
+
 
 
