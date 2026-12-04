@@ -285,3 +285,13 @@ Both are owned by `sa` which is good news, this means this is a vector to get RC
 
 So to try and exploit this ill attempt to use stacked queries
 
+```python
+' ; WAITFOR DELAY '0:0:5' -- -
+```
+
+Running the query above gave me a five second delay confirming that stacked queries do work here, i can use this to get RCE and drop the need for union select statements
+
+
+
+
+
