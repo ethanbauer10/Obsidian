@@ -117,7 +117,7 @@ It may be vulnerable to SQLi
 
 Ill grab the request from my proxy and place it in a file
 
-# SQL injection
+# SQL injection -> RCE -> Reverse Shell
 
 ```python
 ❯❯❯ sqlmap -r request.txt --level=4 --risk=3 --flush-session --dbs --batch
@@ -344,3 +344,4 @@ Then using powershell and the absolute path ill send a bind shell
 
 I now have a shell as `nt service\mssqlserver`
 
+# Administrator on web w
