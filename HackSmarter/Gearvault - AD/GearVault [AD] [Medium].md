@@ -466,3 +466,5 @@ Then add that new user to the administrators group
 
 Then ill get a session through RDP and i can get the user flag stored on the administrators desktop
 
+![](Pasted%20image%2020261204201819.png)
+
