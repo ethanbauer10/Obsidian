@@ -350,3 +350,5 @@ I now have a shell as `nt service\mssqlserver`
 
 This user has SeImpersonate so i can use my a potato attack to get administrator on this server
 
+https://github.com/BeichenDream/GodPotato/releases
+
