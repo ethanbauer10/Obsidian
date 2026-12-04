@@ -344,4 +344,9 @@ Then using powershell and the absolute path ill send a bind shell
 
 I now have a shell as `nt service\mssqlserver`
 
-# Administrator on web w
+# Administrator on web server
+
+![](Pasted%20image%2020261204195628.png)
+
+This user has SeImpersonate so i can use my a potato attack to get administrator on this server
+
