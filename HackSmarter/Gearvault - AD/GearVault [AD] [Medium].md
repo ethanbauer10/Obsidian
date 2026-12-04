@@ -283,5 +283,5 @@ Ill then check the roles and get the owner of those databases i am trustworthy o
 
 Both are owned by `sa` which is good news, this means this is a vector to get RCE
 
-
+So to try and exploit this ill attempt to use stacked queries
 
