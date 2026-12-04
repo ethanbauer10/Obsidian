@@ -307,7 +307,12 @@ Now i will wrap the procedure creation in `EXEC` to set the `shop_svc` account t
 
 And now ill confirm it worked and as shown by the `1` i am now a sysadmin
 
+Now i can move on and enable `xp_cmdshell` and get RCE
 
+![](Pasted%20image%2020261204190911.png)
+
+```python
+```
 
 
 
