@@ -291,7 +291,11 @@ So to try and exploit this ill attempt to use stacked queries
 
 Running the query above gave me a five second delay confirming that stacked queries do work here, i can use this to get RCE and drop the union select statements
 
+![](Pasted%20image%2020261204190555.png)
 
+```python
+
+```
 
 
 
