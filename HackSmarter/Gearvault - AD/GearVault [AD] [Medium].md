@@ -462,6 +462,7 @@ PS C:\ProgramData>
 
 Then add that new user to the administrators group
 
-```python
+![](Pasted%20image%2020261204201712.png)
 
-```
+Then ill get a session through RDP and i can get the user flag stored on the administrators desktop
+
