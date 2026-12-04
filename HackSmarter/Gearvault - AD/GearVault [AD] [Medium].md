@@ -340,3 +340,7 @@ Ill then set a listener
 
 Then using powershell and the absolute path ill send a bind shell
 
+![](Pasted%20image%2020261204195428.png)
+
+I now have a shell as `nt service\mssqlserver`
+
