@@ -659,5 +659,7 @@ LDAP        10.0.0.4        389    DC01             Found 0 Enterprise CAs
 LDAP        10.0.0.4        389    DC01             Compressing output into /home/kali/.nxc/logs/DC01_10.0.0.4_2026-12-05_175714_bloodhound.zip
 ```
 
-Ill use nxc to get blood
+Ill use nxc to get bloodhound data
+
+
 
