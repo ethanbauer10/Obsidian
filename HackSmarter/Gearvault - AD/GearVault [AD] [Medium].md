@@ -661,5 +661,9 @@ LDAP        10.0.0.4        389    DC01             Compressing output into /hom
 
 Ill use nxc to get bloodhound data
 
+![](Pasted%20image%2020261205180213.png)
+
+`b.brown` has GenericAll on 5 different users, this means all can be compromised!
+
 
 
