@@ -528,5 +528,7 @@ PS C:\ProgramData>
 
 I now have a shell as SYSTEM
 
+Then ill just transfer mimikatz over 
+
 
 
