@@ -473,6 +473,14 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 As the user `ethan` i am a local admin so ill be able to dump LSA
 
 ```python
-
+❯❯❯ uploadserver 80                         
+File upload available at /upload
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 ```
+
+To do this ill use uploadserver 
+
+https://github.com/gentilkiwi/mimikatz
+
+
 
