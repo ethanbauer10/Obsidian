@@ -470,23 +470,5 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 
 # Dumping LSA using local admin
 
-As the user `ethan` i am a local admin so ill be able to dump LSA
-
-```python
-❯❯❯ uploadserver 80                         
-File upload available at /upload
-Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
-```
-
-To do this ill use uploadserver 
-
-https://github.com/gentilkiwi/mimikatz
-
-![](Pasted%20image%2020261205174209.png)
-
-Using my rdp session as `ethan` i can go to my IP and see the mimikatz install, ill download the exe
-
-Using uploadserver there is also an option to upload to my machine from the target
-
-
+To do this ill use code execution as NT authority
 
