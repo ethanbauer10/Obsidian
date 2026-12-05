@@ -468,3 +468,14 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 
 ![](Pasted%20image%2020261204201819.png)
 
+# Bloodhound enumeration
+
+At this point i can get sharphound uploaded
+
+```python
+❯❯❯ uploadserver 80         
+File upload available at /upload
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+```
+
+To do this ill use a pythons upload server this makes it easy to transfer sharphound and also download the 
