@@ -482,5 +482,7 @@ To do this ill use uploadserver
 
 https://github.com/gentilkiwi/mimikatz
 
+![](Pasted%20image%2020261205174209.png)
 
+Using my rdp session as `ethan` i can
 
