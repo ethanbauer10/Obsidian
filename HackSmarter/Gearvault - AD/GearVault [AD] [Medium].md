@@ -468,19 +468,11 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 
 ![](Pasted%20image%2020261204201819.png)
 
-# Bloodhound enumeration
+# Dumping LSA using local admin
 
-At this point i can get sharphound uploaded
+As the user `ethan` i am a local admin so ill be able to dump LSA
 
 ```python
-❯❯❯ uploadserver 80         
-File upload available at /upload
-Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+
 ```
-
-To do this ill use a pythons upload server this makes it easy to transfer sharphound and also download the bloodhound data
-
-![](Pasted%20image%2020261205173021.png)
-
-As seen here, going to my IP in the browser gives me the option to download and also upload
 
