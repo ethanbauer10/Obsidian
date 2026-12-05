@@ -718,6 +718,7 @@ Ill change both of their passwords
 # Access over WINRM as `m.kelly` 
 
 ```python
+
 evil-winrm-py PS C:\> dir
 
 
@@ -740,6 +741,10 @@ evil-winrm-py PS C:\>
 ```
 
 As mentioned in the lab description there is an `IT` directory however i cant access it
+
+`c.sanches` is an IT admin so maybe he can access this?
+
+
 
 
 
