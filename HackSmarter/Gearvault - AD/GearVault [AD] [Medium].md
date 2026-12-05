@@ -484,5 +484,9 @@ https://github.com/gentilkiwi/mimikatz
 
 ![](Pasted%20image%2020261205174209.png)
 
-Using my rdp session as `ethan` i can
+Using my rdp session as `ethan` i can go to my IP and see the mimikatz install, ill download the exe
+
+Using uploadserver there is also an option to upload to my machine from the target
+
+
 
