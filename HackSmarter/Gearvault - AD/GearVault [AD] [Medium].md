@@ -644,5 +644,20 @@ SMB         10.0.0.4        445    DC01             SYSVOL          READ        
 
 Just default read access on shares
 
+# Bloodhound enumeration
 
+```python
+❯❯❯ nxc ldap dc01.gearvault.local -u b.brown -p 'BrowN!!!2026' --dns-server 10.0.0.4 --bloodhound -c All
+LDAP        10.0.0.4        389    DC01             [*] Windows 11 / Server 2025 Build 26100 (name:DC01) (domain:gearvault.local) (signing:None) (channel binding:No TLS cert) 
+LDAP        10.0.0.4        389    DC01             [+] gearvault.local\b.brown:BrowN!!!2026 
+LDAP        10.0.0.4        389    DC01             Resolved collection methods: acl, adcs, container, dcom, group, localadmin, loggedon, objectprops, psremote, rdp, session, trusts
+LDAP        10.0.0.4        389    DC01             Excluded collection methods: 
+LDAP        10.0.0.4        389    DC01             Bloodhound data collection completed in 0M 22S
+LDAP        10.0.0.4        389    DC01             Collecting ADCS data (CertiHound)...
+LDAP        10.0.0.4        389    DC01             Found 0 certificate templates
+LDAP        10.0.0.4        389    DC01             Found 0 Enterprise CAs
+LDAP        10.0.0.4        389    DC01             Compressing output into /home/kali/.nxc/logs/DC01_10.0.0.4_2026-12-05_175714_bloodhound.zip
+```
+
+Ill use nxc to get blood
 
