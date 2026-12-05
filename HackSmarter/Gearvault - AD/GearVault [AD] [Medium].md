@@ -755,7 +755,15 @@ As mentioned in the lab description there is an `IT` directory however i cant ac
 
 `c.sanches` is an IT admin so maybe he can access this?
 
+# Reverse shell as `c.sanches`
 
+So the plan is to use runascs to get a reverse shell as `c.sanches` from my evilwinrm session as `m.kelly`
+
+https://github.com/antonioCoco/RunasCs
+
+```python
+
+```
 
 
 
