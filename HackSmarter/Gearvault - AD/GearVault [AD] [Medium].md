@@ -682,6 +682,23 @@ distinguishedName: CN=IT-Admins,CN=Users,DC=gearvault,DC=local
 objectSid: S-1-5-21-3200346375-2594283208-3089663343-1112
 sAMAccountName: IT-Admins
 
+❯❯❯ bloodyAD --host dc01.gearvault.local -d gearvault.local -u b.brown -p 'BrowN!!!2026' get membership 'm.kelly'
 
+distinguishedName: CN=Users,CN=Builtin,DC=gearvault,DC=local
+objectSid: S-1-5-32-545
+sAMAccountName: Users
+
+distinguishedName: CN=Remote Management Users,CN=Builtin,DC=gearvault,DC=local
+objectSid: S-1-5-32-580
+sAMAccountName: Remote Management Users
+
+distinguishedName: CN=Domain Users,CN=Users,DC=gearvault,DC=local
+objectSid: S-1-5-21-3200346375-2594283208-3089663343-513
+sAMAccountName: Domain Users
 ```
+
+`m.kelly` and `c.sanches` are interesting, they dont have outbound but they are part of some interesting groups
+
+One is in remote management which means i can WINRM and the other is in `IT-ADMINS`
+
 
