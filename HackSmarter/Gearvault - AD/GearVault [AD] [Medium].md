@@ -715,6 +715,32 @@ Ill change both of their passwords
 
 > This should never be done in a real engagement without EXPLICIT CLIENT PERMISSION
 
+# Access over WINRM as `m.kelly` 
+
+```python
+evil-winrm-py PS C:\> dir
+
+
+    Directory: C:\
+
+
+Mode                 LastWriteTime         Length Name                                                                  
+----                 -------------         ------ ----                                                                  
+d-----        10/18/2026   9:02 AM                Backups                                                               
+d-----         3/12/2025  11:02 AM                inetpub                                                               
+d-----        10/18/2026   9:02 AM                IT                                                                    
+d-----          4/1/2024   7:02 AM                PerfLogs                                                              
+d-r---         10/9/2026   4:13 PM                Program Files                                                         
+d-r---          4/1/2024   8:16 AM                Program Files (x86)                                                   
+d-r---        10/17/2026   1:13 PM                Users                                                                 
+d-----         12/4/2026   6:59 PM                Windows                                                               
+
+
+evil-winrm-py PS C:\>
+```
+
+As mentioned in the lab description there is an `IT` directory however i cant access it
+
 
 
 
