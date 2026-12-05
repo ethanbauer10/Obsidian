@@ -473,6 +473,13 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 To do this ill use code execution as SYSTEM, so ill get a rev shell as SYSTEM using the netcat install on there already
 
 ```python
+❯❯❯ rlwrap nc -lnvp 1338           
+listening on [any] 1338 ...
+```
+
+So to start ill open another listener
+
+```python
 
 ```
 
