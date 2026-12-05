@@ -592,6 +592,8 @@ PS C:\ProgramData>
 Ill then dump LSA
 
 ```python
-
+BrowN!!!2026
 ```
+
+There is a user `b.brown` on the webserver, if this is stored in memory this password will be for that
 
