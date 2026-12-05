@@ -478,4 +478,5 @@ File upload available at /upload
 Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 ```
 
-To do this ill use a pythons upload server this makes it easy to transfer sharphound and also download the 
+To do this ill use a pythons upload server this makes it easy to transfer sharphound and also download the bloodhound data
+
