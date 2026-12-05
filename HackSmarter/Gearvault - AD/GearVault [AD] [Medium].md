@@ -699,6 +699,8 @@ sAMAccountName: Domain Users
 
 `m.kelly` and `c.sanches` are interesting, they dont have outbound but they are part of some interesting groups
 
-One is in remote management which means i can WINRM and the other is in `IT-ADMINS`
+One is in remote management which means i can WINRM and the other is in `IT-ADMINS` which i am not yet sure of what that means
+
+
 
 
