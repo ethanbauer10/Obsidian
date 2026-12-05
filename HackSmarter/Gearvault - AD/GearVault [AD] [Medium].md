@@ -470,5 +470,9 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 
 # Dumping LSA using local admin
 
-To do this ill use code execution as NT authority
+To do this ill use code execution as SYSTEM, so ill get a rev shell as SYSTEM using the netcat install on there already
+
+```python
+
+```
 
