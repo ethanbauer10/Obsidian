@@ -701,6 +701,10 @@ sAMAccountName: Domain Users
 
 One is in remote management which means i can WINRM and the other is in `IT-ADMINS` which i am not yet sure of what that means
 
+# Compromising `c.sanches` and `m.kelly`
 
+```python
+
+```
 
 
