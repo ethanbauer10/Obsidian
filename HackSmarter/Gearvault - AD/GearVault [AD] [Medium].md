@@ -886,5 +886,18 @@ There is an interesting file in the IT logs
 
 So it looks like this is a scheduled task which is running nightly as shown in the lab desciption. Its enabling the `svc-backup` account (which is currently disabled) then running a backup of NTDS and saving it in `C:\Backups` which `c.sanches` and `m.kelly` dont have access to, i would guess only the `svc-backup` user has access 
 
+What doe
+
+1. It runs as Administrator on a domain controller and temporarily enables a service account, `svc-backup`.
+2. It uses `ntdsutil` in IFM mode (Install From Media) to take a VSS snapshot of the C: drive. From that snapshot it copies:
+    
+    - `ntds.dit`, the Active Directory database, which holds every domain account's password hash.
+    - The `SYSTEM` registry hive, which contains the boot key needed to decrypt `ntds.dit`.
+    - The `SECURITY` hive.
+    
+    All of it is staged in `C:\Backups\SystemState\IFM`.
+    
+3. It then tries to authenticate to `\\SHOP-WEB01\Backup$` as `svc-backup` and robocopy the staged folder there. Authentication fails (error 86, wrong password) and the share can't be found (error 67).
+4. It disables `svc-backup`, then logs "done" without checking whether the copy worked.
 
 
