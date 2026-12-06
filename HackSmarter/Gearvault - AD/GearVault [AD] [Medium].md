@@ -832,7 +832,57 @@ PS C:\IT>
 
 And now as this user i can access this IT dir
 
+# Enumeration as `c.sanches`
 
+```python
+PS C:\IT\Logs> type backup.log
+type backup.log
+10/18/2026 09:02:14  backup started
+10/18/2026 09:07:51  backup started
+10/18/2026 09:11:29  job start (user: Administrator)
+10/18/2026 09:11:31  svc-backup enabled
+C:\Windows\system32\ntdsutil.exe: activate instance ntds
+Active instance set to "ntds".
+C:\Windows\system32\ntdsutil.exe: ifm
+ifm: create full C:\Backups\SystemState\IFM
+Creating snapshot...
+Snapshot set {3046fa49-e991-477d-8290-75d9749b34af} generated successfully.
+Snapshot {64e71e94-48a9-4cf1-827a-40b3b42c0f68} mounted as C:\$SNAP_202610180911_VOLUMEC$\
+Snapshot {64e71e94-48a9-4cf1-827a-40b3b42c0f68} is already mounted.
+Initiating DEFRAGMENTATION mode...
+     Source Database: C:\$SNAP_202610180911_VOLUMEC$\Windows\NTDS\ntds.dit
+     Target Database: C:\Backups\SystemState\IFM\Active Directory\ntds.dit
+
+                  Defragmentation  Status (omplete)
+
+          0    10   20   30   40   50   60   70   80   90  100
+          |----|----|----|----|----|----|----|----|----|----|
+          ...................................................
+
+Copying registry files...
+Copying C:\Backups\SystemState\IFM\registry\SYSTEM
+Copying C:\Backups\SystemState\IFM\registry\SECURITY
+Snapshot {64e71e94-48a9-4cf1-827a-40b3b42c0f68} unmounted.
+IFM media created successfully in C:\Backups\SystemState\IFM
+ifm: quit
+C:\Windows\system32\ntdsutil.exe: quit
+System error 86 has occurred.
+System.Management.Automation.RemoteException
+The specified network password is not correct.
+System.Management.Automation.RemoteException
+
+2026/10/18 09:12:22 ERROR 67 (0x00000043) Getting File System Type of Destination \\SHOP-WEB01\Backup$\
+The network name cannot be found.
+
+
+2026/10/18 09:12:22 ERROR 67 (0x00000043) Creating Destination Directory \\SHOP-WEB01\Backup$\
+The network name cannot be found.
+
+10/18/2026 09:12:22  done, svc-backup disabled
+PS C:\IT\Logs>
+```
+
+There is an i
 
 
 
