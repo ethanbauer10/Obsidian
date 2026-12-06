@@ -886,7 +886,7 @@ There is an interesting file in the IT logs
 
 So it looks like this is a scheduled task which is running nightly as shown in the lab desciption. Its enabling the `svc-backup` account (which is currently disabled) then running a backup of NTDS and saving it in `C:\Backups` which `c.sanches` and `m.kelly` dont have access to, i would guess only the `svc-backup` user has access 
 
-What doe
+What does this tell me:
 
 1. It runs as Administrator on a domain controller and temporarily enables a service account, `svc-backup`.
 2. It uses `ntdsutil` in IFM mode (Install From Media) to take a VSS snapshot of the C: drive. From that snapshot it copies:
