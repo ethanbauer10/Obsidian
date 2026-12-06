@@ -832,7 +832,7 @@ PS C:\IT>
 
 And now as this user i can access this IT dir
 
-# Enumeration as `c.sanches`
+# Compromising `svc-backup`
 
 ```python
 PS C:\IT\Logs> type backup.log
@@ -970,13 +970,5 @@ PS C:\IT\Tools>
 Inside tools there is two interesting `.exe` files
 
 ```python
-PS C:\IT> icacls "C:\IT\Tools" /grant Everyone:F
-icacls "C:\IT\Tools" /grant Everyone:F
-processed file: C:\IT\Tools
-Successfully processed 1 files; Failed processing 0 files
-PS C:\IT> 
+
 ```
-
-In my shell running as `c.sanches` ill grant all users full control over this dir so i can download both exe files easy through my winrm session
-
-
