@@ -1057,3 +1057,7 @@ SMB         10.0.0.4        445    DC01             [+] gearvault.local\Administ
 
 Administrator now compromised!
 
+![](Pasted%20image%2020261206181359.png)
+
+Domain Admin!
+
