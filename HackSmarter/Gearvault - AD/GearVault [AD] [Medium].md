@@ -948,4 +948,6 @@ SMB         10.0.0.4        445    DC01             [-] gearvault.local\svc-back
 
 These creds are valid, but as found already the account is disabled
 
+There is other scripts in this scripts dir but they arent too interesting
+
 
