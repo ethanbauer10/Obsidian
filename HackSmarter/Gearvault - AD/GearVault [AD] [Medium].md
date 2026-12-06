@@ -900,4 +900,42 @@ What does this tell me:
 3. It then tries to authenticate to `\\SHOP-WEB01\Backup$` as `svc-backup` and robocopy the staged folder there. Authentication fails (error 86, wrong password) and the share can't be found (error 67).
 4. It disables `svc-backup`, then logs "done" without checking whether the copy worked.
 
+```python
+PS C:\IT\Scripts> type Backup-SystemState.ps1
+type Backup-SystemState.ps1
+$ErrorActionPreference = "Continue"
+$BackupAccount = "svc-backup"
+$Share         = "\\SHOP-WEB01\Backup$"
+$ShareUser     = "GEARVAULT\svc-backup"
+$SharePass     = "Backup#Svc2026"
+$Local         = "C:\Backups\SystemState"
+$Ifm           = "C:\Backups\SystemState\IFM"
+$Log           = "C:\IT\Logs\backup.log"
+
+New-Item -ItemType Directory -Force -Path $Local, (Split-Path $Log) | Out-Null
+"$([DateTime]::Now)  job start (user: $env:USERNAME)" | Add-Content $Log
+
+try {
+    Import-Module ActiveDirectory -ErrorAction Stop
+    Enable-ADAccount -Identity $BackupAccount -ErrorAction Stop
+    Start-Sleep -Seconds 2
+    "$([DateTime]::Now)  $BackupAccount enabled" | Add-Content $Log
+
+    if (Test-Path $Ifm) { Remove-Item $Ifm -Recurse -Force }
+    ntdsutil "activate instance ntds" "ifm" "create full $Ifm" "quit" "quit" 2>&1 | Add-Content $Log
+
+    net use $Share /user:$ShareUser $SharePass 2>&1 | Add-Content $Log
+    robocopy $Ifm $Share /mir /njh /njs /ndl /nc /ns 2>&1 | Add-Content $Log
+    net use $Share /delete /y 2>&1 | Out-Null
+}
+catch {
+    "$([DateTime]::Now)  ERROR: $($_.Exception.Message)" | Add-Content $Log
+}
+finally {
+    Disable-ADAccount -Identity $BackupAccount -ErrorAction SilentlyContinue
+    "$([DateTime]::Now)  done, $BackupAccount disabled" | Add-Content $Log
+}
+PS C:\IT\Scripts> 
+```
+
 
