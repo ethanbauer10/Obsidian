@@ -884,7 +884,7 @@ PS C:\IT\Logs>
 
 There is an interesting file in the IT logs
 
-
+So it looks like this is a scheduled task which is running nightly as shown in the lab desciption. Its emn
 
 
 
