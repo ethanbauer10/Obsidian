@@ -970,5 +970,23 @@ PS C:\IT\Tools>
 Inside tools there is two interesting `.exe` files
 
 ```python
+PS C:\IT\Tools> .\Unlock-Account.exe
+.\Unlock-Account.exe
+Usage: Unlock-Account.exe <sAMAccountName>
+PS C:\IT\Tools>
+```
+
+Simply running this tool i can enabled the account, thats handy!
+
+```python
+PS C:\IT\Tools> .\Unlock-Account.exe svc-backup
+.\Unlock-Account.exe svc-backup
+enabled + unlocked: svc-backup
+PS C:\IT\Tools>
+```
+
+Ill use this on the backup account
+
+```python
 
 ```
