@@ -468,7 +468,7 @@ Then ill get a session through RDP and i can get the user flag stored on the adm
 
 ![](Pasted%20image%2020261204201819.png)
 
-# Dumping LSA using local admin
+# Dumping LSA using SYSTEM
 
 To do this ill use code execution as SYSTEM, so ill get a rev shell as SYSTEM using the netcat install on there already
 
