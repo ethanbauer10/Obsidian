@@ -938,4 +938,6 @@ finally {
 PS C:\IT\Scripts> 
 ```
 
+There is hardcoded credentials in the script the `svc-backup` account
+
 
