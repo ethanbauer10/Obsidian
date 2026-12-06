@@ -884,7 +884,7 @@ PS C:\IT\Logs>
 
 There is an interesting file in the IT logs
 
-So it looks like this is a scheduled task which is running nightly as shown in the lab desciption. Its enabling the `svc-backup` account (which is currently disabled) then running a backup of NTDS and saving it in `C:\Backups`
+So it looks like this is a scheduled task which is running nightly as shown in the lab desciption. Its enabling the `svc-backup` account (which is currently disabled) then running a backup of NTDS and saving it in `C:\Backups` which `c.sanches` and `m.kelly` dont have access to, i would guess only the `svc-backup` user has access 
 
 
 
