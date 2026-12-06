@@ -950,4 +950,21 @@ These creds are valid, but as found already the account is disabled
 
 There is other scripts in this scripts dir but they arent too interesting
 
+```python
+PS C:\IT\Tools> dir
+dir
 
+
+    Directory: C:\IT\Tools
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----         10/7/2026   7:02 PM          32256 ntrights.exe                                                         
+-a----        10/17/2026   1:20 PM           5120 Unlock-Account.exe                                                   
+
+
+PS C:\IT\Tools>
+```
+
+Inside tools there is two interesting `.exe` 
