@@ -21,3 +21,12 @@ Password: Pencil Testers
 ```
 
 # Enumeration
+## Open ports
+```python
+
+```
+
+## Nmap
+```python
+
+```
