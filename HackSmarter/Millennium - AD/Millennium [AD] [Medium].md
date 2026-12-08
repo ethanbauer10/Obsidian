@@ -103,3 +103,6 @@ Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
 
 From this nmap scan i have the domain and the dc host name
 
+# LDAP (3268,3269)
+
+So the client thinks cl
