@@ -148,4 +148,5 @@ I can use this tool to collect the data, and then ill ingest this into bloodhoun
 
 ![](Pasted%20image%2020261208180501.png)
 
-my us
+My user has GenericAll (FullControl) over the `sully` user
+
