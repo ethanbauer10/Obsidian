@@ -156,3 +156,8 @@ However the tools to use for this instance is small since i cannot interact with
 
 https://github.com/logangoins/soapy
 
+https://github.com/logangoins/SOAPy/wiki
+
+https://specterops.io/blog/2025/07/25/make-sure-to-use-soapy-an-operators-guide-to-stealthy-ad-collection-using-adws/
+
+Ill use this tool which can make modifications through 
