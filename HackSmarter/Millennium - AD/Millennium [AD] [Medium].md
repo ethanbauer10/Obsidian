@@ -105,3 +105,44 @@ From this nmap scan i have the domain and the dc host name
 
 # Soaphound collection
 
+```python
+❯❯❯ soaphound -dc dc01.millennium.corp -d millennium.corp -u tester -p 'Pencil Testers' --zip
+
+
+     .oooooo..o                                oooo                                                .o8                             
+    d8P'    `Y8                                `888                                               "888                             
+    Y88bo.       .ooooo.   .oooo.   oo.ooooo.   888 .oo.    .ooooo.  oooo  oooo  ooo. .oo.    .oooo888      oo.ooooo.  oooo    ooo 
+     `"Y8888o.  d88' `88b `P  )88b   888' `88b  888P"Y88b  d88' `88b `888  `888  `888P"Y88b  d88' `888       888' `88b  `88.  .8'  
+         `"Y88b 888   888  .oP"888   888   888  888   888  888   888  888   888   888   888  888   888       888   888   `88..8'   
+    oo     .d8P 888   888 d8(  888   888   888  888   888  888   888  888   888   888   888  888   888  .o.  888   888    `888'    
+    8""88888P'  `Y8bod8P' `Y888""8o  888bod8P' o888o o888o `Y8bod8P'  `V88V"V8P' o888o o888o `Y8bod88P" Y8P  888bod8P'     .8'     
+                                     888                                                                     888       .o..P'      
+                                    o888o                                                                   o888o      `Y8P'       
+                                                                                                        (made by @belettet1m0ree)
+    
+[INFO] Initiating SOAPHound cache generation to ./Cache.json...
+[INFO] Cache.json saved to ./Cache.json
+[INFO] Start collecting ...
+[INFO] Domains collected : 1
+[INFO] Containers collected : 19
+[INFO] GPOs collected : 2
+[WARNING] Query '(objectClass=msWMI-Som)' returned 0 objects
+[INFO] WMI filters collected : 0
+[WARNING] Query '(objectClass=trustedDomain)' returned 0 objects
+[INFO] Trusts collected: 0
+Number of trusts collected: 0
+[WARNING] SYSVOL SMB connection failed (dc01.millennium.corp): [Errno Connection error (dc01.millennium.corp:445)] timed out
+[INFO] SYSVOL unreachable — GPOChanges will be empty
+[INFO] OUs collected : 4
+[INFO] Groups collected : 48
+[INFO] Users collected : 6
+[INFO] Computers collected: 1
+
+========== Summary of session users connected on machines ==========
+====================================================
+Zip file created at : 20261208180024_bloodhound.zip
+[+] Collection completed in 20.8s
+```
+
+I can use this tool to collect the data, and then ill ingest this into bloodhound
+
