@@ -209,7 +209,7 @@ Certipy v5.1.0 - by Oliver Lyak (ly4k)
 
 I now have the NT hash for this user
 
-# Shell as the DA
+# Domain Admin
 
 ![931](Pasted%20image%2020261208183703.png)
 
