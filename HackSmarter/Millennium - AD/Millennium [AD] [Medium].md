@@ -105,4 +105,5 @@ From this nmap scan i have the domain and the dc host name
 
 # LDAP (3268,3269)
 
-So the client thinks cl
+So the client thinks closing 389 and 636 to me is sufficient, but since i have creds i can use these ports to enumerate LDAP
+
