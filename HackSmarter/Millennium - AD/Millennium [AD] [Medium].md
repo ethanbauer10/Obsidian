@@ -164,4 +164,8 @@ Ill use this tool which can make modifications through the ADWS protocol
 
 https://github.com/logangoins/SOAPy/wiki/Post%E2%80%90Exploitation#writing-evasive-shadow-credentials
 
-This tool can add ShadowCredentials, this will be p
+This tool can add ShadowCredentials, this will be perfect if the domain supports PKINIT
+
+```python
+
+```
