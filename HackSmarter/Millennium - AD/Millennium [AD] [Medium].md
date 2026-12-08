@@ -15,3 +15,9 @@ Millennium Corp believes their defenses have closed the gaps exposed in their pr
 
 Your task is to prove otherwise.
 
+```python
+Username: tester
+Password: Pencil Testers
+```
+
+# Enumeration
