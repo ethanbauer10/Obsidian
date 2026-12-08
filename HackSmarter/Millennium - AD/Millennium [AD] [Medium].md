@@ -257,5 +257,7 @@ Certipy v5.1.0 - by Oliver Lyak (ly4k)
 Now i have NT hash and a TGT for the `dc01$` account
 
 ```python
+❯❯❯ export KRB5CCNAME=dc01.ccache 
+
 
 ```
