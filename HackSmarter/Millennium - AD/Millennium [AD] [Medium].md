@@ -160,4 +160,8 @@ https://github.com/logangoins/SOAPy/wiki
 
 https://specterops.io/blog/2025/07/25/make-sure-to-use-soapy-an-operators-guide-to-stealthy-ad-collection-using-adws/
 
-Ill use this tool which can make modifications through 
+Ill use this tool which can make modifications through the ADWS protocol
+
+https://github.com/logangoins/SOAPy/wiki/Post%E2%80%90Exploitation#writing-evasive-shadow-credentials
+
+This tool can add ShadowCredentials, this will be p
