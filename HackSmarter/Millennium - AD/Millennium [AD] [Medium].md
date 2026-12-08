@@ -50,8 +50,56 @@ Read data files from: /usr/share/nmap
 Nmap done: 1 IP address (1 host up) scanned in 193.86 seconds
 ```
 
-So going off the description, the client claim SMB and LDAP are in a `hardened state`, off of the scans i can see both ports are filtered and like 
+So going off the description, the client claim SMB and LDAP are in a `hardened state`, off of the scans i can see both ports are filtered and likely only open internally 
 ## Nmap
 ```python
+❯❯❯ nmap -p 53,88,135,139,464,593,3268,3269,3389,5985,9389 -A --min-rate=1000 -sT -Pn 10.1.224.2                               
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-08 17:16 +0000
+Nmap scan report for 10.1.224.2
+Host is up (0.095s latency).
 
+PORT     STATE SERVICE       VERSION
+53/tcp   open  domain        Simple DNS Plus
+88/tcp   open  kerberos-sec  Microsoft Windows Kerberos (server time: 2026-12-08 17:16:09Z)
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+464/tcp  open  kpasswd5?
+593/tcp  open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+3268/tcp open  ldap          Microsoft Windows Active Directory LDAP (Domain: MILLENNIUM.CORP, Site: Default-First-Site-Name)
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=DC01.MILLENNIUM.CORP
+| Subject Alternative Name: othername: 1.3.6.1.4.1.311.25.1:<unsupported>, DNS:DC01.MILLENNIUM.CORP
+| Not valid before: 2026-06-18T14:23:05
+|_Not valid after:  2027-06-18T14:23:05
+3269/tcp open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: MILLENNIUM.CORP, Site: Default-First-Site-Name)
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=DC01.MILLENNIUM.CORP
+| Subject Alternative Name: othername: 1.3.6.1.4.1.311.25.1:<unsupported>, DNS:DC01.MILLENNIUM.CORP
+| Not valid before: 2026-06-18T14:23:05
+|_Not valid after:  2027-06-18T14:23:05
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+| ssl-cert: Subject: commonName=DC01.MILLENNIUM.CORP
+| Not valid before: 2026-12-07T17:04:49
+|_Not valid after:  2027-06-08T17:04:49
+|_ssl-date: 2026-12-08T17:17:18+00:00; -1s from scanner time.
+| rdp-ntlm-info: 
+|   Target_Name: MILLENNIUM
+|   NetBIOS_Domain_Name: MILLENNIUM
+|   NetBIOS_Computer_Name: DC01
+|   DNS_Domain_Name: MILLENNIUM.CORP
+|   DNS_Computer_Name: DC01.MILLENNIUM.CORP
+|   Product_Version: 10.0.20348
+|_  System_Time: 2026-12-08T17:16:58+00:00
+5985/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+9389/tcp open  mc-nmf        .NET Message Framing
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+OS fingerprint not ideal because: Missing a closed TCP port so results incomplete
+No OS matches for host
+Network Distance: 3 hops
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
+
+From this nmap scan i have the domain and the dc host name
+
