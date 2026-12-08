@@ -50,6 +50,7 @@ Read data files from: /usr/share/nmap
 Nmap done: 1 IP address (1 host up) scanned in 193.86 seconds
 ```
 
+So going off the description, the client claim SMB and LDAP are in a `hardened state`, off of the scans i can see both ports are filtered and like 
 ## Nmap
 ```python
 
