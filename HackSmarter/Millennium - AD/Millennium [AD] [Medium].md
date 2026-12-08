@@ -270,3 +270,8 @@ Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies
 
 Then i can impersonate the `athena` user, from bloodhound i can see this user is a DA
 
+```python
+❯❯❯ export KRB5CCNAME=athena@HTTP_DC01.MILLENNIUM.CORP@MILLENNIUM.CORP.ccache
+
+
+```
