@@ -150,3 +150,7 @@ I can use this tool to collect the data, and then ill ingest this into bloodhoun
 
 My user has GenericAll (FullControl) over the `sully` user
 
+However the tools to use for this instance is small since i cannot interact with LDAP or SMB
+
+# Compromising `sully`
+
