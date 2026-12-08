@@ -405,4 +405,5 @@ PolicyAppId                   :
 *Evil-WinRM* PS C:\Users\Administrator\Desktop> 
 ```
 
-Now ill set the action to allow on the blocked ports
+Now ill set the action to allow on the blocked ports, so i can dump NTDS
+
