@@ -146,3 +146,6 @@ Zip file created at : 20261208180024_bloodhound.zip
 
 I can use this tool to collect the data, and then ill ingest this into bloodhound
 
+![](Pasted%20image%2020261208180501.png)
+
+my us
