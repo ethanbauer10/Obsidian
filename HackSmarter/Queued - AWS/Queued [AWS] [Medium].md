@@ -128,6 +128,8 @@ I dont have the permission to enumerate the permissions in IAM
 
 But i can brute force the perms i have, it looks like it uncovers some more credentials for another user
 
+But after hearing on the discord, this is an unintended path
+
 
 
 
