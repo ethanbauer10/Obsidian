@@ -338,6 +338,10 @@ root@ip-10-20-1-34:~#
 
 And now i can log in as root!
 
+![](Pasted%20image%2020261210201700.png)
+
+Lab complete!
+
 
 
 
