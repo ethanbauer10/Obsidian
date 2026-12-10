@@ -244,7 +244,9 @@ I now have this profile setup and imports into pacu
 
 ![](Pasted%20image%2020261210195251.png)
 
-Using the access i have over SSH ill check for s3 buckets, i find a backus
+Using the access i have over SSH ill check for s3 buckets, i find a backups bucket
+
+
 
 
 
