@@ -258,7 +258,9 @@ Ill download the file
 
 ![](Pasted%20image%2020261210195826.png)
 
-> An admin on the plato
+> An admin on the platform made it clear to make sure any secret is redacted, since i dont yet know what this encrypted blob is it will be redacted
+
+
 
 
 
