@@ -79,7 +79,13 @@ And now i can check these creds are valid
 }
 ```
 
-Now i can run this command which essie
+Now i can run this command which essentially tells me who i am in the cloud environment, similar to `whoami` in linux and windows
+
+Now ill use a tool called pacu which is a tool for AWS exploitation
+
+
+
+
 
 
 
