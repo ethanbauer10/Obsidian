@@ -280,6 +280,14 @@ Ill use the aws cli and the profile with the kms permisssions and the file
 
 Now ill take the plaintext and decode that again from base64
 
+![](Pasted%20image%2020261210201421.png)
+
+And i now have an SSH private key
+
+# Access as root
+
+So this private key can only be for the root user at this point
+
 
 
 
