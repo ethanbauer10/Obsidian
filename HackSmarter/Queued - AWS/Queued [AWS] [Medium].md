@@ -148,7 +148,9 @@ From this i now have the format of the message to send to the queue URL
 
 This means i can pass anything into the filename and content parameters in the message
 
-As seen from the script it save
+As seen from the script it saves it in `gregors` home dir but i can make the file save somewhere else
+
+
 
 
 
