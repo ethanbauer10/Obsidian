@@ -158,7 +158,11 @@ Ill first use ssh-keygen to generate new keys in the current dir
 
 ![](Pasted%20image%2020261210193422.png)
 
-Ill then send my public key in the `content=` and save it to `..ssh`
+Ill then send my public key in the `content=` and save it to `.ssh/authorized_keys`, i did this with path traversal, `../` essentially moves back a dir and then goes into `.ssh` then `authorized_keys`
+
+And since this is a cronjob ill just wait for it to run
+
+
 
 
 
