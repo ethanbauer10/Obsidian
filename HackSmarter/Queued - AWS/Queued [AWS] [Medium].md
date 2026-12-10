@@ -156,9 +156,9 @@ So the plan is to write a new SSH public key to `gregors` home dir using path tr
 
 Ill first use ssh-keygen to generate new keys in the current dir
 
-```python
+![](Pasted%20image%2020261210193422.png)
 
-```
+Ill then send my public key in the `content=` and save it to `..ssh`
 
 
 
