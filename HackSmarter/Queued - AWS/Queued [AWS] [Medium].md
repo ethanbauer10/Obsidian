@@ -64,7 +64,9 @@ I look at `/proc/self/environ` and i find a secret key and access key
 
 # Initial access on the cloud environment
 
+![](Pasted%20image%2020261210170911.png)
 
+I
 
 
 
