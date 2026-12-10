@@ -213,7 +213,19 @@ I can now use this and configure a new profile for this new user and then check 
 
 ![](Pasted%20image%2020261210194004.png)
 
-Ill use both of these to make a new 
+Ill use both of these to make a new user profile
+
+# Enumeration of new user
+
+![](Pasted%20image%2020261210194331.png)
+
+First off ill make the new profile
+
+```python
+Pacu (queued:imported-queued) > import_keys gregor-creds
+  Imported keys as "imported-gregor-creds"
+Pacu (queued:imported-gregor-creds) > 
+```
 
 
 
