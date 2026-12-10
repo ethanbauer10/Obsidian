@@ -268,6 +268,12 @@ With these permissions i can dump the key use to encrypt this blob
 
 To make this simpler i can do this using the AWS CLI
 
+# Decrypting encrypted blob
+
+![](Pasted%20image%2020261210200915.png)
+
+Ill first decode it from base6 and place it in a file
+
 
 
 
