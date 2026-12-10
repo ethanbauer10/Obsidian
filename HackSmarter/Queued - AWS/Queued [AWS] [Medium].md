@@ -95,6 +95,33 @@ Pacu (queued:imported-queued) >
 
 Ill start pacu then use it to import the aws profile i made
 
+```python
+Pacu (queued:imported-queued) > run iam__enum_permissions
+  Running module iam__enum_permissions...
+[iam__enum_permissions] Confirming permissions for users:
+[iam__enum_permissions]   web...
+[iam__enum_permissions]     List groups for user failed
+[iam__enum_permissions]       FAILURE: MISSING REQUIRED AWS PERMISSIONS
+[iam__enum_permissions]     List user policies failed
+[iam__enum_permissions]       FAILURE: MISSING REQUIRED AWS PERMISSIONS
+[iam__enum_permissions]     List attached user policies failed
+[iam__enum_permissions]       FAILURE: MISSING REQUIRED AWS PERMISSIONS
+[iam__enum_permissions]     Confirmed Permissions for web
+[iam__enum_permissions] iam__enum_permissions completed.
+
+[iam__enum_permissions] MODULE SUMMARY:
+
+  0 Confirmed permissions for 0 user(s).
+  0 Confirmed permissions for 0 role(s).
+  0 Unconfirmed permissions for user: web.
+  0 Unconfirmed permissions for 0 role(s).
+Type 'whoami' to see detailed list of permissions.
+
+Pacu (queued:imported-queued) >
+```
+
+I dont have the permission to enumerate the permissions in IAM
+
 
 
 
