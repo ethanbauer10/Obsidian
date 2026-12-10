@@ -142,7 +142,9 @@ After hitting a dead end i return to LFI and find a crontab running which is int
 
 ![875](Pasted%20image%2020261210192000.png)
 
+So interestingly this file is a bash script that gives me crucual info
 
+From this i now have the format of the message to send to the queue URL
 
 
 
