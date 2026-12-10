@@ -122,9 +122,9 @@ Pacu (queued:imported-queued) >
 
 I dont have the permission to enumerate the permissions in IAM
 
-```python
+![](Pasted%20image%2020261210181305.png)
 
-```
+
 
 
 
