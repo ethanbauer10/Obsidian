@@ -213,7 +213,7 @@ I can now use this and configure a new profile for this new user and then check 
 
 ![](Pasted%20image%2020261210194004.png)
 
-
+Ill use both of these to make a new 
 
 
 
