@@ -162,6 +162,51 @@ Ill then send my public key in the `content=` and save it to `.ssh/authorized_ke
 
 And since this is a cronjob ill just wait for it to run
 
+```python
+❯❯❯ ssh gregor@3.239.35.252 -i id_rsa      
+Welcome to Ubuntu 24.04.5 LTS (GNU/Linux 7.0.0-1021-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Dec 10 19:36:32 UTC 2026
+
+  System load:  0.0                Temperature:           -273.1 C
+  Usage of /:   21.7% of 10.58GB   Processes:             116
+  Memory usage: 30%                Users logged in:       0
+  Swap usage:   0%                 IPv4 address for ens5: 10.20.1.34
+
+ * Ubuntu Pro delivers the most comprehensive open source security and
+   compliance features.
+
+   https://ubuntu.com/aws/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+22 updates can be applied immediately.
+22 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+gregor@ip-10-20-1-34:~$ 
+```
+
+I now have access over SSH
+
+
+
 
 
 
