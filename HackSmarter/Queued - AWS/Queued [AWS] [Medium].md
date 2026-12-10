@@ -211,6 +211,8 @@ I now have access over SSH as `gregor`
 
 I can now use this and configure a new profile for this new user and then check perms in pacu
 
+![](Pasted%20image%2020261210194004.png)
+
 
 
 
