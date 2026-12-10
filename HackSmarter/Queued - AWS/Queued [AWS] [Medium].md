@@ -227,6 +227,12 @@ Pacu (queued:imported-queued) > import_keys gregor-creds
 Pacu (queued:imported-gregor-creds) > 
 ```
 
+Then ill set these new keys in pacu
+
+
+
+
+
 
 
 
