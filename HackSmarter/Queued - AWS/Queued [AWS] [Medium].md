@@ -203,7 +203,9 @@ applicable law.
 gregor@ip-10-20-1-34:~$ 
 ```
 
-I now have access over SSH
+I now have access over SSH as `gregor`
+
+
 
 
 
