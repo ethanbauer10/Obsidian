@@ -256,7 +256,9 @@ It contains a file called `access.enc`
 
 Ill download the file
 
+![](Pasted%20image%2020261210195826.png)
 
+> An admin on the plato
 
 
 
