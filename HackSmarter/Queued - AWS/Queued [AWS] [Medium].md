@@ -50,7 +50,9 @@ The only real functionality is `/editor`
 
 It looks to be pulling from a file and displaying the output on the screen!
 
-# LFI (local )
+# LFI (local file inclusion)
+
+
 
 
 
