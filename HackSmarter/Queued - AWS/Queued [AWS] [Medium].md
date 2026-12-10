@@ -136,7 +136,9 @@ However i cant really do anything with this yet
 
 # CronTab discovery
 
+![](Pasted%20image%2020261210191841.png)
 
+After hitting a dead end i return to LFI and find a crontab running which is interesting since its called `report.sh`
 
 
 
