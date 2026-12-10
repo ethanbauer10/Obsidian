@@ -240,7 +240,11 @@ Pacu (queued:imported-gregor-creds) >
 
 Then ill set these new keys in pacu
 
-I now have this pr
+I now have this profile setup and imports into pacu
+
+![](Pasted%20image%2020261210195251.png)
+
+Using the access i have over SSH ill check for s3 buckets, i find a backus
 
 
 
