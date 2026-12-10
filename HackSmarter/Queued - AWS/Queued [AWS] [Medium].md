@@ -126,6 +126,8 @@ I dont have the permission to enumerate the permissions in IAM
 
 ![](Pasted%20image%2020261210182249.png)
 
+this is a test
+
 
 
 
