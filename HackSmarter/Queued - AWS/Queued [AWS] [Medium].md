@@ -260,6 +260,10 @@ Ill download the file
 
 > An admin on the platform made it clear to make sure any secret is redacted, since i dont yet know what this encrypted blob is it will be redacted
 
+![](Pasted%20image%2020261210200132.png)
+
+Now using this profile in pacu i can this users permissions
+
 
 
 
