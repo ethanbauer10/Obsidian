@@ -274,7 +274,9 @@ To make this simpler i can do this using the AWS CLI
 
 Ill first decode it from base64 and place it in a file
 
+![](Pasted%20image%2020261210201236.png)
 
+Ill use the aws cli and the profile with the kms permisssions
 
 
 
