@@ -272,7 +272,9 @@ To make this simpler i can do this using the AWS CLI
 
 ![](Pasted%20image%2020261210200915.png)
 
-Ill first decode it from base6 and place it in a file
+Ill first decode it from base64 and place it in a file
+
+
 
 
 
