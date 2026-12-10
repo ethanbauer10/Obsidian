@@ -122,7 +122,9 @@ Pacu (queued:imported-queued) >
 
 I dont have the permission to enumerate the permissions in IAM
 
+```python
 
+```
 
 
 
