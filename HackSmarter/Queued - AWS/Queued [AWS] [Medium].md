@@ -264,6 +264,12 @@ Ill download the file
 
 Now using this profile in pacu i can this users permissions
 
+With these permissions i can dump the key use to encrypt this blob
+
+To make this simpler i can do this using the AWS CLI
+
+
+
 
 
 
