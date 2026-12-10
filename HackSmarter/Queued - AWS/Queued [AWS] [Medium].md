@@ -44,6 +44,14 @@ Key based auth
 
 I can use wappalyzer to fingerprint the site
 
-The only real functionality 
+The only real functionality is `/editor`
+
+![](Pasted%20image%2020261210165823.png)
+
+It looks to be pulling from a file and displaying the output on the screen!
+
+# LFI (local )
+
+
 
 
