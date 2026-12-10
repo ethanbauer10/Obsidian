@@ -132,6 +132,10 @@ But after hearing on the discord, this is an unintended path
 
 But what is also interesting is there is a queue URL
 
+However i cant really do anything with this yet
+
+# CronTab discovery
+
 
 
 
