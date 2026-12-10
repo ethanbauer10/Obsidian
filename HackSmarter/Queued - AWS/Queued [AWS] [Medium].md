@@ -52,6 +52,12 @@ It looks to be pulling from a file and displaying the output on the screen!
 
 # LFI (local file inclusion)
 
+![](Pasted%20image%2020261210170030.png)
+
+I have confirmed LFI
+
+This shows the user `gregor`
+
 
 
 
