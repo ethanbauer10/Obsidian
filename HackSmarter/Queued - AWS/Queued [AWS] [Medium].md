@@ -288,6 +288,56 @@ And i now have an SSH private key
 
 So this private key can only be for the root user at this point
 
+![](Pasted%20image%2020261210201525.png)
+
+Ill put it into a file and change the permissions
+
+```python
+❯❯❯ ssh root@3.239.35.252 -i root_key 
+Welcome to Ubuntu 24.04.5 LTS (GNU/Linux 7.0.0-1021-aws x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Dec 10 20:15:47 UTC 2026
+
+  System load:  0.0                Temperature:           -273.1 C
+  Usage of /:   21.7% of 10.58GB   Processes:             122
+  Memory usage: 31%                Users logged in:       0
+  Swap usage:   0%                 IPv4 address for ens5: 10.20.1.34
+
+ * Ubuntu Pro delivers the most comprehensive open source security and
+   compliance features.
+
+   https://ubuntu.com/aws/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+22 updates can be applied immediately.
+22 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '26.04.1 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+root@ip-10-20-1-34:~# 
+```
+
+And now i can log in as root!
+
 
 
 
