@@ -58,7 +58,9 @@ I have confirmed LFI
 
 This shows the user `gregor`
 
+![](Pasted%20image%2020261210170337.png)
 
+I look at `/proc/self/environ` and i find a secret key and access ke
 
 
 
