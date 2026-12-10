@@ -8,7 +8,35 @@ This lab provides me with a public IP address and no access keys and secret keys
 # Enumeration
 ## Open ports
 ```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn 3.239.35.252 -vv
 
+Nmap scan report for ec2-3-239-35-252.compute-1.amazonaws.com (3.239.35.252)
+Host is up, received user-set (0.099s latency).
+Scanned at 2026-12-10 16:52:32 GMT for 132s
+Not shown: 65533 filtered tcp ports (no-response)
+PORT     STATE SERVICE    REASON
+22/tcp   open  ssh        syn-ack
+8080/tcp open  http-proxy syn-ack
+
+Read data files from: /usr/share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 131.46 seconds
 ```
+
+# SSH (22)
+## Auth method
+```python
+❯❯❯ ssh root@3.239.35.252                 
+The authenticity of host '3.239.35.252 (3.239.35.252)' can't be established.
+ED25519 key fingerprint is: SHA256:bjqUVSdElI+wmxlFY1TN5KWb3DTy21BWNkl+syCt1n8
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '3.239.35.252' (ED25519) to the list of known hosts.
+root@3.239.35.252: Permission denied (publickey).
+```
+
+Key based auth
+
+# HTTP (8080)
+
 
 
