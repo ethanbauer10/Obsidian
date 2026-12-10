@@ -83,6 +83,8 @@ Now i can run this command which essentially tells me who i am in the cloud envi
 
 Now ill use a tool called pacu which is a tool for AWS exploitation
 
+https://github.com/rhinosecuritylabs/pacu
+
 
 
 
