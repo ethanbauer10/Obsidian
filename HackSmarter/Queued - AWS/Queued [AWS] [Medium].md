@@ -66,7 +66,11 @@ I look at `/proc/self/environ` and i find a secret key and access key
 
 ![](Pasted%20image%2020261210170911.png)
 
-I
+Ill configure a new profile in AWS
+
+And now i can check these creds are valid
+
+
 
 
 
