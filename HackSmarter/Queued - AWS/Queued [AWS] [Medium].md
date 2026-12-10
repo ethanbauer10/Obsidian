@@ -222,6 +222,17 @@ Ill use both of these to make a new user profile
 First off ill make the new profile
 
 ```python
+❯❯❯ aws sts get-caller-identity --profile gregor-creds
+{
+    "UserId": "AIDA52VUEI3YMUZTLOV5I",
+    "Account": "950639281904",
+    "Arn": "arn:aws:iam::950639281904:user/gregor"
+}
+```
+
+As seen here i am now a different user
+
+```python
 Pacu (queued:imported-queued) > import_keys gregor-creds
   Imported keys as "imported-gregor-creds"
 Pacu (queued:imported-gregor-creds) > 
