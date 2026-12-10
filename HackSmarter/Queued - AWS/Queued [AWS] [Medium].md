@@ -85,6 +85,16 @@ Now ill use a tool called pacu which is a tool for AWS exploitation
 
 https://github.com/rhinosecuritylabs/pacu
 
+```python
+❯❯❯ pacu 
+
+Pacu (queued:No Keys Set) > import_keys queued
+  Imported keys as "imported-queued"
+Pacu (queued:imported-queued) > 
+```
+
+Ill start pacu then use it to import the aws profile i made
+
 
 
 
