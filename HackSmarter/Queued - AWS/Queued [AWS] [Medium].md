@@ -70,7 +70,16 @@ Ill configure a new profile in AWS
 
 And now i can check these creds are valid
 
+```python
+❯❯❯ aws sts get-caller-identity --profile queued
+{
+    "UserId": "AIDA52VUEI3YAJKLZ3Y36",
+    "Account": "950639281904",
+    "Arn": "arn:aws:iam::950639281904:user/web"
+}
+```
 
+Now i can run this command which essie
 
 
 
