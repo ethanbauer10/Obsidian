@@ -156,7 +156,9 @@ So the plan is to write a new SSH public key to `gregors` home dir using path tr
 
 Ill first use ssh-keygen to generate new keys in the current dir
 
-``
+```python
+
+```
 
 
 
