@@ -246,6 +246,12 @@ I now have this profile setup and imports into pacu
 
 Using the access i have over SSH ill check for s3 buckets, i find a backups bucket
 
+![](Pasted%20image%2020261210195453.png)
+
+And now i can use the profile to get the contents
+
+It contains a file called `access.enc`
+
 
 
 
