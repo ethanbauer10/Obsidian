@@ -146,7 +146,9 @@ So interestingly this file is a bash script that gives me crucual info
 
 From this i now have the format of the message to send to the queue URL
 
-This means i can pass anything into the filan
+This means i can pass anything into the filename and content parameters in the message
+
+As seen from the script it save
 
 
 
