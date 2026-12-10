@@ -207,6 +207,10 @@ I now have access over SSH as `gregor`
 
 # AWS Credentials found in `gregor` home directory
 
+![](Pasted%20image%2020261210193904.png)
+
+I can now use this and configure a new profile for this new user and then check perms in pacu
+
 
 
 
