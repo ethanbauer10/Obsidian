@@ -40,6 +40,10 @@ Key based auth
 
 ![](Pasted%20image%2020261210165601.png)
 
+![](Pasted%20image%2020261210165710.png)
 
+I can use wappalyzer to fingerprint the site
+
+The only real functionality 
 
 
