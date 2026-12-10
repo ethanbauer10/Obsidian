@@ -252,6 +252,10 @@ And now i can use the profile to get the contents
 
 It contains a file called `access.enc`
 
+![](Pasted%20image%2020261210195633.png)
+
+Ill download the file
+
 
 
 
