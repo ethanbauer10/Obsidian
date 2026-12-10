@@ -154,9 +154,9 @@ As seen from the script it saves it in `gregors` home dir but i can make the fil
 
 So the plan is to write a new SSH public key to `gregors` home dir using path traversal
 
-```python
+Ill first use ssh-keygen to generate new keys in the current dir
 
-```
+``
 
 
 
