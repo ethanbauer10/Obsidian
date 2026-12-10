@@ -205,6 +205,8 @@ gregor@ip-10-20-1-34:~$
 
 I now have access over SSH as `gregor`
 
+# AWS Credentials found in `gregor` home directory
+
 
 
 
