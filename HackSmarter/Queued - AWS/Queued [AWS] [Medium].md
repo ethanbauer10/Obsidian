@@ -276,7 +276,11 @@ Ill first decode it from base64 and place it in a file
 
 ![](Pasted%20image%2020261210201236.png)
 
-Ill use the aws cli and the profile with the kms permisssions
+Ill use the aws cli and the profile with the kms permisssions and the file
+
+Now ill take the plaintext and decode that again from base64
+
+
 
 
 
