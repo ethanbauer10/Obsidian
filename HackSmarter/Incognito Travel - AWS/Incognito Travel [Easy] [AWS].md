@@ -27,3 +27,17 @@ There is also some interesting source code
 ![](Pasted%20image%2020261211175202.png)
 
 In the source code it gives me the API URL
+
+And then later on in the source code
+
+![](Pasted%20image%2020261211175238.png)
+
+It allows me to register users at `/register`
+
+```python
+❯❯❯ curl -X POST 'https://imwcyorqsh.execute-api.us-east-1.amazonaws.com/register' -H 'Content-Type: application/json' --data '{"email":"ethan@hacksmarter.hsm","password":"Password123!"}'
+
+{"message":"Registration Successful."}
+```
+
+Using this ill just forge a request and register a user!
