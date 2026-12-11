@@ -41,3 +41,7 @@ It allows me to register users at `/register`
 ```
 
 Using this ill just forge a request and register a user!
+
+![](Pasted%20image%2020261211175413.png)
+
+I now have access to the pa
