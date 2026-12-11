@@ -130,3 +130,8 @@ Then following the articles steps ill update the email to the target `cory` with
 Then running the same command to verify the change i can see the change in the email
 
 Now i should be able to login as `Cory.hacksmarter.hsm:Password123!`
+
+![905](Pasted%20image%2020261211185347.png)
+
+I have now compromised the admin account
+
