@@ -59,3 +59,6 @@ It has two core components that can work independently or together:
 User Pools — A tenant-based user directory that authenticates users (via password, passkeys, social login, or SAML/OIDC) and issues JWT tokens. ⁠ Supports MFA and up to 50 custom attributes per user. ⁠
 
 Identity Pools — Exchanges a trusted token for temporary, limited-privilege AWS credentials so your app can call services like Amazon S3 or DynamoDB on the user's behalf. ⁠ Also supports unauthenticated guest users
+
+https://hackingthe.cloud/aws/exploitation/cognito_identity_pool_excessive_privileges/
+
