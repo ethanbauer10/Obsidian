@@ -66,7 +66,7 @@ https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguratio
 
 # Account takeover of `cory` using email update
 
-
+Ill follow the steps of a previously mentioned article from cobalt
 
 ```python
 ❯❯❯ export TOKEN=<TOKEN>
