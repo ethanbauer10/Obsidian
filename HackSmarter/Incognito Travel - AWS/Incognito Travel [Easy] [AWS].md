@@ -64,7 +64,9 @@ https://hackingthe.cloud/aws/exploitation/cognito_identity_pool_excessive_privil
 
 https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguration
 
-# Account takeover of `cory`
+# Account takeover of `cory` using email update
+
+
 
 ```python
 ❯❯❯ export TOKEN=<TOKEN>
