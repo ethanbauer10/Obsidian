@@ -52,3 +52,10 @@ I now have access to the panel!
 
 Going back to the source code, i can see a variable called `COGNITO_CONFIG`
 
+Amazon Cognito is an AWS identity platform for web and mobile apps that handles user sign-up, sign-in, and access control. ⁠
+
+It has two core components that can work independently or together:
+
+User Pools — A tenant-based user directory that authenticates users (via password, passkeys, social login, or SAML/OIDC) and issues JWT tokens. ⁠ Supports MFA and up to 50 custom attributes per user. ⁠
+
+Identity Pools — Exchanges a trusted token for temporary, limited-privilege AWS credentials so your app can call services like Amazon S3 or DynamoDB on the user's behalf. ⁠ Also supports unauthenticated guest users
