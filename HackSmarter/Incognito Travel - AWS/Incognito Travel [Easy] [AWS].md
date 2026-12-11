@@ -96,5 +96,16 @@ Ill then use this token to check the current users attributes
 In this case its only `name` and `value`
 
 ```python
-
+❯❯❯ aws cognito-idp update-user-attributes --region us-east-1 --access-token $TOKEN --user-attributes Name=email,Value=Cory@hacksmarter.hsm
+{
+    "CodeDeliveryDetailsList": [
+        {
+            "Destination": "C***@h***",
+            "DeliveryMedium": "EMAIL",
+            "AttributeName": "email"
+        }
+    ]
+}
 ```
+
+Then following the articles steps ill update the email to the target `cory` with a upp
