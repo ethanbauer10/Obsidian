@@ -5,6 +5,6 @@ Can you take over the admin's account?
 
 The client has provided you with the URL but no other information for initial access.
 
-# HTTP
+# HTTP (80)
 I have been given a URL and no other info on this!
 
