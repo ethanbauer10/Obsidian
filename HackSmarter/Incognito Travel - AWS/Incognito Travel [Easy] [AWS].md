@@ -66,3 +66,8 @@ https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguratio
 
 # Account takeover of `cory`
 
+```python
+❯❯❯ export TOKEN=<TOKEN>
+```
+
+First ill expo
