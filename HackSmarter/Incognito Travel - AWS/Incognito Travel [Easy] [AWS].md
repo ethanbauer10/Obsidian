@@ -48,3 +48,7 @@ I now have access to the panel!
 
 # Cognito enumeration
 
+![](Pasted%20image%2020261211180544.png)
+
+Going back to the source code, i can see a variable called `COGNITO_CONFIG`
+
