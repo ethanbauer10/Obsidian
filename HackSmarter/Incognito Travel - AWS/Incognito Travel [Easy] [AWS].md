@@ -70,4 +70,8 @@ https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguratio
 ❯❯❯ export TOKEN=<TOKEN>
 ```
 
-First ill expo
+First ill export the token
+
+```python
+
+```
