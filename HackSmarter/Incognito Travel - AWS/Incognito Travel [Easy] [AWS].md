@@ -8,3 +8,10 @@ The client has provided you with the URL but no other information for initial ac
 # HTTP (80)
 I have been given a URL and no other info on this!
 
+![1286](Pasted%20image%2020261211174732.png)
+
+There is limited functionality on the site
+
+Scrolling down i see a user `cory@hacksmarter.hsm`
+
+There is also a login functiona
