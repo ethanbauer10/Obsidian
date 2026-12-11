@@ -62,3 +62,5 @@ Identity Pools — Exchanges a trusted token for temporary, limited-privilege AW
 
 https://hackingthe.cloud/aws/exploitation/cognito_identity_pool_excessive_privileges/
 
+https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguration
+
