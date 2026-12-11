@@ -108,4 +108,5 @@ In this case its only `name` and `value`
 }
 ```
 
-Then following the articles steps ill update the email to the target `cory` with a upp
+Then following the articles steps ill update the email to the target `cory` with a uppercase character
+
