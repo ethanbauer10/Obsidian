@@ -22,3 +22,8 @@ Verbose error message shows me the user account is valid
 
 There is also some interesting source code
 
+# User registration
+
+![](Pasted%20image%2020261211175202.png)
+
+In the source code it gives me the API URL
