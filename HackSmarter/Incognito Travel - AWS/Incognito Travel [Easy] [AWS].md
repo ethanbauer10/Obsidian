@@ -14,4 +14,11 @@ There is limited functionality on the site
 
 Scrolling down i see a user `cory@hacksmarter.hsm`
 
-There is also a login functiona
+There is also a login functionality
+
+![](Pasted%20image%2020261211174821.png)
+
+Verbose error message shows me the user account is valid
+
+There is also some interesting source code
+
