@@ -63,3 +63,6 @@ Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
 
 The landing page reveals some potential users
 
+# NemesIIS (CVE-2026-142748)
+
+
