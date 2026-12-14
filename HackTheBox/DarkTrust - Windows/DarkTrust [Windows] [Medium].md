@@ -306,3 +306,6 @@ PS C:\Temp>
 
 Now using the creds i have RCE as `sarah`
 
+```python
+
+```
