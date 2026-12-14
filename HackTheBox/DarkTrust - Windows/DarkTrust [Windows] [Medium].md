@@ -230,3 +230,18 @@ PS C:\Program Files\WinSCP>
 
 There is a `winscp` install in `Program Files`
 
+# Access as `sarah`
+
+```python
+PS C:\Program Files\WinSCP> type WinSCP.ini
+[Configuration]
+JumpList=sarah@dc.darktrust.htb
+
+[Sessions\sarah@dc.darktrust.htb]
+HostName=dc.darktrust.htb
+UserName=sarah
+Password=A35C7F5C2F3D2E3D34383F72383D2E37282E292F287234283E3914061B25313F10370D32126B7DE3D1E8D8816AF182FABE53
+```
+
+At the top of the `.ini` file there is an encrypted password
+
