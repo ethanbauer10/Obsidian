@@ -340,3 +340,7 @@ PS C:\WINDOWS\system32>
 
 I now have access as this user
 
+# TrustFall (CVE-2026-88235)
+
+https://github.com/wa6n3r/CVE-2026-88235/releases
+
