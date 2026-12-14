@@ -337,3 +337,6 @@ whoami
 darktrust\sarah
 PS C:\WINDOWS\system32> 
 ```
+
+I now have access as this user
+
