@@ -228,4 +228,5 @@ PS C:\Program Files\WinSCP> [System.Diagnostics.FileVersionInfo]::GetVersionInfo
 PS C:\Program Files\WinSCP> 
 ```
 
-There is a `winscp` install on 
+There is a `winscp` install in `Program Files`
+
