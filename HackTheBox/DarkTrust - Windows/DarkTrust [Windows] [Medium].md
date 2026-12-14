@@ -67,4 +67,6 @@ The landing page reveals some potential users
 
 https://www.slcyber.io/research/nemesiis-writeup
 
+https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748
+
 
