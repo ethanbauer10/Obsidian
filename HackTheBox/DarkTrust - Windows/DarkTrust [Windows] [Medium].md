@@ -61,3 +61,5 @@ Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
 
 ![](Pasted%20image%2020261214165617.png)
 
+The landing page reveals some potential users
+
