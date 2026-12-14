@@ -404,7 +404,7 @@ PS C:\Temp>
 [+] Added readline support...
 [+] Interacting with session [1] • Readline • Menu key Ctrl-D ⇐
 [+] Session log: /home/kali/.penelope/sessions/DARKTRUST~10.129.2.111-Microsoft_Windows_Server_2025_Datacenter-x64-based_PC/2026_12_14-18_10_55-555.log
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 PS C:\WINDOWS\system32> whoami
 whoami
 darktrust\sarah
@@ -445,5 +445,7 @@ PS C:\WINDOWS\system32>
 
 First ill start another listener on port 1339
 
-Then ill send another connection from RunasCs to get another shell (my current shell wont inherit the admin privs since its already active so i need to spawn another)
+Then ill send another connection from RunasCs to get another shell (my current shell as `sarah` wont inherit the admin privs since its already active so i need to spawn another)
+
+
 
