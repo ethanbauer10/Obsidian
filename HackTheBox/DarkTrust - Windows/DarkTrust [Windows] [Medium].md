@@ -447,5 +447,57 @@ First ill start another listener on port 1339
 
 Then ill send another connection from RunasCs to get another shell (my current shell as `sarah` wont inherit the admin privs since its already active so i need to spawn another)
 
+```python
+PS C:\WINDOWS\system32> net user sarah
+net user sarah
+User name                    sarah
+Full Name                    
+Comment                      
+User's comment               
+Country/region code          000 (System Default)
+Account active               Yes
+Account expires              Never
+
+Password last set            12/9/2026 7:18:12 AM
+Password expires             Never
+Password changeable          12/9/2026 7:18:12 AM
+Password required            No
+User may change password     Yes
+
+Workstations allowed         All
+Logon script                 
+User profile                 
+Home directory               
+Last logon                   12/14/2026 10:10:48 AM
+
+Logon hours allowed          All
+
+Local Group Memberships      *Administrators       *Remote Desktop Users 
+Global Group memberships     *None                 
+The command completed successfully.
+
+PS C:\WINDOWS\system32> 
+```
+
+The above command shows the user is now in administrators
+
+```python
+PS C:\users\administrator\desktop> dir
+dir
+
+
+    Directory: C:\users\administrator\desktop
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-ar---        12/14/2026   8:48 AM             34 root.txt                                                             
+
+
+PS C:\users\administrator\desktop>
+```
+
+Then i can get the root flag
+
 
 
