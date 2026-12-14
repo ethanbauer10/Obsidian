@@ -196,4 +196,27 @@ PS C:\Windows\System32\inetsrv>
 
 I now have a shell as this user
 
-# Enumera
+# Enumeration of the file system
+
+```python
+PS C:\Users> dir
+
+
+    Directory: C:\Users
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----         12/9/2026   5:11 AM                .NET v4.5                                                            
+d-----         12/9/2026   5:11 AM                .NET v4.5 Classic                                                    
+d-----         3/23/2025   8:38 PM                Administrator                                                        
+d-r---         12/9/2026   9:50 PM                Public                                                               
+d-----         12/9/2026   7:49 AM                sarah                                                                
+d-----         12/9/2026   7:50 AM                svc_web                                                              
+
+
+PS C:\Users> 
+```
+
+These are the users on the system
+
