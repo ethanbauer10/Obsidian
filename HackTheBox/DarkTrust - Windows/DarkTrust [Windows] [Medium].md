@@ -220,3 +220,12 @@ PS C:\Users>
 
 These are the users on the system
 
+There is nothing interesting in the `svc_web` home dir
+
+```python
+PS C:\Program Files\WinSCP> [System.Diagnostics.FileVersionInfo]::GetVersionInfo("C:\Program Files\WinSCP\WinSCP.exe").FileVersion
+6.7.1.17902
+PS C:\Program Files\WinSCP> 
+```
+
+There is a `winscp` install on 
