@@ -228,9 +228,9 @@ The `cg-lambdaManager-role-lab` role looks the most interesting since `chris-lab
 
 # Assuming the new role
 
-```python
+![](Pasted%20image%2020261215191332.png)
 
-```
+Ill assume the role using the current creds and the ARN of the role
 
 
 
