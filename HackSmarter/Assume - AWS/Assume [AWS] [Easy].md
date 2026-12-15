@@ -251,6 +251,8 @@ I have now assumed this role
 
 But now looking at the attached policy for this new role i assumed i see it has `iam:PassRole`, this essentially means i can assign code execution to `cg-debug-role-lab` since that role also trusts lambda and get the code to run as the administrator
 
+# Full admin access
+
 
 
 
