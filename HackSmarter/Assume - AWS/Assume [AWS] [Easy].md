@@ -68,5 +68,9 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
 
 4 of them start with AWS so likely wont be anything interesting
 
+```python
+
+```
+
 
 
