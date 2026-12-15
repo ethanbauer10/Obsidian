@@ -68,8 +68,43 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
 
 4 of them start with AWS so likely wont be anything interesting
 
-```python
-
+```json
+        {
+            "Path": "/",
+            "RoleName": "cg-debug-role-lab",
+            "RoleId": "AROARPSH4UDW4BMVWYSXB",
+            "Arn": "arn:aws:iam::102156247277:role/cg-debug-role-lab",
+            "CreateDate": "2026-12-15T17:07:49+00:00",
+            "AssumeRolePolicyDocument": {
+                "Version": "2012-10-17",
+                "Statement": [
+                    {
+                        "Effect": "Allow",
+                        "Principal": {
+                            "Service": "lambda.amazonaws.com"
+                        },
+                        "Action": "sts:AssumeRole"
+                    }
+                ]
+            },
+            "InstanceProfileList": [],
+            "RolePolicyList": [],
+            "AttachedManagedPolicies": [
+                {
+                    "PolicyName": "AdministratorAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "cg-debug-role-lab"
+                }
+            ],
+            "RoleLastUsed": {}
+        },
+        
+        
 ```
 
 
