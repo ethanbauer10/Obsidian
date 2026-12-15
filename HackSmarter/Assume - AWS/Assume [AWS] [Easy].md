@@ -60,7 +60,9 @@ From here the next logical path is to look at the roles
 ❯❯❯ aws iam get-account-authorization-details --profile assume | tee output.json
 ```
 
-Ill use this command to pull the ful
+Ill use this command to pull the full IAM permission graph
+
+
 
 
 
