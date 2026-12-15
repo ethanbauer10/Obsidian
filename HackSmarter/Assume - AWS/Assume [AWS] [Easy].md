@@ -346,6 +346,10 @@ Now if i check the attached policies for my original user i can see `Administrat
 
 Now i can use this access to reach the secretsmanager where the flag is stored
 
+![](Pasted%20image%2020261215202552.png)
+
+Lab complete!
+
 
 
 
