@@ -237,6 +237,13 @@ Ill assume the role using the current creds and the ARN of the role
 Then ill configure the new profile for this account
 
 ```python
-
+❯❯❯ aws sts get-caller-identity --profile lambdaManager                                                                                         
+{
+    "UserId": "AROARPSH4UDWY3OOU5UEA:lambdaManager",
+    "Account": "102156247277",
+    "Arn": "arn:aws:sts::102156247277:assumed-role/cg-lambdaManager-role-lab/lambdaManager"
+}
 ```
+
+
 
