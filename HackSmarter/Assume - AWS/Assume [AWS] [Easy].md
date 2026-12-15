@@ -42,5 +42,11 @@ The most interesting permission here is `GetAccountAuthorizationDetails`
 
 This allows me to query the full IAM permission graph
 
-I can use the AWS cli to
+I can use the AWS CLI to query this
+
+```python
+❯❯❯ aws iam get-account-authorization-details --profile assume | tee output.json
+```
+
+Ill use my profile and the AWS CLI 
 
