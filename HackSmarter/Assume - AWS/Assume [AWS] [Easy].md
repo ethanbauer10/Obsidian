@@ -38,5 +38,7 @@ As seen here this user has quite a lot of permissions
 
 I have a lot of different IAM permissions
 
+The most interesting permission here is `GetAccountAuthorizationDetails`
 
+This allows me to query the 
 
