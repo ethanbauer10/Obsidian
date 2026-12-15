@@ -249,7 +249,9 @@ I have now assumed this role
 
 ![](Pasted%20image%2020261215193500.png)
 
-But now looking at the attached policy for this new role i assumed i see it has `iam:PassRole`, this essentially means i can assign code execution to `cg-debug-role-lab` since that role also trusts lambda and get the code to run as t
+But now looking at the attached policy for this new role i assumed i see it has `iam:PassRole`, this essentially means i can assign code execution to `cg-debug-role-lab` since that role also trusts lambda and get the code to run as the administrator
+
+
 
 
 
