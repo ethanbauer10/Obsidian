@@ -342,6 +342,10 @@ Now ill just invoke the new function i made
 
 Now if i check the attached policies for my original user i can see `AdministratorAccess`
 
+![](Pasted%20image%2020261215202458.png)
+
+Now i can use this access to reach the secretsmanager where the flag is stored
+
 
 
 
