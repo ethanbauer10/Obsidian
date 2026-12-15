@@ -232,5 +232,11 @@ The `cg-lambdaManager-role-lab` role looks the most interesting since `chris-lab
 
 Ill assume the role using the current creds and the ARN of the role
 
+![](Pasted%20image%2020261215191547.png)
 
+Then ill configure the new profile for this account
+
+```python
+
+```
 
