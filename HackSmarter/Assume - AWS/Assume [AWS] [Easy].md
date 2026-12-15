@@ -314,7 +314,19 @@ Then ill zip the file
 
 Then ill create a new function, giving it the role that will execute the code, and also the zip file
 
+```python
+❯❯❯ aws lambda invoke --function-name priv-esc output.json --profile lambdaManager   
+{
+    "StatusCode": 200,
+    "ExecutedVersion": "$LATEST"
+}
+```
 
+Now ill just invoke the new function i made
+
+```python
+
+```
 
 
 
