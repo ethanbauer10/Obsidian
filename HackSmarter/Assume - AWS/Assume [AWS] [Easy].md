@@ -103,7 +103,7 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
             ],
             "RoleLastUsed": {}
         },
-        
+-----------------------------------------------------------         
         {
             "Path": "/",
             "RoleName": "cg-lambdaManager-role-lab",
@@ -138,7 +138,56 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
             ],
             "RoleLastUsed": {}
         },
-        
+ -----------------------------------------------------------       
+        {
+            "Path": "/",
+            "RoleName": "CourseStackAwsLabRole",
+            "RoleId": "AROARPSH4UDWXWHNCPA3L",
+            "Arn": "arn:aws:iam::102156247277:role/CourseStackAwsLabRole",
+            "CreateDate": "2026-07-16T21:11:01+00:00",
+            "AssumeRolePolicyDocument": {
+                "Version": "2012-10-17",
+                "Statement": [
+                    {
+                        "Effect": "Allow",
+                        "Principal": {
+                            "AWS": "arn:aws:iam::662863940582:role/CourseStackAwsLabControlPlane"
+                        },
+                        "Action": "sts:AssumeRole"
+                    }
+                ]
+            },
+            "InstanceProfileList": [],
+            "RolePolicyList": [
+                {
+                    "PolicyName": "AllowPassStudentSessions",
+                    "PolicyDocument": {
+                        "Version": "2012-10-17",
+                        "Statement": [
+                            {
+                                "Effect": "Allow",
+                                "Action": [
+                                    "sts:AssumeRole"
+                                ],
+                                "Resource": "arn:aws:iam::102156247277:role/*"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "AttachedManagedPolicies": [
+                {
+                    "PolicyName": "AdministratorAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+                }
+            ],
+            "Tags": [],
+            "RoleLastUsed": {
+                "LastUsedDate": "2026-12-15T17:08:05+00:00",
+                "Region": "us-east-1"
+            }
+        },
+-----------------------------------------------------------         
         
 ```
 
