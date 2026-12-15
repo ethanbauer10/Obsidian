@@ -46,11 +46,7 @@ I can use the AWS CLI to query this
 
 There is also a policy here that will be worth looking into
 
-```python
-❯❯❯ aws iam get-account-authorization-details --profile assume | tee output.json
-```
+![](Pasted%20image%2020261215175933.png)
 
-Ill use my profile and the AWS CLI to query this
-
-
+Ill u
 
