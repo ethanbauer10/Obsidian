@@ -52,7 +52,9 @@ Ill use the ARN enumerate this policy further
 
 ![](Pasted%20image%2020261215180140.png)
 
-An `Allow` on `sts:AssumeRole` with `Resource: "*"` means the IAM policy puts no restriction on which role i can try to assume. The only thing standing between you and assuming any role in this account is that role's own **trust policy** (its `AssumeRolePolicyDocument`) — whether _it_ is willing to accept `chris-lab` as a principal.
+An `Allow` on `sts:AssumeRole` with `Resource: "*"` means the IAM policy puts no restriction on which role i can try to assume. The only thing standing between me and assuming any role in this account is that role's own **trust policy** (its `AssumeRolePolicyDocument`) — whether _it_ is willing to accept `chris-lab` as a principal.
+
+From here the next logical path is to look at the roles
 
 
 
