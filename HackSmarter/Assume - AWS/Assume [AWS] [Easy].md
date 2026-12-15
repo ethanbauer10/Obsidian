@@ -226,7 +226,11 @@ These are the other 4 policies
 
 The `cg-lambdaManager-role-lab` role looks the most interesting since `chris-lab` ARN in set inside the principal
 
+# Assuming the new role
 
+```python
+
+```
 
 
 
