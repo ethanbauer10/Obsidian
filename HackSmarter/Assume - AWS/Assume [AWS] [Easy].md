@@ -50,5 +50,7 @@ There is also a policy here that will be worth looking into
 
 Ill use the ARN enumerate this policy further
 
+![](Pasted%20image%2020261215180140.png)
+
 
 
