@@ -188,7 +188,38 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
             }
         },
 -----------------------------------------------------------         
-        
+        {
+            "Path": "/",
+            "RoleName": "OrganizationAccountAccessRole",
+            "RoleId": "AROARPSH4UDWS33R3PSCG",
+            "Arn": "arn:aws:iam::102156247277:role/OrganizationAccountAccessRole",
+            "CreateDate": "2026-07-16T21:10:51+00:00",
+            "AssumeRolePolicyDocument": {
+                "Version": "2012-10-17",
+                "Statement": [
+                    {
+                        "Effect": "Allow",
+                        "Principal": {
+                            "AWS": "arn:aws:iam::992382618926:root"
+                        },
+                        "Action": "sts:AssumeRole"
+                    }
+                ]
+            },
+            "InstanceProfileList": [],
+            "RolePolicyList": [],
+            "AttachedManagedPolicies": [
+                {
+                    "PolicyName": "AdministratorAccess",
+                    "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+                }
+            ],
+            "Tags": [],
+            "RoleLastUsed": {
+                "LastUsedDate": "2026-07-16T21:11:01+00:00",
+                "Region": "us-east-1"
+            }
+        }
 ```
 
 
