@@ -62,6 +62,8 @@ From here the next logical path is to look at the roles
 
 Ill use this command to pull the full IAM permission graph
 
+Ill now open this file in mousepad, and use ctrl+f to find the important data
+
 
 
 
