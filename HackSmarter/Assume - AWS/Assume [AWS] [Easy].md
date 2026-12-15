@@ -247,5 +247,9 @@ Then ill configure the new profile for this account
 
 I have now assumed this role
 
+![](Pasted%20image%2020261215193500.png)
+
+But now looking at the attached policy for this role i see it has `iam:PassRole`
+
 
 
