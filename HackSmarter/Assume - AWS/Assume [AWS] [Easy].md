@@ -302,7 +302,9 @@ Ill ensure to specify the `cg-debug-role-lab` role and the current creds
 }
 ```
 
-Then ill just invoke the new f
+Then ill just invoke the new function
+
+
 
 
 
