@@ -64,7 +64,9 @@ Ill use this command to pull the full IAM permission graph
 
 Ill now open this file in mousepad, and use ctrl+f to find the important data
 
+Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
 
+4 of them start with AWS so likely wont be anything interesting
 
 
 
