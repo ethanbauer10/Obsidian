@@ -340,7 +340,9 @@ Now ill just invoke the new function i made
 }
 ```
 
-Now if i check the attached policies for my original user i can see 
+Now if i check the attached policies for my original user i can see `AdministratorAccess`
+
+
 
 
 
