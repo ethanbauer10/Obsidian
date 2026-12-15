@@ -294,12 +294,7 @@ Ill use the pre made lambda zip in pacu to exploit this rather than making my ow
 Ill ensure to specify the `cg-debug-role-lab` role and the current creds
 
 ```python
-❯❯❯ aws lambda invoke --function-name debug-helper output.json --profile lambdaManager 
-{
-    "StatusCode": 200,
-    "FunctionError": "Unhandled",
-    "ExecutedVersion": "$LATEST"
-}
+
 ```
 
 Then ill just invoke the new function
