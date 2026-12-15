@@ -40,5 +40,7 @@ I have a lot of different IAM permissions
 
 The most interesting permission here is `GetAccountAuthorizationDetails`
 
-This allows me to query the 
+This allows me to query the full IAM permission graph
+
+I can use the AWS cli to
 
