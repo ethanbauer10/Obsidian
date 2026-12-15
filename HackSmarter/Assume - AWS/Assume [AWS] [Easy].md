@@ -325,8 +325,22 @@ Then ill create a new function, giving it the role that will execute the code, a
 Now ill just invoke the new function i made
 
 ```python
-
+❯❯❯ aws iam list-attached-user-policies --user-name chris-lab --profile assume   
+{
+    "AttachedPolicies": [
+        {
+            "PolicyName": "cg-chris-policy-lab",
+            "PolicyArn": "arn:aws:iam::102156247277:policy/cg-chris-policy-lab"
+        },
+        {
+            "PolicyName": "AdministratorAccess",
+            "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+    ]
+}
 ```
+
+Now if i check the attached policies for my original user i can see 
 
 
 
