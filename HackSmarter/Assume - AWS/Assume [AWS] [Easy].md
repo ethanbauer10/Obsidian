@@ -32,6 +32,8 @@ Pacu (assume:imported-assume) >
 
 Ill run this module in pacu to attempt to enumerate permissions
 
+As seen here this user has quite a lot of permissions
+
 ```python
 
 ```
