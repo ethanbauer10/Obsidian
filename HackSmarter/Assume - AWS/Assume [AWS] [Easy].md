@@ -56,5 +56,11 @@ An `Allow` on `sts:AssumeRole` with `Resource: "*"` means the IAM policy puts no
 
 From here the next logical path is to look at the roles
 
+```python
+❯❯❯ aws iam get-account-authorization-details --profile assume | tee output.json
+```
+
+Ill use this command to pull the ful
+
 
 
