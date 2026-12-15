@@ -5,3 +5,7 @@ They have planted a flag in Secrets Manager - if you retrieve this, it demonstra
 
 # Enumerate cloud permissions
 
+![](Pasted%20image%2020261215171124.png)
+
+Ill start by making a new profile with the new credentials i have
+
