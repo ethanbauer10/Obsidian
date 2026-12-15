@@ -9,3 +9,30 @@ They have planted a flag in Secrets Manager - if you retrieve this, it demonstra
 
 Ill start by making a new profile with the new credentials i have
 
+```python
+Pacu (assume:No Keys Set) > import_keys assume
+  Imported keys as "imported-assume"
+Pacu (assume:imported-assume) > run iam__enum_permissions
+  Running module iam__enum_permissions...
+[iam__enum_permissions] Confirming permissions for users:
+[iam__enum_permissions]   chris-lab...
+[iam__enum_permissions]     Confirmed Permissions for chris-lab
+[iam__enum_permissions] iam__enum_permissions completed.
+
+[iam__enum_permissions] MODULE SUMMARY:
+
+  66 Confirmed permissions for user: chris-lab.
+   0 Confirmed permissions for 0 role(s).
+   0 Unconfirmed permissions for 0 user(s).
+   0 Unconfirmed permissions for 0 role(s).
+Type 'whoami' to see detailed list of permissions.
+
+Pacu (assume:imported-assume) >
+```
+
+Ill run this module in pacu to attempt to enumerate permissions
+
+```python
+
+```
+
