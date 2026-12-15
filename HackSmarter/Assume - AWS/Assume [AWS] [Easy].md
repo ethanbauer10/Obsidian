@@ -104,6 +104,41 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
             "RoleLastUsed": {}
         },
         
+        {
+            "Path": "/",
+            "RoleName": "cg-lambdaManager-role-lab",
+            "RoleId": "AROARPSH4UDWY3OOU5UEA",
+            "Arn": "arn:aws:iam::102156247277:role/cg-lambdaManager-role-lab",
+            "CreateDate": "2026-12-15T17:08:05+00:00",
+            "AssumeRolePolicyDocument": {
+                "Version": "2012-10-17",
+                "Statement": [
+                    {
+                        "Effect": "Allow",
+                        "Principal": {
+                            "AWS": "arn:aws:iam::102156247277:user/chris-lab"
+                        },
+                        "Action": "sts:AssumeRole"
+                    }
+                ]
+            },
+            "InstanceProfileList": [],
+            "RolePolicyList": [],
+            "AttachedManagedPolicies": [
+                {
+                    "PolicyName": "cg-lambdaManager-policy-lab",
+                    "PolicyArn": "arn:aws:iam::102156247277:policy/cg-lambdaManager-policy-lab"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "cg-debug-role-lab"
+                }
+            ],
+            "RoleLastUsed": {}
+        },
+        
         
 ```
 
