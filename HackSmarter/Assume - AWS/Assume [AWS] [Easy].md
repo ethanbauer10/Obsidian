@@ -34,7 +34,9 @@ Ill run this module in pacu to attempt to enumerate permissions
 
 As seen here this user has quite a lot of permissions
 
-```python
+![473](Pasted%20image%2020261215172207.png)
 
-```
+I have a lot of different IAM permissions
+
+
 
