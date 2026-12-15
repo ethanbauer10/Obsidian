@@ -48,5 +48,7 @@ I can use the AWS CLI to query this
 ❯❯❯ aws iam get-account-authorization-details --profile assume | tee output.json
 ```
 
-Ill use my profile and the AWS CLI 
+Ill use my profile and the AWS CLI to query this
+
+
 
