@@ -267,9 +267,14 @@ def lambda_handler(event, context):
     except Exception as e:
         print(f"Error attaching policy: {str(e)}")
 EOF
+
+❯❯❯ zip function.zip lambda_function.py
+  adding: lambda_function.py (deflated 42%)
 ```
 
 First ill create the python script with the help of AI
+
+Then ill zip the file
 
 
 
