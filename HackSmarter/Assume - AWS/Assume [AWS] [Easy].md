@@ -291,6 +291,8 @@ But now looking at the attached policy for this new role i assumed i see it has 
 
 Ill use the pre made lambda zip in pacu to exploit this rather than making my own
 
+Ill ensure to specify the `cg-debug-role-lab` role and the current creds
+
 
 
 
