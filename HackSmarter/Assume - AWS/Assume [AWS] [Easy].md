@@ -224,6 +224,8 @@ Searching the file for `"Principal"` shows 8 matches, therefore 8 roles
 
 These are the other 4 policies
 
+The `cg-lambdaManager-role-lab` role looks the most interesting since `chris-lab` ARN in set inside the principal
+
 
 
 
