@@ -48,5 +48,7 @@ There is also a policy here that will be worth looking into
 
 ![](Pasted%20image%2020261215175933.png)
 
-Ill u
+Ill use the ARN enumerate this policy further
+
+
 
