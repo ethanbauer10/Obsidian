@@ -86,3 +86,9 @@ Now i can work on abusing SeImpersonate
 
 Ill first download a copy of deadpotato to my machine, then use execute assembly to re execute my beacon, now i have a beacon as SYSTEM
 
+![](Pasted%20image%2020261217210141.png)
+
+To make this easier ill now disable defender using SYSTEM privs
+
+
+
