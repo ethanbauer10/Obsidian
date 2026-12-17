@@ -175,5 +175,26 @@ MariaDB [(none)]> show databases;
 2 rows in set (5.650 sec)
 
 MariaDB [(none)]>
+
+MariaDB [(none)]> use hacksmarter_db
 ```
+
+Ill have a look in this DB
+
+```python
+MariaDB [hacksmarter_db]> select * from final_config;
++----+-----------------+----------------------------------------+
+| id | key_name        | key_value                              |
++----+-----------------+----------------------------------------+
+|  1 | admin_api_token | FLAG{b64f49553d5c441652e95697a2c5949e} |
+|  2 | system_status   | Operational                            |
++----+-----------------+----------------------------------------+
+2 rows in set (6.440 sec)
+
+MariaDB [hacksmarter_db]> 
+```
+
+I now have the flag
+
+
 
