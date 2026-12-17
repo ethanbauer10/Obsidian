@@ -8,3 +8,8 @@ The exercise is considered **complete** upon successfully retrieval the final fl
 
 Any activity outside of these two hosts or their associated network interfaces is strictly prohibited.
 
+During the beginning of the engagement, another operator exploited a file upload vulnerability, and they have provided you with a web shell.
+
+`http://web.hacksmarter/hacksmarter/shell.php?cmd=whoami`
+
+# HTTP (80) (web.hacksmarter)
