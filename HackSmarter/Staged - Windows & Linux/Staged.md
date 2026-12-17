@@ -70,3 +70,11 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 First ill host the exe using a python web server, then fetch it using curl
 
+![](Pasted%20image%2020261217202809.png)
+
+Then ill just run it
+
+![](Pasted%20image%2020261217202845.png)
+
+I now have a beacon as this user
+
