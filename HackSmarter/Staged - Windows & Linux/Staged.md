@@ -82,3 +82,7 @@ Now i can work on abusing SeImpersonate
 
 # SYSTEM on `web.hacksmarter`
 
+![](Pasted%20image%2020261217205727.png)
+
+Ill first download a copy of deadpotato to my machine, then use execute assembly to re execute my beacon, now i have a beacon as SYSTEM
+
