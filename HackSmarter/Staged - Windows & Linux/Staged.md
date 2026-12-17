@@ -144,5 +144,25 @@ socks5 127.0.0.1 1080
 
 Checking my proxychains config i can see it is on 1080
 
+```python
+❯❯❯ proxychains mysql -u p.richardson -p -h 10.1.125.192 --skip-ssl 
+[proxychains] config file found: /etc/proxychains4.conf
+[proxychains] preloading /usr/lib/x86_64-linux-gnu/libproxychains.so.4
+[proxychains] DLL init: proxychains-ng 4.17
+Enter password: 
+[proxychains] Strict chain  ...  127.0.0.1:1080  ...  10.1.125.192:3306  ...  OK
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 33
+Server version: 10.6.22-MariaDB-0ubuntu0.22.04.1 Ubuntu 22.04
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MariaDB [(none)]> 
+```
+
+Then ill connect to the internal DB, this is not accessible from the outside
+
 
 
