@@ -13,3 +13,6 @@ During the beginning of the engagement, another operator exploited a file upload
 `http://web.hacksmarter/hacksmarter/shell.php?cmd=whoami`
 
 # HTTP (80) (web.hacksmarter)
+
+So since i know the initial access vector ill skip the scanning and go straight in
+
