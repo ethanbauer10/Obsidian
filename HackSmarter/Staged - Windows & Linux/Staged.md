@@ -20,3 +20,10 @@ So since i know the initial access vector ill skip the scanning and go straight 
 
 And just as a POC ill show the RCE
 
+![](Pasted%20image%2020261217201336.png)
+
+This user also has impersonate privs
+
+# Beacon as `j.smith` in adaptix
+
+So since defender is running ill 
