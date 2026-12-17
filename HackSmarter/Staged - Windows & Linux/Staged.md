@@ -28,3 +28,9 @@ This user also has impersonate privs
 
 So since defender is running ill spin up my c2
 
+![](Pasted%20image%2020261217201643.png)
+
+Ill start by making a listener on my machine on port 443
+
+https://github.com/TeneBrae93/kairos_evader
+
