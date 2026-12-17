@@ -16,3 +16,7 @@ During the beginning of the engagement, another operator exploited a file upload
 
 So since i know the initial access vector ill skip the scanning and go straight in
 
+![](Pasted%20image%2020261217201247.png)
+
+And just as a POC ill show the RCE
+
