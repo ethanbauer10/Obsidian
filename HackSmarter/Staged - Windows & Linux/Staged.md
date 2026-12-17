@@ -78,8 +78,6 @@ Then ill just run it
 
 I now have a beacon as this user
 
-https://github.com/lypd0/DeadPotato/releases
-
 Now i can work on abusing SeImpersonate
 
 # SYSTEM on `web.hacksmarter`
