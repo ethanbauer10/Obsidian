@@ -34,3 +34,5 @@ Ill start by making a listener on my machine on port 443
 
 https://github.com/TeneBrae93/kairos_evader
 
+Ill clone this repo, this is what ill use to bypass signature detection of defender
+
