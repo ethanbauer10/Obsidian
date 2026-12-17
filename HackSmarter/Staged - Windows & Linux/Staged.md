@@ -164,5 +164,16 @@ MariaDB [(none)]>
 
 Then ill connect to the internal DB, this is not accessible from the outside
 
+```python
+MariaDB [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| hacksmarter_db     |
+| information_schema |
++--------------------+
+2 rows in set (5.650 sec)
 
+MariaDB [(none)]>
+```
 
