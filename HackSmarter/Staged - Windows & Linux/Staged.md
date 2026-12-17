@@ -130,5 +130,19 @@ c2c67b565cbf45f1c6b47c9d20ab138b:^^CThacker66
 
 The hash cracked
 
+![](Pasted%20image%2020261217211607.png)
+
+Now ill start a socks proxy
+
+```python
+[ProxyList]
+# add proxy here ...
+# meanwile
+# defaults set to "tor"
+socks5 127.0.0.1 1080
+```
+
+Checking my proxychains config i can see it is on 1080
+
 
 
