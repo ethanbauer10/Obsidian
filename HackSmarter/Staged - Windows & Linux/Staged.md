@@ -26,4 +26,5 @@ This user also has impersonate privs
 
 # Beacon as `j.smith` in adaptix
 
-So since defender is running ill 
+So since defender is running ill spin up my c2
+
