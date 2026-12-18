@@ -125,6 +125,8 @@ As per the scope of the lab, it looks like i move directly into the web server
 
 So as previously established i can reach the web server from my machine but only SSH and not the web service
 
+https://github.com/nicocha30/ligolo-ng/releases
+
 
 
 
