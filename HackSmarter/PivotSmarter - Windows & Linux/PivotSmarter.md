@@ -179,6 +179,9 @@ INFO[0063] Starting tunnel to EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR (12ffebca3
 
 So ill create the interface on my attackbox proxy, then add the routing info, the network is on `/18` but `/24` will also work considering the web servers IP address is `10.1.150.165`
 
+```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn web.lab -vv
 
+```
 
 
