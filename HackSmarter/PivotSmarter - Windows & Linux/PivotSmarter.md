@@ -236,6 +236,10 @@ Maybe the credentials provided will allow me to login here
 
 # Authenticating to the internal web portal
 
+![](Pasted%20image%2020261218181332.png)
+
+Once logging in i get the flag
+
 
 
 
