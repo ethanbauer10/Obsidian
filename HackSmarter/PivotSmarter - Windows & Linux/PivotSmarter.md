@@ -119,8 +119,6 @@ evil-winrm-py PS C:\Users\j.smith\Documents>
 
 I now have access as this user over winrm, i could now try to setup a tunnel
 
-As per the scope of the lab, it looks like i move directly into the web server
-
-
+As per the scope of the lab, it looks like i move directly into the web server 
 
 
