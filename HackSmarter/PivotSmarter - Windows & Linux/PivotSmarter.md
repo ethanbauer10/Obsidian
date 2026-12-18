@@ -93,6 +93,8 @@ SMB         10.1.158.235    445    EC2AMAZ-IIE0STR  [+] EC2AMAZ-IIE0STR\j.smith:
 
 I can auth using those credentials
 
+There is limited access on shares with `j.smith` only having read on `IPC$`
+
 ```python
 ❯❯❯ nxc winrm ws.lab -u j.smith -p 'HackSmarter123'
 WINRM       10.1.158.235    5985   EC2AMAZ-IIE0STR  [*] Windows Server 2022 Build 20348 (name:EC2AMAZ-IIE0STR) (domain:EC2AMAZ-IIE0STR) 
@@ -100,6 +102,8 @@ WINRM       10.1.158.235    5985   EC2AMAZ-IIE0STR  [+] EC2AMAZ-IIE0STR\j.smith:
 ```
 
 This user can winrm
+
+# WINRM access as `j.smith` on the windows server
 
 
 
