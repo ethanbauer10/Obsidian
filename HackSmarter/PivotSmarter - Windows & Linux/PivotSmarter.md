@@ -123,6 +123,8 @@ As per the scope of the lab, it looks like i move directly into the web server
 
 # Using ligolo-ng to pivot into the web server
 
-So as previously established i can reach the web server from my machien bu
+So as previously established i can reach the web server from my machine but only SSH and not the web service
+
+
 
 
