@@ -22,3 +22,11 @@ t.ramsbey
 HackSmarter123321123
 ```
 
+# Enumeration
+## Open ports
+### windows workstation
+```python
+
+```
+
+### web server
