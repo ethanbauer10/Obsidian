@@ -189,6 +189,12 @@ Discovered open port 22/tcp on 10.1.150.165
 
 Now scanning this again i can see i can now reach port 80
 
+# Access to the web server
+
+![](Pasted%20image%2020261218180438.png)
+
+As seen here i can now access the webserver
+
 
 
 
