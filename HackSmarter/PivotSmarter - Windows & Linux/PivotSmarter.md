@@ -56,6 +56,16 @@ Nmap done: 1 IP address (1 host up) scanned in 66.30 seconds
 ```python
 ❯❯❯ nmap -p- --min-rate=1000 -sT -Pn web.lab -vv
 
+Nmap scan report for web.lab (10.1.150.165)
+Host is up, received user-set (0.094s latency).
+Scanned at 2026-12-18 17:17:08 GMT for 128s
+Not shown: 65534 filtered tcp ports (no-response)
+PORT   STATE SERVICE REASON
+22/tcp open  ssh     syn-ack
 
+Read data files from: /usr/share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 127.61 seconds
 ```
+
+And just like the objective says i cant
 
