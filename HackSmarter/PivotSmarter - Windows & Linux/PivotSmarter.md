@@ -24,9 +24,36 @@ HackSmarter123321123
 
 # Enumeration
 ## Open ports
-### windows workstation
+### Windows server
+```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn ws.lab -vv
+
+Host is up, received user-set (0.094s latency).
+Scanned at 2026-12-18 17:15:05 GMT for 66s
+Not shown: 65520 closed tcp ports (conn-refused)
+PORT      STATE SERVICE       REASON
+135/tcp   open  msrpc         syn-ack
+139/tcp   open  netbios-ssn   syn-ack
+445/tcp   open  microsoft-ds  syn-ack
+3389/tcp  open  ms-wbt-server syn-ack
+5357/tcp  open  wsdapi        syn-ack
+5985/tcp  open  wsman         syn-ack
+47001/tcp open  winrm         syn-ack
+49664/tcp open  unknown       syn-ack
+49665/tcp open  unknown       syn-ack
+49666/tcp open  unknown       syn-ack
+49667/tcp open  unknown       syn-ack
+49668/tcp open  unknown       syn-ack
+49669/tcp open  unknown       syn-ack
+49670/tcp open  unknown       syn-ack
+49671/tcp open  unknown       syn-ack
+
+Read data files from: /usr/share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 66.30 seconds
+```
+
+### Web server
 ```python
 
 ```
 
-### web server
