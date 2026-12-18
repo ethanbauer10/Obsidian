@@ -182,6 +182,13 @@ So ill create the interface on my attackbox proxy, then add the routing info, th
 ```python
 ❯❯❯ nmap -p- --min-rate=1000 -sT -Pn web.lab -vv
 
+Scanning web.lab (10.1.150.165) [65535 ports]
+Discovered open port 80/tcp on 10.1.150.165
+Discovered open port 22/tcp on 10.1.150.165
 ```
+
+Now scanning this again i can see i can now reach port 80
+
+
 
 
