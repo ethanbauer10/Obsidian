@@ -83,6 +83,16 @@ root@web.lab: Permission denied (publickey).
 
 It is key based auth on the webserver
 
+# Testing credentials on the windows server
+
+```python
+❯❯❯ nxc smb ws.lab -u j.smith -p 'HackSmarter123'                           
+SMB         10.1.158.235    445    EC2AMAZ-IIE0STR  [*] Windows Server 2022 Build 20348 x64 (name:EC2AMAZ-IIE0STR) (domain:EC2AMAZ-IIE0STR) (signing:False) (SMBv1:False)
+SMB         10.1.158.235    445    EC2AMAZ-IIE0STR  [+] EC2AMAZ-IIE0STR\j.smith:HackSmarter123 
+```
+
+I can auth using those credentials
+
 
 
 
