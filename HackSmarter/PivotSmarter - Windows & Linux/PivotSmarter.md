@@ -230,6 +230,12 @@ by Ben "epi" Risher 🤓                 ver: 2.14.0
 200      GET      363l      961w    10671c http://web.lab/index.html
 ```
 
+![](Pasted%20image%2020261218181219.png)
+
+Maybe the credentials provided will allow me to login here
+
+# Authenticating to the internal web portal
+
 
 
 
