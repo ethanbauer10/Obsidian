@@ -195,6 +195,8 @@ Now scanning this again i can see i can now reach port 80
 
 As seen here i can now access the webserver
 
+But the next step will be to exploit this server in some way, this is because i can already reach SSH and i know its key based auth
+
 
 
 
