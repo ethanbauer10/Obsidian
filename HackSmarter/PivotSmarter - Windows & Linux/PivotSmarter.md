@@ -197,6 +197,39 @@ As seen here i can now access the webserver
 
 But the next step will be to exploit this server in some way, this is because i can already reach SSH before and i know its key based auth
 
+# Feroxbuster on the internal web application
+
+```python
+❯❯❯ feroxbuster -u http://web.lab/ -C 404,403 -t 10 --dont-filter -x html                                                                          
+                                                                                                                                                                                                                                    
+ ___  ___  __   __     __      __         __   ___
+|__  |__  |__) |__) | /  `    /  \ \_/ | |  \ |__
+|    |___ |  \ |  \ | \__,    \__/ / \ | |__/ |___
+by Ben "epi" Risher 🤓                 ver: 2.14.0
+───────────────────────────┬──────────────────────
+ 🎯  Target Url            │ http://web.lab/
+ 🚩  In-Scope Url          │ web.lab
+ 🚀  Threads               │ 10
+ 📖  Wordlist              │ /usr/share/feroxbuster/raft-medium-directories.txt
+ 💢  Status Code Filters   │ [404, 403]
+ 💥  Timeout (secs)        │ 7
+ 🦡  User-Agent            │ feroxbuster/2.14.0
+ 💉  Config File           │ /etc/feroxbuster/ferox-config.toml
+ 🔎  Extract Links         │ true
+ 💲  Extensions            │ [html]
+ 🏁  HTTP methods          │ [GET]
+ 🤪  Filter Wildcards      │ false
+ 🔃  Recursion Depth       │ 4
+───────────────────────────┴──────────────────────
+ 🏁  Press [ENTER] to use the Scan Management Menu™
+──────────────────────────────────────────────────
+200      GET       22l      105w     5952c http://web.lab/icons/ubuntu-logo.png
+200      GET      363l      961w    10671c http://web.lab/
+200      GET        0l        0w        0c http://web.lab/auth.php
+200      GET        5l       31w      423c http://web.lab/login.html
+200      GET      363l      961w    10671c http://web.lab/index.html
+```
+
 
 
 
