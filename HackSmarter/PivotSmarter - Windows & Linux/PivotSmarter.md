@@ -127,6 +127,17 @@ So as previously established i can reach the web server from my machine but only
 
 https://github.com/nicocha30/ligolo-ng/releases
 
+```python
+evil-winrm-py PS C:\ProgramData> upload agent.exe .
+Uploading /home/kali/hsm/pivotsmarter/agent.exe: 7.06MB [00:30, 240kB/s]                                                                                                                                                           
+[+] File uploaded successfully as: C:\ProgramData\agent.exe
+evil-winrm-py PS C:\ProgramData>
+```
 
+So first ill upload the agent the windows server via winrm
+
+```python
+
+```
 
 
