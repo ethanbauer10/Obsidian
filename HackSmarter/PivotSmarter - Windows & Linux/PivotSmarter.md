@@ -81,6 +81,8 @@ Warning: Permanently added 'web.lab' (ED25519) to the list of known hosts.
 root@web.lab: Permission denied (publickey).
 ```
 
-It
+It is key based auth on the webserver
+
+
 
 
