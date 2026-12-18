@@ -67,5 +67,20 @@ Read data files from: /usr/share/nmap
 Nmap done: 1 IP address (1 host up) scanned in 127.61 seconds
 ```
 
-And just like the objective says i cant
+And just like the objective says i cant reach port 80 from my attackbox, this confirms that my initial access will be through the windows server
+
+# SSH (22) (Web server)
+
+```python
+❯❯❯ ssh root@web.lab                        
+The authenticity of host 'web.lab (10.1.150.165)' can't be established.
+ED25519 key fingerprint is: SHA256:GT15RrGhypKXCy63l0tvrpKxu+n39vbX7SHmCszICzs
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'web.lab' (ED25519) to the list of known hosts.
+root@web.lab: Permission denied (publickey).
+```
+
+It
+
 
