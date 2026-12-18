@@ -54,6 +54,8 @@ Nmap done: 1 IP address (1 host up) scanned in 66.30 seconds
 
 ### Web server
 ```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn web.lab -vv
+
 
 ```
 
