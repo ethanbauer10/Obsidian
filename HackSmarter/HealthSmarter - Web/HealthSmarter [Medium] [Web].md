@@ -94,5 +94,9 @@ And now i have a logon
 
 After using the creds i am brought here
 
+![](Pasted%20image%2020261219232803.png)
+
+A successful logon shows the redirect
+
 
 
