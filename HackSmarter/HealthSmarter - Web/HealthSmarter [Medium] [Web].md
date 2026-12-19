@@ -100,3 +100,6 @@ A successful logon shows the redirect
 
 Once the session is retrieved it then uses that session to make a GET request to `/mfa.html` 
 
+![](Pasted%20image%2020261219233007.png)
+
+Then a GET request to the API once again 
