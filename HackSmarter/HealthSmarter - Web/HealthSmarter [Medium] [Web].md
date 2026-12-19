@@ -105,5 +105,18 @@ Once the session is retrieved it then uses that session to make a GET request to
 Then a GET request to the API once again 
 
 ```python
-
+❯❯❯ curl -X POST 'http://healthsmarter.hsm/api/session-info' -H 'Cookie: connect.sid=s%3AuVYrtIzqt_NXIDRhJYKefhlCVpuX7oJW.Fn5nYwd6Ilqy8bSkV7Emm5eDDE%2Fj%2FP0LfFVlS5qlX94' --data '{"username":"m.thompson@healthsmarter.hsm","name":"Marcus Thompson","role":"Patient","mfaVerified":true}' 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /api/session-info</pre>
+</body>
+</html>
 ```
+
+From this point i attempted to try and override the `mfaVerified` value to true to bypass this but this failed!
+
