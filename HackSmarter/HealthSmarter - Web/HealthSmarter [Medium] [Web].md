@@ -40,3 +40,7 @@ I have been provided with both a username and password list
 
 The landing page is a login form
 
+![](Pasted%20image%2020261219231026.png)
+
+On attempting a login request i see it makes a request to an API
+
