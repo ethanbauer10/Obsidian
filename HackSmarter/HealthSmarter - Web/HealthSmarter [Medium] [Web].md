@@ -36,3 +36,7 @@ Key based auth, more secure
 
 I have been provided with both a username and password list
 
+![808](Pasted%20image%2020261219230937.png)
+
+The landing page is a login form
+
