@@ -46,3 +46,5 @@ On attempting a login request i see it makes a request to an API
 
 # Brute force on logon portal
 
+Ill attempt a brute force using the user and password list given to me
+
