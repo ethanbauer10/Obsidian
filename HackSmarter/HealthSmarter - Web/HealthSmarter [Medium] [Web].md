@@ -84,5 +84,15 @@ ________________________________________________
 :: Progress: [90000/90000] :: Job [1/1] :: 237 req/sec :: Duration: [0:04:23] :: Errors: 0 ::
 ```
 
-So ill include the URL in the request making sure to use POST then set the content type, from there ill simply include both wordlists along with their placeholders, then filter out size 77, since that is 
+So ill include the URL in the request making sure to use POST then set the content type, from there ill simply include both wordlists along with their placeholders, then filter out size 77, since that is the response size of invalid logons
+
+And now i have a logon
+
+# MFA bypass
+
+![815](Pasted%20image%2020261219232733.png)
+
+After using the creds i am brought here
+
+
 
