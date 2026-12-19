@@ -3,3 +3,7 @@ Health Smarter is releasing a new portal for patients and employees to manage ap
 
 After searching for breached credentials on DeHashed, you have identified a list of potential usernames and passwords, which are attached below.
 
+# Open ports
+```python
+
+```
