@@ -98,5 +98,5 @@ After using the creds i am brought here
 
 A successful logon shows the redirect
 
-
+Once the session is retrieved it then uses that session to make a GET request to `/mfa.html` 
 
