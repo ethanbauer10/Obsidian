@@ -33,3 +33,6 @@ root@10.0.16.113: Permission denied (publickey).
 Key based auth, more secure
 
 # HTTP (80)
+
+I have been provided with both a username and password list
+
