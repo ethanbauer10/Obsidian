@@ -5,5 +5,7 @@ After searching for breached credentials on DeHashed, you have identified a list
 
 # Open ports
 ```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn 10.0.16.113 -vv
+
 
 ```
