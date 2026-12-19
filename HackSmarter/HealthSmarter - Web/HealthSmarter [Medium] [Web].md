@@ -7,5 +7,29 @@ After searching for breached credentials on DeHashed, you have identified a list
 ```python
 ❯❯❯ nmap -p- --min-rate=1000 -sT -Pn 10.0.16.113 -vv
 
+Nmap scan report for 10.0.16.113
+Host is up, received user-set (0.093s latency).
+Scanned at 2026-12-19 23:00:19 GMT for 61s
+Not shown: 65533 closed tcp ports (conn-refused)
+PORT   STATE SERVICE REASON
+22/tcp open  ssh     syn-ack
+80/tcp open  http    syn-ack
 
+Read data files from: /usr/share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 61.66 seconds
 ```
+
+# SSH (22)
+```python
+❯❯❯ ssh root@10.0.16.113                               
+The authenticity of host '10.0.16.113 (10.0.16.113)' can't be established.
+ED25519 key fingerprint is: SHA256:2czT+apyDRwKEjeSk/H5GAFyqLzDCPm6agO7oxVPRIw
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '10.0.16.113' (ED25519) to the list of known hosts.
+root@10.0.16.113: Permission denied (publickey).
+```
+
+Key based auth, more secure
+
+# HTTP (80)
