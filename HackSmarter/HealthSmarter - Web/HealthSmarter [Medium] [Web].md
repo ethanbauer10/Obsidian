@@ -122,5 +122,9 @@ From this point i attempted to try and override the `mfaVerified` value to true 
 
 So now i want to attempt another brute force, it looks like the code expires from what the error messages say if you wait to long on that page, however the session is not invalidated, so technically it should still be possible to logon even after said 'expiry', but it is likely after 'expiry' the code changes, which may make this hard to brute force
 
+## Auth Flow
 
+```python
+POST to /api/login -
+```
 
