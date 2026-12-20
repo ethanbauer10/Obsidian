@@ -195,7 +195,9 @@ After submitting a the request i see this, maybe a chance for session hijacking 
 
 ![](Pasted%20image%2020261220003612.png)
 
-This is what tha 
+This is what that request looks like
+
+
 
 
 
