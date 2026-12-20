@@ -261,6 +261,12 @@ Ill start a server on my machine
 
 Then i get a response
 
+```python
+echo '<base64 response>' | base64 -d | tee admin.html
+```
+
+Ill then put this output into a html page
+
 
 
 
