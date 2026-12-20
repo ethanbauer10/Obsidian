@@ -137,5 +137,38 @@ Some things ive noticed so far:
 - I cannot POST to /api/session-info to overwrite `mfaVerified`
 
 ```python
-
+❯❯❯ feroxbuster -u http://healthsmarter.hsm/ --dont-filter -C 404 -x html
+                                                                                                              
+ ___  ___  __   __     __      __         __   ___
+|__  |__  |__) |__) | /  `    /  \ \_/ | |  \ |__
+|    |___ |  \ |  \ | \__,    \__/ / \ | |__/ |___
+by Ben "epi" Risher 🤓                 ver: 2.14.0
+───────────────────────────┬──────────────────────
+ 🎯  Target Url            │ http://healthsmarter.hsm/
+ 🚩  In-Scope Url          │ healthsmarter.hsm
+ 🚀  Threads               │ 50
+ 📖  Wordlist              │ /usr/share/feroxbuster/raft-medium-directories.txt
+ 💢  Status Code Filters   │ [404]
+ 💥  Timeout (secs)        │ 7
+ 🦡  User-Agent            │ feroxbuster/2.14.0
+ 💉  Config File           │ /etc/feroxbuster/ferox-config.toml
+ 🔎  Extract Links         │ true
+ 💲  Extensions            │ [html]
+ 🏁  HTTP methods          │ [GET]
+ 🤪  Filter Wildcards      │ false
+ 🔃  Recursion Depth       │ 4
+───────────────────────────┴──────────────────────
+ 🏁  Press [ENTER] to use the Scan Management Menu™
+──────────────────────────────────────────────────
+302      GET        1l        4w       33c http://healthsmarter.hsm/ => http://healthsmarter.hsm/login.html
+301      GET       10l       15w      153c http://healthsmarter.hsm/css => http://healthsmarter.hsm/css/
+403      GET        1l        3w       23c http://healthsmarter.hsm/admin.html
+200      GET      326l      742w     7034c http://healthsmarter.hsm/css/style.css
+200      GET       91l      248w     3663c http://healthsmarter.hsm/login.html
+403      GET        1l        3w       23c http://healthsmarter.hsm/Admin.html
+403      GET        1l        3w       23c http://healthsmarter.hsm/ADMIN.html
+302      GET        1l        4w       33c http://healthsmarter.hsm/dashboard.html => http://healthsmarter.hsm/login.html
+302      GET        1l        4w       33c http://healthsmarter.hsm/Dashboard.html => http://healthsmarter.hsm/login.html
 ```
+
+After running feroxbuster i see `dashboard.html`, and since i get assigned a session after entering the v
