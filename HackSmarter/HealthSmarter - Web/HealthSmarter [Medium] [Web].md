@@ -228,7 +228,14 @@ Ill start the server, ill then use the payload it gives me and send the request
 [Sun Dec 20 00:37:39 2026] 10.0.16.113:57440 Closing
 ```
 
-Then a few seconds later i get the admin accessing my ticket
+Then a few seconds later i get the admin accessing my ticket which renders the javascript that force the connection back to me
+
+But the session is not being exfiltrated
+
+![](Pasted%20image%2020261220005326.png)
+
+The sessions have the `httponly` flag set
+
 
 
 
