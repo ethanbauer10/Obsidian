@@ -267,6 +267,12 @@ echo '<base64 response>' | base64 -d | tee admin.html
 
 Ill then put this output into a html page
 
+```python
+❯❯❯ chromium admin.html
+```
+
+Then ill open the file in chromium, and turn off javascript to stop it redirecting to `/login.html`
+
 
 
 
