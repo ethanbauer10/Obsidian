@@ -173,7 +173,8 @@ by Ben "epi" Risher 🤓                 ver: 2.14.0
 
 After running feroxbuster i see `dashboard.html`, and since i get assigned a session after entering the valid creds its possible i can just go to `dashboard.html`
 
-![](Pasted%20image%2020261220002728.png)
+![944](Pasted%20image%2020261220002728.png)
 
 I have bypasses MFA
 
+This is a simple case of broken access control, and it comes down to the fact i am 
