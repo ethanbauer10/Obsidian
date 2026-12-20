@@ -234,7 +234,9 @@ But the session is not being exfiltrated
 
 ![](Pasted%20image%2020261220005326.png)
 
-The sessions have the `httponly` flag set
+The sessions have the `httponly` flag set, this is causing the issue
+
+
 
 
 
