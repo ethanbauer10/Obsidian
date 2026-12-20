@@ -132,5 +132,6 @@ So now i want to attempt another brute force, it looks like the code expires fro
 
 Somce things ive noticed so far:
 - Eventually the code generated expires, suggesting a new one is made
-- 
+- Code expires very fast, making it hard to brute force
+- everytime /mfa.html is loaded the js 
 
