@@ -128,3 +128,8 @@ So now i want to attempt another brute force, it looks like the code expires fro
 POST to /api/login -> session ID in response -> session ID used to GET /mfa.html -> js in /mfa.html pulls from /api/session-info to check if mfa verified already
 ```
 
+1. POST to /api/login
+2. session ID in response
+3. session ID used to GET /mfa.html
+4. js in /mfa.html pulls from /api/session-info to check if mfa verified already
+5. 
