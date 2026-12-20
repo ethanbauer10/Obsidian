@@ -136,3 +136,6 @@ Some things ive noticed so far:
 - everytime /mfa.html is loaded the js in the page runs which pulls from /api/session-info, which most of the time returns a `304 not modified` since the `mfaVerified` value is still false
 - I cannot POST to /api/session-info to overwrite `mfaVerified`
 
+```python
+
+```
