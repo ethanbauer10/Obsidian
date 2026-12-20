@@ -132,4 +132,7 @@ POST to /api/login -> session ID in response -> session ID used to GET /mfa.html
 2. session ID in response
 3. session ID used to GET /mfa.html
 4. js in /mfa.html pulls from /api/session-info to check if mfa verified already
-5. 
+5. if not a code will need to be inputted to be sent to /api/mfa/verify via POST
+
+
+
