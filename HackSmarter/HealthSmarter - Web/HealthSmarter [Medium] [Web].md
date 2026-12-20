@@ -133,5 +133,6 @@ So now i want to attempt another brute force, it looks like the code expires fro
 Somce things ive noticed so far:
 - Eventually the code generated expires, suggesting a new one is made
 - Code expires very fast, making it hard to brute force
-- everytime /mfa.html is loaded the js in the page runs which pulls from /api/session-info, which most of the time returns a `304 not modified` 
+- everytime /mfa.html is loaded the js in the page runs which pulls from /api/session-info, which most of the time returns a `304 not modified` since the `mfaVerified` value is still false
+- 
 
