@@ -124,15 +124,13 @@ So now i want to attempt another brute force, it looks like the code expires fro
 
 ## Auth Flow
 
-```python
-POST to /api/login -> session ID in response -> session ID used to GET /mfa.html -> js in /mfa.html pulls from /api/session-info to check if mfa verified already
-```
-
 1. POST to /api/login
 2. session ID in response
 3. session ID used to GET /mfa.html
 4. js in /mfa.html pulls from /api/session-info to check if mfa verified already
 5. if not a code will need to be inputted to be sent to /api/mfa/verify via POST
 
-
+Somce things ive noticed so far:
+- Eventually the code generated expires, suggesting a new one is made
+- 
 
