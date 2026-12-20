@@ -273,6 +273,10 @@ Ill then put this output into a html page
 
 Then ill open the file in chromium, and turn off javascript to stop it redirecting to `/login.html`
 
+![](Pasted%20image%2020261220012430.png)
+
+And now i have the final flag
+
 
 
 
