@@ -187,5 +187,9 @@ On the page there is limited functionality, however there is this support functi
 
 ![](Pasted%20image%2020261220003402.png)
 
-It is also worth noting i cant use this same session toac
+It is also worth noting i cant use this same session to access `/admin.html` 
+
+![](Pasted%20image%2020261220003512.png)
+
+After submitting a the request 
 
