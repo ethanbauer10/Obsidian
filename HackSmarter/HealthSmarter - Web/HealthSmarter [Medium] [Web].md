@@ -177,4 +177,7 @@ After running feroxbuster i see `dashboard.html`, and since i get assigned a ses
 
 I have bypasses MFA
 
-This is a simple case of broken access control, and it comes down to the fact i am 
+This is a simple case of broken access control, and it comes down to the fact i am given a session the moment i input valid creds, this session gets me access to `/mfa.html` but also `dashboard.html` allowing me to bypass mfa entirely
+
+
+
