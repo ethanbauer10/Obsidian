@@ -179,5 +179,13 @@ I have bypasses MFA
 
 This is a simple case of broken access control, and it comes down to the fact i am given a session the moment i input valid creds, this session gets me access to `/mfa.html` but also `dashboard.html` allowing me to bypass mfa entirely
 
-# Access to the portal as 
+# Access to the portal as the admin
+
+![](Pasted%20image%2020261220003319.png)
+
+On the page there is limited functionality, however there is this support function
+
+![](Pasted%20image%2020261220003402.png)
+
+It is also worth noting i cant use this same session toac
 
