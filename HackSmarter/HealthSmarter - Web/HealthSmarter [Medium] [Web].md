@@ -191,5 +191,11 @@ It is also worth noting i cant use this same session to access `/admin.html`
 
 ![](Pasted%20image%2020261220003512.png)
 
-After submitting a the request 
+After submitting a the request i see this, maybe a chance for session hijacking of the admin using some javascript
+
+![](Pasted%20image%2020261220003612.png)
+
+This is what tha 
+
+
 
