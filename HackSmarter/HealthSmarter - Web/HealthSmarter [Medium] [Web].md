@@ -130,9 +130,9 @@ So now i want to attempt another brute force, it looks like the code expires fro
 4. js in /mfa.html pulls from /api/session-info to check if mfa verified already
 5. if not a code will need to be inputted to be sent to /api/mfa/verify via POST
 
-Somce things ive noticed so far:
+Some things ive noticed so far:
 - Eventually the code generated expires, suggesting a new one is made
 - Code expires very fast, making it hard to brute force
 - everytime /mfa.html is loaded the js in the page runs which pulls from /api/session-info, which most of the time returns a `304 not modified` since the `mfaVerified` value is still false
-- 
+- I cannot POST to /api/session-info to overwrite `mfaVerified`
 
