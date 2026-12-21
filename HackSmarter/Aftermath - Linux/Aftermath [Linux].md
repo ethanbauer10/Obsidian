@@ -121,6 +121,12 @@ I have found a user `maria`
 
 Ill now attempt a brute force attack using the password list
 
+After a while i get access with `maria:1qaz2wsx`
+
+![](Pasted%20image%2020261221235927.png)
+
+Now i can work on getting RCE
+
 
 
 
