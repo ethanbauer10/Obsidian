@@ -109,4 +109,13 @@ https://github.com/cytopia/smtp-user-enum
 
 Ill use SMTP to enumerate users
 
+```python
+❯❯❯ smtp-user-enum -U names.txt aftermath.hsm 25
+
+[----] flynn      550 5.1.1 <flynn>: Recipient address rejected: User unknown in local recipient table
+[----] jason      550 5.1.1 <jason>: Recipient address rejected: User unknown in local recipient table
+[----] maria      252 2.0.0 maria
+```
+
+I have found a user maria
 
