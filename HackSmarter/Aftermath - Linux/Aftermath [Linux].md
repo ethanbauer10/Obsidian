@@ -3,3 +3,15 @@ You have been assigned a penetration test against a Linux server in the client's
 
 Another team member pulled down a list of names and passwords from DeHashed... but are unsure if any of them are valid.
 
+# Enumeration
+## Open ports
+```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn 10.0.27.236 -vv
+
+
+```
+
+## Nmap
+```python
+
+```
