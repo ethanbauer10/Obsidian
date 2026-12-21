@@ -25,3 +25,17 @@ Nmap done: 1 IP address (1 host up) scanned in 64.89 seconds
 ```python
 
 ```
+
+# SSH (22)
+
+```python
+❯❯❯ ssh root@aftermath.hsm
+The authenticity of host 'aftermath.hsm (10.0.27.236)' can't be established.
+ED25519 key fingerprint is: SHA256:R/StPRfknLFY8lHlMGCWgjb34+DNGFIAvY54xfHUHrs
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'aftermath.hsm' (ED25519) to the list of known hosts.
+root@aftermath.hsm's password: 
+```
+
+Passwor
