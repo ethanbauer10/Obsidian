@@ -23,7 +23,33 @@ Nmap done: 1 IP address (1 host up) scanned in 64.89 seconds
 
 ## Nmap
 ```python
+❯❯❯ nmap -p 22,25,80 -A --min-rate=1000 -sT -Pn aftermath.hsm                                                                                                                    
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-21 17:33 +0000
+Nmap scan report for aftermath.hsm (10.0.27.236)
+Host is up (0.094s latency).
 
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.9p1 Ubuntu 3ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 a4:f0:03:80:46:18:04:53:47:2e:bf:8d:c1:9e:66:26 (ECDSA)
+|_  256 ed:38:36:53:81:bf:c3:15:a2:22:d8:cc:49:3c:63:3d (ED25519)
+25/tcp open  smtp    Postfix smtpd
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=kali
+| Subject Alternative Name: DNS:kali
+| Not valid before: 2026-03-02T19:39:52
+|_Not valid after:  2036-02-28T19:39:52
+|_smtp-commands: kali, PIPELINING, SIZE 10240000, VRFY, ETRN, STARTTLS, ENHANCEDSTATUSCODES, 8BITMIME, DSN, SMTPUTF8, CHUNKING
+80/tcp open  http    Apache httpd 2.4.52 ((Ubuntu))
+|_http-server-header: Apache/2.4.52 (Ubuntu)
+|_http-title: Home
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Linux 4.X
+OS CPE: cpe:/o:linux:linux_kernel:4.15
+OS details: Linux 4.15
+Network Distance: 3 hops
+Service Info: Host:  kali; OS: Linux; CPE: cpe:/o:linux:linux_kernel
 ```
 
 # SSH (22)
@@ -38,4 +64,5 @@ Warning: Permanently added 'aftermath.hsm' (ED25519) to the list of known hosts.
 root@aftermath.hsm's password: 
 ```
 
-Passwor
+Password based auth
+
