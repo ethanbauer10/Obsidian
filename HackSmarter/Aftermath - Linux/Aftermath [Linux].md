@@ -66,3 +66,7 @@ root@aftermath.hsm's password:
 
 Password based auth
 
+# HTTP (80)
+
+![](Pasted%20image%2020261221173907.png)
+
