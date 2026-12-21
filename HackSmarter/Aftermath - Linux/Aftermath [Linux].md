@@ -97,4 +97,11 @@ This curl command reveals the version info of the roundcube instance
 "rcversion":10509
 ```
 
-And after resea
+And after researching this i get roundcube version `1.5.9`
+
+# CVE-2025-49113
+
+This roundcube version is vulnerable to a post auth RCE
+
+
+
