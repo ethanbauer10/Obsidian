@@ -84,3 +84,9 @@ Landing page has no functionality, and nothing in the source code
 
 Looks like there is a roundcube install
 
+## Getting roundcube version
+
+```python
+❯❯❯ curl -s http://aftermath.hsm/roundcube/ | grep rcversion
+rcmail.set_env({"task":"login","standard_windows":false,"locale":"en_US","devel_mode":null,"rcversion":10509,"cookie_domain":"","cookie_path":"/","cookie_secure":false,"dark_mode_support":true,"skin":"elastic","blankpage":"skins/elastic/watermark.html","refresh_interval":60,"session_lifetime":600,"action":"","comm_path":"./?_task=login","compose_extwin":false,"date_format":"yy-mm-dd","date_format_localized":"YYYY-MM-DD","request_token":"lFZtFcwYsx89AlnBYDnJfQ5SCNSwa8LX"});
+```
