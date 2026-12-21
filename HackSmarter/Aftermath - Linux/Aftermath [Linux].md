@@ -117,7 +117,11 @@ Ill use SMTP to enumerate users
 [----] maria      252 2.0.0 maria
 ```
 
-I have found a user `maria`, this may not be the base on the roundcube instance however
+I have found a user `maria`
+
+Ill now attempt a brute force attack using the password list
+
+
 
 
 
