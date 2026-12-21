@@ -103,5 +103,7 @@ And after researching this i get roundcube version `1.5.9`
 
 This roundcube version is vulnerable to a post auth RCE
 
+So first ill have to authenticate
+
 
 
