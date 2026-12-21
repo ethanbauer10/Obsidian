@@ -121,6 +121,8 @@ I have found a user `maria`
 
 Ill now attempt a brute force attack using the password list
 
+Ill use caido to do this
+
 
 
 
