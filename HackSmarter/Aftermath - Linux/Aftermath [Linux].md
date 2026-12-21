@@ -68,5 +68,19 @@ Password based auth
 
 # HTTP (80)
 
-![](Pasted%20image%2020261221173907.png)
+![841](Pasted%20image%2020261221173907.png)
+
+Landing page has no functionality, and nothing in the source code
+
+## Feroxbuster
+
+```python
+❯❯❯ feroxbuster -u http://aftermath.hsm/ -C 404,403 --dont-filter
+
+200      GET       59l      144w     1299c http://aftermath.hsm/
+301      GET        9l       28w      318c http://aftermath.hsm/roundcube => http://aftermath.hsm/roundcube/
+301      GET        9l       28w      330c http://aftermath.hsm/roundcube/public_html => http://aftermath.hsm/roundcube/public_html/
+```
+
+Looks like there is a roundcube install
 
