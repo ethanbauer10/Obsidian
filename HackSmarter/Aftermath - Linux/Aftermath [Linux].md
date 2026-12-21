@@ -117,5 +117,5 @@ Ill use SMTP to enumerate users
 [----] maria      252 2.0.0 maria
 ```
 
-I have found a user maria
+I have found a user `maria`
 
