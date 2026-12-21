@@ -105,5 +105,8 @@ This roundcube version is vulnerable to a post auth RCE
 
 So first ill have to authenticate
 
+https://github.com/cytopia/smtp-user-enum
+
+Ill use SMTP to enumerate users
 
 
