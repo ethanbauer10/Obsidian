@@ -181,7 +181,11 @@ www-data@kali:/$
 
 I have some sudo permissions
 
+https://gtfobins.org/gtfobins/apt-get/#inherit
 
+```python
+
+```
 
 
 
