@@ -199,7 +199,49 @@ root
 
 I am now root
 
+Ill get my public key and put it in authorized keys of the root user
 
+```python
+❯❯❯ ssh root@aftermath.hsm -i /home/kali/.ssh/id_ed25519 
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-190-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Tue Dec 22 12:57:06 AM UTC 2026
+
+  System load:  0.0                Processes:             131
+  Usage of /:   39.6% of 11.21GB   Users logged in:       1
+  Memory usage: 19%                IPv4 address for eth0: 10.0.27.236
+  Swap usage:   0%
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+216 updates can be applied immediately.
+153 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+root@kali:~# 
+```
+
+I can then log in to SSH using my private key
 
 
 
