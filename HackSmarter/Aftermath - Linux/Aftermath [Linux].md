@@ -166,6 +166,13 @@ www-data@kali:/$
 
 I now have a shell
 
+```python
+www-data@kali:/$ find / -type f -name 'user.txt' 2>/dev/null
+/usr/user.txt
+```
+
+I can get the user flag
+
 # Access as root
 
 ```python
