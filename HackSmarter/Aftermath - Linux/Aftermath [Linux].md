@@ -127,7 +127,13 @@ After a while i get access with `maria:1qaz2wsx`
 
 Now i can work on getting RCE
 
+```python
+❯❯❯ penelope -p 443 
+[+] Listening for reverse shells on 0.0.0.0:443 -> 127.0.0.1 • 192.168.86.128 • 10.200.148.120
+➤  🏠 Main Menu (m) 💀 Payloads (p) 🔄 Clear (Ctrl-L) 🚫 Quit (q/Ctrl-C)
+```
 
+I first of all
 
 
 
