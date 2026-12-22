@@ -166,6 +166,21 @@ www-data@kali:/$
 
 I now have a shell
 
+# Access as root
+
+```python
+www-data@kali:/$ sudo -l
+Matching Defaults entries for www-data on kali:
+    env_reset, mail_badpass,
+    secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty
+
+User www-data may run the following commands on kali:
+    (ALL) NOPASSWD: /usr/bin/apt-get
+www-data@kali:/$ 
+```
+
+I have some sudo permissions
+
 
 
 
