@@ -133,7 +133,9 @@ Now i can work on getting RCE
 ➤  🏠 Main Menu (m) 💀 Payloads (p) 🔄 Clear (Ctrl-L) 🚫 Quit (q/Ctrl-C)
 ```
 
-I first of all
+I first of all start a listener on my machine
+
+
 
 
 
