@@ -247,6 +247,11 @@ await promise.catch(async (e) => {
 ```
 
 ```python
+✓ Success
 
+--- Logs ---
+[{"table_name":"users"},{"table_name":"tasks"},{"table_name":"comments"},{"table_name":"automations"},{"table_name":"pages"},{"table_name":"images"}]
 ```
+
+These are the table names
 
