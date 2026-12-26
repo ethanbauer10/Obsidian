@@ -293,9 +293,7 @@ These creds are apparantly for the gitea instance
 
 Using the discovered creds from the database i can log in as randy
 
-![](Pasted%20image%2020261226203557.png)
 
-The plan is to modify the `ci.yml` file to add a malicious job
 
 
 
