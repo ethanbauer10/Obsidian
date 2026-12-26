@@ -174,5 +174,28 @@ promise.catch(e => {
 });
 ```
 
-Since i have already astablished the connectio
+Since i have already established the connection string is stored as an environment variable ill check them all
+
+```python
+✓ Success
+
+--- Logs ---
+DATABASE_URL=postgresql://taskflow:Pgta5kfl0w_Pr0d!@db:5432/taskflow
+NODE_VERSION=20.20.1
+HOSTNAME=d045dd66d0b9
+YARN_VERSION=1.22.22
+SHLVL=2
+HOME=/home/sandbox
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+SANDBOX_SECRET=sandbox-shared-secret-change-in-production
+PWD=/app
+```
+
+```python
+DATABASE_URL=postgresql://taskflow:Pgta5kfl0w_Pr0d!@db:5432/taskflow
+```
+
+I have found the connection string
+
+
 
