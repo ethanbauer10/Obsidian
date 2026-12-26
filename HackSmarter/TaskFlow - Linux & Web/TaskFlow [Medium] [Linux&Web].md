@@ -42,3 +42,5 @@ Aggressive OS guesses: Linux 4.15 - 5.19 (87%)
 No exact OS matches for host (test conditions non-ideal).
 ```
 
+# SSH (22)
+
