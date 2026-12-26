@@ -301,7 +301,15 @@ I can place a reverse shell in this spot, the other highlighted function always 
 
 I now have a reverse shell!
 
+# Access as root
 
+```python
+┌─[echoes@TaskFlow]──[~]
+└─▶ id
+uid=1000(echoes) gid=1000(echoes) groups=1000(echoes),970(docker),998(wheel)
+```
+
+My user is part of the `docker` grou[]
 
 
 
