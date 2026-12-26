@@ -293,6 +293,10 @@ These creds are apparantly for the gitea instance
 
 Using the discovered creds from the database i can log in as randy
 
+![](Pasted%20image%2020261226210618.png)
+
+I can place a reverse shell in this spot, the other highlighted function always fails so ill remove it
+
 
 
 
