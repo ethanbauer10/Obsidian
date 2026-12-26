@@ -216,5 +216,5 @@ await promise.catch(async (e) => {
 })
 ```
 
-
+Now using what i know of the connection string the database and the 
 
