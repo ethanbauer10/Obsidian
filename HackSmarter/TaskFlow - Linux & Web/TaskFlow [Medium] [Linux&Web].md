@@ -197,5 +197,9 @@ DATABASE_URL=postgresql://taskflow:Pgta5kfl0w_Pr0d!@db:5432/taskflow
 
 I have found the connection string
 
+![](Pasted%20image%2020261226195919.png)
+
+So now looking on gitea i see the two users `admin` and `randy`
+
 
 
