@@ -24,5 +24,21 @@ Nmap done: 1 IP address (1 host up) scanned in 127.89 seconds
 
 ## Nmap
 ```python
+❯❯❯ nmap -p 22,80 -A --min-rate=1000 -sT -Pn 10.0.29.166    
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-26 17:30 +0000
+Nmap scan report for 10.0.29.166
+Host is up (0.094s latency).
 
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 10.5 (protocol 2.0)
+80/tcp open  http    nginx 1.30.4
+|_http-title: Did not follow redirect to http://taskflow.hsm/
+|_http-server-header: nginx/1.30.4
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Linux 4.X|5.X (87%)
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+Aggressive OS guesses: Linux 4.15 - 5.19 (87%)
+No exact OS matches for host (test conditions non-ideal).
 ```
+
