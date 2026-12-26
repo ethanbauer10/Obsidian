@@ -297,6 +297,10 @@ Using the discovered creds from the database i can log in as randy
 
 I can place a reverse shell in this spot, the other highlighted function always fails so ill remove it
 
+![](Pasted%20image%2020261226210737.png)
+
+I now have a reverse shell!
+
 
 
 
