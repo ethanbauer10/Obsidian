@@ -104,3 +104,5 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 So using a real image and hosting it the same way, i can see it render on the page too
 
+There is also an automations endpoint which stood out to me from the blog explanation
+
