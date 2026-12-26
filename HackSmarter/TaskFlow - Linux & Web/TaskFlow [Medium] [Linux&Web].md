@@ -44,3 +44,20 @@ No exact OS matches for host (test conditions non-ideal).
 
 # SSH (22)
 
+```python
+❯❯❯ ssh root@taskflow.hsm                 
+The authenticity of host 'taskflow.hsm (10.1.218.197)' can't be established.
+ED25519 key fingerprint is: SHA256:pkUpeFlkCz0zTebGMpEBNs7mj2hopn3Th92jH45o60g
+This host key is known by the following other names/addresses:
+    ~/.ssh/known_hosts:40: [hashed name]
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'taskflow.hsm' (ED25519) to the list of known hosts.
+root@taskflow.hsm's password: 
+```
+
+Password based auth, less secure
+
+# HTTP (80)
+
+![](Pasted%20image%2020261226174126.png)
+
