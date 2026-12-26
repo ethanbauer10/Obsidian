@@ -63,4 +63,13 @@ Password based auth, less secure
 
 So in terms of the functionality on the page, there is a login and signup and also a blog
 
-The blogs give some interesting context on the technologies run
+The blogs give some interesting context on the technologies running here
+
+The login page has no overly verbose error messages that reveal valid users
+
+Its also not vulnerable to SQLi
+
+![](Pasted%20image%2020261226175631.png)
+
+Ill create an account and login
+
