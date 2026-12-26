@@ -102,3 +102,5 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 ![](Pasted%20image%2020261226181504.png)
 
+So using a real image and hosting it the same way, i can see it render on the page too
+
