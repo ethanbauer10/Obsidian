@@ -61,3 +61,5 @@ Password based auth, less secure
 
 ![](Pasted%20image%2020261226174126.png)
 
+So in terms of the functionality on the page, there is a login and signup and also a blog
+
