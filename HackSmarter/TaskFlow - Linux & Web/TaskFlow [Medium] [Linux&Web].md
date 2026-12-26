@@ -152,5 +152,9 @@ module.exports = pool
 
 The connection string looks to be a environment variable
 
+Its also using `pool`
+
+> A pool in Node.js is a **cache of reusable database connections** that are borrowed per request and returned afterward, avoiding the cost of opening a new connection each time
+
 
 
