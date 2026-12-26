@@ -150,5 +150,7 @@ pool.on('error', (err) => {
 module.exports = pool
 ```
 
+The connection string looks to be a environment variable
+
 
 
