@@ -81,3 +81,13 @@ There is a blog about `image embedding` on the markdown pages, this gave me the 
 
 This is confirmed XSS
 
+![](Pasted%20image%2020261226181236.png)
+
+```python
+❯❯❯ python3 -m http.server 80
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+10.200.105.170 - - [26/Dec/2026 18:12:14] code 404, message File not found
+10.200.105.170 - - [26/Dec/2026 18:12:14] "GET /test.txt HTTP/1.1" 404 -
+```
+
+I can reach
