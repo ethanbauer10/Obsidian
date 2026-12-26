@@ -92,3 +92,13 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 I can reach my web server using XSS
 
+![](Pasted%20image%2020261226181443.png)
+
+```python
+❯❯❯ python3 -m http.server 80
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+10.200.105.170 - - [26/Dec/2026 18:14:25] "GET /sample.png HTTP/1.1" 200 -
+```
+
+![](Pasted%20image%2020261226181504.png)
+
