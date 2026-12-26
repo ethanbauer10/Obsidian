@@ -63,3 +63,4 @@ Password based auth, less secure
 
 So in terms of the functionality on the page, there is a login and signup and also a blog
 
+The blogs give some interesting context on the technologies run
