@@ -337,8 +337,25 @@ sh-5.3#
 I now have access as root
 
 ```python
-
+sh-5.3# ls -la
+total 32
+drwxr-x---  6 root root 4096 Sep 10 20:45 .
+dr-xr-xr-x 17 root root 4096 Sep 27 14:19 ..
+lrwxrwxrwx  1 root root    9 Mar 26  2026 .bash_history -> /dev/null
+drwxr-xr-x  3 root root 4096 Mar 26  2026 .bun
+drwx------  3 root root 4096 Sep 10 18:51 .cache
+drwx------  3 root root 4096 Mar 24  2026 .gnupg
+lrwxrwxrwx  1 root root    9 Mar 26  2026 .lesshst -> /dev/null
+lrwxrwxrwx  1 root root    9 Mar 26  2026 .python_history -> /dev/null
+drwx------  2 root root 4096 Mar 24  2026 .ssh
+-rw-rw-rw-  1 root root 3073 Sep 10 20:45 .viminfo
+-r--------  1 root root   38 Sep 10 20:57 root.txt
+sh-5.3# cat root.txt
 ```
+
+Now i have full access to the root directory
+
+
 
 
 
