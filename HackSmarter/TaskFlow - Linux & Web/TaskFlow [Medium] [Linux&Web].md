@@ -289,5 +289,9 @@ These creds are apparantly for the gitea instance
 
 # Access to the gitea instance
 
+![](Pasted%20image%2020261226202632.png)
+
+Using the discovered creds from the database i can log in as randy
+
 
 
