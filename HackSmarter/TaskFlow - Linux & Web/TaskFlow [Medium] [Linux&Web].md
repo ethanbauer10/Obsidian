@@ -77,3 +77,7 @@ Ill create an account and login
 
 There is a blog about `image embedding` on the markdown pages, this gave me the idea to try XSS here using the image tags
 
+![](Pasted%20image%2020261226180857.png)
+
+This is confirmed XSS
+
