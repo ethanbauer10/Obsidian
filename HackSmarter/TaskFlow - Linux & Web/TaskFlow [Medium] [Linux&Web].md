@@ -108,7 +108,7 @@ There is also an automations endpoint which stood out to me from the blog explan
 
 # Remote Code Execution through `/automations`
 
-![](Pasted%20image%2020261226194309.png)
+![](Pasted%20image%2020261226194402.png)
 
-Ill do some research on the 
+Ill do some research on the vm module and 
 
