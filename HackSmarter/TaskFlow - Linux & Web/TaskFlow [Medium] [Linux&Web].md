@@ -311,6 +311,21 @@ uid=1000(echoes) gid=1000(echoes) groups=1000(echoes),970(docker),998(wheel)
 
 My user is part of the `docker` group
 
+```python
+docker images
+                                                                                          i Info →   U  In Use
+IMAGE                                                       ID             DISK USAGE   CONTENT SIZE   EXTRA
+bitnami/git:latest                                          e1d8c8b3fe0d       1.26GB          347MB        
+ghcr.io/actions/test-ubuntu-git:main.20240221.114913.703z   c596ff4dc901        308MB         88.2MB        
+node:20-alpine                                              b88333c42c23        194MB         48.7MB        
+oven/bun:1-alpine                                           7ed9f74c326d        153MB         44.8MB    U   
+postgres:16-alpine                                          20edbde7749f        395MB          111MB    U   
+taskflow-sandbox:latest                                     6b611c6db80b        209MB         50.3MB    U   
+ubuntu/squid:latest                                         6a097f68bae7        303MB         70.3MB   
+```
+
+Ill list the docker images
+
 
 
 
