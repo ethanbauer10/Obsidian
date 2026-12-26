@@ -309,7 +309,9 @@ I now have a reverse shell!
 uid=1000(echoes) gid=1000(echoes) groups=1000(echoes),970(docker),998(wheel)
 ```
 
-My user is part of the `docker` grou[]
+My user is part of the `docker` group
+
+
 
 
 
