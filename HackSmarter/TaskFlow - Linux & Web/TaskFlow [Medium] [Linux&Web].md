@@ -73,3 +73,7 @@ Its also not vulnerable to SQLi
 
 Ill create an account and login
 
+![](Pasted%20image%2020261226180809.png)
+
+There is a blog about `image embedding` on the markdown pages, this gave me the idea to try XSS here using the image tags
+
