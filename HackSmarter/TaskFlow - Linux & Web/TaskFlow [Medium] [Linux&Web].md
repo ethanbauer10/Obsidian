@@ -110,5 +110,10 @@ There is also an automations endpoint which stood out to me from the blog explan
 
 ![](Pasted%20image%2020261226194402.png)
 
-Ill do some research on the vm module and 
+Ill do some research on the vm module and find some POCs, and with the help of AI i can make the modifications to get RCE
+
+> This is a docker container with no connection to anything, so there is no point in trying a reverse shell
+
+
+
 
