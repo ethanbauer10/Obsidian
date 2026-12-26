@@ -285,5 +285,9 @@ await promise.catch(async (e) => {
 randy:R4ndyFr33worK!2025
 ```
 
-These creds are apparantl
+These creds are apparantly for the gitea instance
+
+# Access to the gitea instance
+
+
 
