@@ -287,11 +287,15 @@ randy:R4ndyFr33worK!2025
 
 These creds are apparantly for the gitea instance
 
-# Access to the gitea instance
+# Reverse shell
 
 ![](Pasted%20image%2020261226202632.png)
 
 Using the discovered creds from the database i can log in as randy
+
+![](Pasted%20image%2020261226203557.png)
+
+The plan is to modify the `ci.yml` file to add a malicious job
 
 
 
