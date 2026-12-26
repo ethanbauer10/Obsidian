@@ -282,6 +282,8 @@ await promise.catch(async (e) => {
 ```
 
 ```python
-randy:
+randy:R4ndyFr33worK!2025
 ```
+
+These creds are apparantl
 
