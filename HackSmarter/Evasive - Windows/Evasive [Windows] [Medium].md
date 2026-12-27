@@ -82,3 +82,12 @@ Network Distance: 3 hops
 Service Info: Host: winserver01.hs; OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
 
+# SMB (445)
+
+Null auth is disabled!
+
+The guest account is enabled, i can use this to enuemrate
+
+```python
+
+```
