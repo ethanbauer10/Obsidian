@@ -545,7 +545,9 @@ SMB         10.1.28.11      445    WINSERVER01      [*] Windows Server 2022 Buil
 SMB         10.1.28.11      445    WINSERVER01      [+] Winserver01\alfonso:D2RE6xBc2pBO 
 ```
 
-As seen here the stored cred
+As seen here the stored cred is for alfonso
+
+
 
 
 
