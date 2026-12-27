@@ -429,7 +429,9 @@ https://github.com/lypd0/DeadPotato
 
 I could try to use the built in potato BOFs in adaptix but i have not had a good experience with those in the past
 
-The other option is to 
+The other option is to drop the file on disk and execute it on disk, which would require some obfuscation and an upload
+
+
 
 
 
