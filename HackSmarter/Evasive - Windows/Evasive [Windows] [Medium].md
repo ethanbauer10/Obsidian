@@ -154,7 +154,7 @@ Now that i have compromised this user i think the next step is to maybe send a m
 
 # Compromising `alfonso`
 
-So since windows defender is enabled, ill try a staged payload, the exe will reach out to my webserver then load shellcode into memory to get me a beacon
+So since windows defender is enabled, ill pull out my c2 framework of choice, adaptix!
 
 ![](Pasted%20image%2020261227173358.png)
 
