@@ -540,6 +540,10 @@ old/hex : b696c77e178a0cdd8c39c20aa2912444a2e44dc2095946c07f95ea11cb7fcb72ec2e5a
 I can also get the password for `alfonso`
 
 ```python
+
+```
+
+```python
 ❯❯❯ nxc smb winserver01.hs -u 'alfonso' -p 'D2RE6xBc2pBO'      
 SMB         10.1.28.11      445    WINSERVER01      [*] Windows Server 2022 Build 20348 x64 (name:WINSERVER01) (domain:Winserver01) (signing:False) (SMBv1:False)
 SMB         10.1.28.11      445    WINSERVER01      [+] Winserver01\alfonso:D2RE6xBc2pBO 
