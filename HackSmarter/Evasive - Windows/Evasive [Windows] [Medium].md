@@ -367,4 +367,14 @@ Now going to this in my browser i have a working shell
 +--- Task [938219ad] closed ----------------------------------------------------------+
 ```
 
-Using my beacon ill make a copy of the beacon payload since i am not sure if the user will have access to the 
+Using my beacon ill make a copy of the beacon payload since i am not sure if the user will have access to the `C:/Windows/Tasks/mail/` path
+
+![](Pasted%20image%2020261227183834.png)
+
+Then using the web shell ill execute it from the new path
+
+![](Pasted%20image%2020261227183905.png)
+
+![](Pasted%20image%2020261227183916.png)
+
+I now have a beacon as the 
