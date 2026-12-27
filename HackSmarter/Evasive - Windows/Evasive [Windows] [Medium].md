@@ -350,3 +350,9 @@ Now the file is uploaded
 
 # Using the web shell
 
+![](Pasted%20image%2020261227182327.png)
+
+Now going to this in my browser i have a working shell
+
+![](Pasted%20image%2020261227182357.png)
+
