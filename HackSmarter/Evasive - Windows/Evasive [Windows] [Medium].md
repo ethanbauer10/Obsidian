@@ -429,5 +429,7 @@ https://github.com/lypd0/DeadPotato
 
 I could try to use the built in potato BOFs in adaptix but i have not had a good experience with those in the past
 
-So i could try this with execute assembly as well, this would execute in memory, but unlike other C2s like cobalt strike adaptix spawns under the current process so if d
+So i could try this with execute assembly as well, this would execute in memory, but unlike other C2s like cobalt strike, adaptix spawns the process from execute-assembly under the current process so if defender were to catch it, it would kill the beacon all together whi
+
+
 
