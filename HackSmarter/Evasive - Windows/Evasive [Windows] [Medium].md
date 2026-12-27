@@ -160,5 +160,7 @@ So since windows defender is enabled, ill try a staged payload, the exe will rea
 
 Ill start by making a listener on port 443 in adaptix
 
+Then ill generate my shellcode from this listener
+
 
 
