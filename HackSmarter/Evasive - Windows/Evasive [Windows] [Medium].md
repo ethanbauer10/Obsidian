@@ -566,6 +566,8 @@ Now i need to answer the last question in the lab, to do this ill try to RDP as 
 
 And now i can answer the last question
 
+So with that that is full system compromise, with a SYSTEM beacon
+
 
 
 
