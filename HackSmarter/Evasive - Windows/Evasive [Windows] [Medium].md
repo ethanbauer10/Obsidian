@@ -252,5 +252,24 @@ This file contains the answer to the first question on the lab page but nothing 
 
 In documents there is a `.kdbx` file and a powershell script
 
+```python
++--- Task [c3dfa557] closed ----------------------------------------------------------+
+
+[27/12 17:57:25] ethan [df939dce] beacon > cat mail.ps1
+[27/12 17:57:25] [*] Task: read file
+[27/12 17:57:31] [*] Agent called server, sent [25 bytes]
+[27/12 17:57:31] [+] 'mail.ps1' file content:
+while ($true) {
+    # Place your commands or actions here
+    cd C:\Windows\Tasks\mail\; .\mail.exe
+    Start-Sleep -Seconds 60
+}
+
++--- Task [df939dce] closed ----------------------------------------------------------+
+```
+
+The script is not that interesting
+
+But ill download the keepass database
 
 
