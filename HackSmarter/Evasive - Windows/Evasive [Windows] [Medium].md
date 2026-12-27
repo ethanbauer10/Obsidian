@@ -156,3 +156,9 @@ Now that i have compromised this user i think the next step is to maybe send a m
 
 So since windows defender is enabled, ill try a staged payload, the exe will reach out to my webserver then load shellcode into memory to get me a beacon
 
+![](Pasted%20image%2020261227173358.png)
+
+Ill start by making a listener on port 443 in adaptix
+
+
+
