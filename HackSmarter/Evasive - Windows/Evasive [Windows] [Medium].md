@@ -162,5 +162,7 @@ Ill start by making a listener on port 443 in adaptix
 
 Then ill generate my shellcode from this listener
 
+https://github.com/TeneBrae93/kairos_evader
 
+Now i have the shellcode ill use this tool
 
