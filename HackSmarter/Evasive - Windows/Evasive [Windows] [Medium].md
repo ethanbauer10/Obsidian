@@ -191,5 +191,7 @@ https://kairos-sec.com
 
 Ill setup a virtual environment then install the requirements and run the tool to get the exe
 
+```python
 
+```
 
