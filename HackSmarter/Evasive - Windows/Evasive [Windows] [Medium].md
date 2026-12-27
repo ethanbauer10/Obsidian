@@ -314,4 +314,6 @@ C:\inetpub\wwwroot BUILTIN\Users:(CI)(OI)C
 +--- Task [554a2a98] closed ----------------------------------------------------------+
 ```
 
-I have write access to the web root, i sho
+I have write access to the web root, i should be able to write a .aspx shell here and get a web shell
+
+
