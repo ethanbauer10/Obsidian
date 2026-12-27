@@ -423,4 +423,5 @@ SeIncreaseWorkingSetPrivilege Increase a process working set                    
 
 So now i can just use my favorite potato attack
 
-# Deadpotato leads to `NT AUTHORITY\ SYSTEM`
+# Deadpotato leads to `SYSTEM`
+
