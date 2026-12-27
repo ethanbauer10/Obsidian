@@ -89,5 +89,17 @@ Null auth is disabled!
 The guest account is enabled, i can use this to enuemrate
 
 ```python
-
+❯❯❯ nxc smb winserver01.hs -u 'Guest' -p '' --shares
+SMB         10.1.28.11      445    WINSERVER01      [*] Windows Server 2022 Build 20348 x64 (name:WINSERVER01) (domain:Winserver01) (signing:False) (SMBv1:False)
+SMB         10.1.28.11      445    WINSERVER01      [+] Winserver01\Guest: 
+SMB         10.1.28.11      445    WINSERVER01      [*] Enumerated shares
+SMB         10.1.28.11      445    WINSERVER01      Share           Permissions     Type       Remark
+SMB         10.1.28.11      445    WINSERVER01      -----           -----------     ----       ------
+SMB         10.1.28.11      445    WINSERVER01      ADMIN$                          DISKTREE   Remote Admin
+SMB         10.1.28.11      445    WINSERVER01      C$                              DISKTREE   Default share
+SMB         10.1.28.11      445    WINSERVER01      docs            READ            DISKTREE   
+SMB         10.1.28.11      445    WINSERVER01      IPC$            READ            IPC        Remote IPC
 ```
+
+I have read on `docs` and `IPC$`
+
