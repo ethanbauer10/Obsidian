@@ -437,7 +437,11 @@ The other option is to drop the file on disk and execute it on disk, which would
 [27/12 19:54:21] [*] Agent called server, sent [2.27 Mb]
 ```
 
-So ill use `execute-assembly` to 
+So ill use `execute-assembly` to execute it in memory and ill just re run the updater i put on there earlier
+
+![](Pasted%20image%2020261227195604.png)
+
+And jis
 
 
 
