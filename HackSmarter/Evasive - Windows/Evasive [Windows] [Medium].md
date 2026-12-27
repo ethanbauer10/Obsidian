@@ -9,6 +9,8 @@ Here are some of the rules of engagement:
 # Enumeration
 ## Open ports
 ```python
+❯❯❯ nmap -p- --min-rate=1000 -sT -Pn 10.1.28.11 -vv
+
 
 ```
 
