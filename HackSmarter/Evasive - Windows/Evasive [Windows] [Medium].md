@@ -425,3 +425,9 @@ So now i can just use my favorite potato attack
 
 # Deadpotato leads to `SYSTEM`
 
+https://github.com/lypd0/DeadPotato
+
+I could try to use the built in potato BOFs in adaptix but i have not had a good experience with those in the past
+
+
+
