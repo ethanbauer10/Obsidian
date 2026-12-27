@@ -233,3 +233,24 @@ Then i get a beacon
 
 There is a pdf on this users desktop
 
+This file contains the answer to the first question on the lab page but nothing more
+
+```python
++--- Task [a92a325b] closed ----------------------------------------------------------+
+[27/12 17:56:18] [+] Listing 'C:\Users\alfonso\Documents'
+ Type     Size           Last Modified         Name
+ ----     ---------      ----------------      ----
+ dir                     12/10/2025 21:21      My Music
+ dir                     12/10/2025 21:21      My Pictures
+ dir                     12/10/2025 21:21      My Videos
+          2.37 Kb        12/10/2025 22:16      Database.kdbx
+          0.39 Kb        12/10/2025 21:22      desktop.ini
+          0.13 Kb        12/10/2025 21:24      mail.ps1
+
++--- Task [c3dfa557] closed ----------------------------------------------------------+
+```
+
+In documents there is a `.kdbx` file and a powershell script
+
+
+
