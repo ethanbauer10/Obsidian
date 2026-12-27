@@ -192,6 +192,10 @@ https://kairos-sec.com
 Ill setup a virtual environment then install the requirements and run the tool to get the exe
 
 ```python
-
+❯❯❯ sendEmail -f roger@winserver01.hs -t alfonso@winserver01.hs -u 'Expected EXE' -m 'Here is the EXE you wanted' -a updater.exe -s winserver01.hs:25 -xu roger@winserver01.hs -xp 'NewUser2025!'
+Dec 27 17:42:58 localhost sendEmail[58652]: Email was sent successfully!
 ```
 
+Ill send the email
+
+![](Pasted%20image%2020261227174339.png)
