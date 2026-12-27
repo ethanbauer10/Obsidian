@@ -43,6 +43,42 @@ Nmap done: 1 IP address (1 host up) scanned in 67.09 seconds
 
 ## Nmap
 ```python
+❯❯❯ nmap -p 25,80,110,135,139,143,445,587,3389,5985 -A --min-rate=1000 -sT -Pn 10.1.28.11                                          
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-27 17:15 +0000
+Nmap scan report for 10.1.28.11
+Host is up (0.094s latency).
 
+PORT     STATE SERVICE       VERSION
+25/tcp   open  smtp          hMailServer smtpd
+| smtp-commands: winserver01.hs, SIZE 20480000, AUTH LOGIN PLAIN, HELP
+|_ 211 DATA HELO EHLO MAIL NOOP QUIT RCPT RSET SAML TURN VRFY
+80/tcp   open  http          Microsoft IIS httpd 10.0
+|_http-server-header: Microsoft-IIS/10.0
+|_http-title: IIS Windows Server
+| http-methods: 
+|_  Potentially risky methods: TRACE
+110/tcp  open  pop3          hMailServer pop3d
+|_pop3-capabilities: TOP UIDL USER
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+143/tcp  open  imap          hMailServer imapd
+|_imap-capabilities: IMAP4 ACL QUOTA completed CAPABILITY OK SORT CHILDREN IDLE RIGHTS=texkA0001 NAMESPACE IMAP4rev1
+445/tcp  open  microsoft-ds?
+587/tcp  open  smtp          hMailServer smtpd
+| smtp-commands: winserver01.hs, SIZE 20480000, AUTH LOGIN PLAIN, HELP
+|_ 211 DATA HELO EHLO MAIL NOOP QUIT RCPT RSET SAML TURN VRFY
+3389/tcp open  ms-wbt-server Microsoft Terminal Services
+| ssl-cert: Subject: commonName=Winserver01
+| Not valid before: 2026-12-26T17:09:58
+|_Not valid after:  2027-06-27T17:09:58
+|_ssl-date: 2026-12-27T17:16:26+00:00; 0s from scanner time.
+5985/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Microsoft Windows Server 2016 (94%), Microsoft Windows Server 2022 (93%), Microsoft Windows 11 24H2 - 25H2 (93%), Microsoft Windows Server 2012 R2 (91%), Microsoft Windows 10 1703 or Windows 11 21H2 - 23H2 (90%), Microsoft Windows 11 24H2 (89%), Microsoft Windows Server 2019 (89%), Microsoft Windows Server 2012 (88%), Microsoft Windows 10 1703 (87%), Microsoft Windows Server 2012 Data Center (87%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 3 hops
+Service Info: Host: winserver01.hs; OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
 
