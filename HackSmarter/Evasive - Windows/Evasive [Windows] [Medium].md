@@ -164,5 +164,7 @@ Then ill generate my shellcode from this listener
 
 https://github.com/TeneBrae93/kairos_evader
 
-Now i have the shellcode ill use this tool
+Now i have the shellcode ill use this tool to pack the shellcode into an exe then AES encrypt it to bypass signature detections
+
+This tool should work as its made more recently than the labs release 
 
