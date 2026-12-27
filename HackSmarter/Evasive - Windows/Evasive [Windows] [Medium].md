@@ -441,7 +441,7 @@ So ill use `execute-assembly` to execute it in memory and ill just re run the up
 
 ![](Pasted%20image%2020261227195604.png)
 
-And jis
+And just as i thought this kills my IIS user beacon, this is becuase execute assembly, unlike cobalt strike, spawns the proccess (in this cas)
 
 
 
