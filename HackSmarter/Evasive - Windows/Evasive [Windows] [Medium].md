@@ -154,3 +154,5 @@ Now that i have compromised this user i think the next step is to maybe send a m
 
 # Compromising `alfonso`
 
+So since windows defender is enabled, ill try a staged payload, the exe will reach out to my webserver then load shellcode into memory to get me a beacon
+
