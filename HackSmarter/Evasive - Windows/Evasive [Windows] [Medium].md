@@ -348,7 +348,7 @@ Ill download this to my machine then upload it through the beacon
 
 Now the file is uploaded
 
-# Using the web shell
+# Using the web shell to get a beacon as `IIS APPPOOL`
 
 ![](Pasted%20image%2020261227182327.png)
 
@@ -378,4 +378,46 @@ Then using the web shell ill execute it from the new path
 ![](Pasted%20image%2020261227183916.png)
 
 I now have a beacon as the `iis apppool` user
+
+And by default this user has SeImpersonate
+
+```python
++--- Task [17eee15f] closed ----------------------------------------------------------+
+
+[27/12 18:41:07] ethan [89771802] beacon > whoami
+[27/12 18:41:07] [*] BOF implementation: whoami /all
+[27/12 18:41:09] [*] Agent called server, sent [6.56 Kb]
+[27/12 18:41:09] [+] BOF output
+
+UserName		SID
+====================== ====================================
+IIS APPPOOL\DefaultAppPool	S-1-5-82-3006700770-424185619-1745488364-794895919-4004696415
+
+
+GROUP INFORMATION                                 Type                     SID                                          Attributes               
+================================================= ===================== ============================================= ==================================================
+Mandatory Label\High Mandatory Level              Label                    S-1-16-12288                                  Mandatory group, Enabled by default, Enabled group, 
+Everyone                                          Well-known group         S-1-1-0                                       Mandatory group, Enabled by default, Enabled group, 
+BUILTIN\Users                                     Alias                    S-1-5-32-545                                  Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\SERVICE                              Well-known group         S-1-5-6                                       Mandatory group, Enabled by default, Enabled group, 
+CONSOLE LOGON                                     Well-known group         S-1-2-1                                       Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\Authenticated Users                  Well-known group         S-1-5-11                                      Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\This Organization                    Well-known group         S-1-5-15                                      Mandatory group, Enabled by default, Enabled group, 
+BUILTIN\IIS_IUSRS                                 Alias                    S-1-5-32-568                                  Mandatory group, Enabled by default, Enabled group, 
+LOCAL                                             Well-known group         S-1-2-0                                       Mandatory group, Enabled by default, Enabled group, 
+
+
+Privilege Name                Description                                       State                         
+============================= ================================================= ===========================
+SeAssignPrimaryTokenPrivilege Replace a process level token                     Disabled                      
+SeIncreaseQuotaPrivilege      Adjust memory quotas for a process                Disabled                      
+SeAuditPrivilege              Generate security audits                          Disabled                      
+SeChangeNotifyPrivilege       Bypass traverse checking                          Enabled                       
+SeImpersonatePrivilege        Impersonate a client after authentication         Enabled                       
+SeCreateGlobalPrivilege       Create global objects                             Enabled                       
+SeIncreaseWorkingSetPrivilege Increase a process working set                    Disabled
+[27/12 18:41:09] [+] BOF finished
+
++--- Task [89771802] closed ----------------------------------------------------------+
+```
 
