@@ -134,4 +134,9 @@ There is two .pdf files here
 
 ![720](Pasted%20image%2020261227172420.png)
 
-Mention of a 
+Mention of an exe
+
+![736](Pasted%20image%2020261227172455.png)
+
+Found a default password
+
