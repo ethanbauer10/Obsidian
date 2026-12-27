@@ -316,4 +316,8 @@ C:\inetpub\wwwroot BUILTIN\Users:(CI)(OI)C
 
 I have write access to the web root, i should be able to write a .aspx shell here and get a web shell
 
+# Planting web shell in web root
 
+https://github.com/tennc/webshell/blob/master/fuzzdb-webshell/asp/cmd.aspx
+
+Ill download this to my machi
