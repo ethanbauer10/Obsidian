@@ -320,4 +320,5 @@ I have write access to the web root, i should be able to write a .aspx shell her
 
 https://github.com/tennc/webshell/blob/master/fuzzdb-webshell/asp/cmd.aspx
 
-Ill download this to my machi
+Ill download this to my machine then upload it through the beacon
+
