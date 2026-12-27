@@ -6,3 +6,14 @@ Here are some of the rules of engagement:
 1. The mail component is equipped with an anti-bruteforce mechanism. Do not get locked out as this will trip up an alert and the operation is over.
 2. Defender is on and up-to-date
 
+# Enumeration
+## Open ports
+```python
+
+```
+
+## Nmap
+```python
+
+```
+
