@@ -453,7 +453,12 @@ So ill make deadpotato into shellcode
 Flags:
 - `-i` for input file
 - `-o` for output file
-- 
+- `-f` Output format. 1=Binary (default), 2=Base64, 3=C, 4=Ruby, 5=Python, 6=Powershell, 7=C#, 8=Hex
+- `-a` Architecture: 1=x86, 2=amd64, 3=both (default)
+
+```python
+
+```
 
 
 
