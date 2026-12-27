@@ -562,6 +562,10 @@ As seen here the stored cred is for alfonso
 
 Now i need to answer the last question in the lab, to do this ill try to RDP as `alfonso`
 
+![](Pasted%20image%2020261227202900.png)
+
+And now i can answer the last question
+
 
 
 
