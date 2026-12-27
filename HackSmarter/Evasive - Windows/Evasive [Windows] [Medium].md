@@ -421,3 +421,6 @@ SeIncreaseWorkingSetPrivilege Increase a process working set                    
 +--- Task [89771802] closed ----------------------------------------------------------+
 ```
 
+So now i can just use my favorite potato attack
+
+# Deadpotato leads to `NT AUTHORITY\ SYSTEM`
