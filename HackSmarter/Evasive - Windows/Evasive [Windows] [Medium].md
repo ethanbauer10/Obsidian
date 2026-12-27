@@ -279,6 +279,6 @@ Database:$keepass$*4*600000*c9d9f39a*0*0*0*d19640b80d6b75b4e457adea81686d49c1c82
 
 Ill use the john tool to generate a crackable hash for this database
 
-```python
+But this hash does not crack
 
-```
+
