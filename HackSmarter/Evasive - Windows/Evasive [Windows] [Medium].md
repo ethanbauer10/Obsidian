@@ -441,7 +441,9 @@ So ill use `execute-assembly` to execute it in memory and ill just re run the up
 
 ![](Pasted%20image%2020261227195604.png)
 
-And just as i thought this kills my IIS user beacon, this is becuase execute assembly, unlike cobalt strike, spawns the proccess (in this cas)
+And just as i thought this kills my IIS user beacon, this is because execute assembly, unlike cobalt strike, spawns the proccess (in this case deadpotato.exe) under the parent (in this case updater.exe) so it flags the deadpotato which also kills the updater process
+
+
 
 
 
