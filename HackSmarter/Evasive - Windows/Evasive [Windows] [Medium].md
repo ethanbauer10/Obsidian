@@ -150,4 +150,7 @@ SMB         10.1.28.11      445    WINSERVER01      [+] Winserver01\roger:NewUse
 
 So the password used in the pdf wasnt correct but simply changing the year allows me to auth as `roger`
 
-Now that i have compromised this user i think the next step is to maybe send a malicio
+Now that i have compromised this user i think the next step is to maybe send a malicious exe to `alfonso`
+
+# Compromising `alfonso`
+
