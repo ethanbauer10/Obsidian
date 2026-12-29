@@ -27,9 +27,29 @@ Nmap done: 1 IP address (1 host up) scanned in 66.20 seconds
 
 ## Nmap
 ```python
+❯❯❯ nmap -p 80,5985 -A --min-rate=2000 -Pn -sT 10.129.6.67                               
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-29 17:01 +0000
+Nmap scan report for 10.129.6.67
+Host is up (0.014s latency).
 
+PORT     STATE SERVICE VERSION
+80/tcp   open  http    Microsoft IIS httpd 10.0
+|_http-title: Did not follow redirect to http://eloquia.htb/
+|_http-server-header: Microsoft-IIS/10.0
+5985/tcp open  http    Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|10 (97%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (97%), Microsoft Windows 10 1903 - 22H2 (91%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
 
+Its running IIS 10.0 which is vulnerable to NemesIIS, but this is unintended as this exploit was discovered after the machines release
 # HTTP (80)
 
 ![](Pasted%20image%2020261229170326.png)
