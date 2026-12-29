@@ -169,6 +169,6 @@ The middle 4 are the most interesting, the first is just the request to the logi
 
 There is a report feature on the published articles, this could be a way of getting the article in front of the admin to trigger the XSS
 
-So if i can craft an xss payload that redirects them to the 
+So if i can craft an xss payload that redirects them to the oauth endpoint
 
 
