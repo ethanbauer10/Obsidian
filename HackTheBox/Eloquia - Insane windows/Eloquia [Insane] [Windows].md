@@ -64,3 +64,4 @@ There is a few bits of functionality here:
 - Contact
 - Article search / Article visit (Uses URL parameter)
 
+Ill register
