@@ -165,6 +165,8 @@ Now i have a working payload i need to figure out how i can weaponize this
 
 Ill proxy the process of me logging in with qooqle
 
-The middle 4 are the most interesting, the first is just the request to the login page
+The middle 4 are the most interesting, the first is just the request to the login page, and the last request is the get request to the page after login
+
+
 
 
