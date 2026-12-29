@@ -203,7 +203,9 @@ I have published a test article to capture the request needed to create an artic
 
 So after logging in as the other user in an unproxyed tab ill get the session id and csrf token from dev tools and place it in the captured requests for create article and report article
 
-So now once i start the exploit i can get the new code from caidos intercept and stop the automatic redirect then place it in the payload inside the captured request to create articles with the other users session ID and csrf token, once its created the response will give a article number, ill then place this number inside the other captured re
+So now once i start the exploit i can get the new code from caidos intercept and stop the automatic redirect then place it in the payload inside the captured request to create articles with the other users session ID and csrf token, once its created the response will give a article number, ill then place this number inside the other captured request to report this new created article with the payload inside, meaning the admin is the first one to use the code
+
+
 
 
 
