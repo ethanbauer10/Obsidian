@@ -100,6 +100,12 @@ Mitigations: Debian has released fixed packages (DLA-4242-1 for bullseye, 1.8.3-
 
 https://thecybersecguru.com/exploits/cve-2025-2336-angularjs-xss-fix/
 
+After some research of the technologies on the site, i find this one which is interesting and matches up with the next thing i want to test, the article editor
+
+![](Pasted%20image%2020261229192049.png)
+
+
+
 
 
 
