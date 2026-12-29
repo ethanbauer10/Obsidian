@@ -167,6 +167,8 @@ Ill proxy the process of me logging in with qooqle
 
 The middle 4 are the most interesting, the first is just the request to the login page, and the last request is the get request to the page after login
 
+There is a report feature on the published articles, this could be a way of getting the article in front of the admin to trigger the XSS
 
+So if i can craft a payload that 
 
 
