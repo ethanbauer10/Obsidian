@@ -193,7 +193,9 @@ I can do this with caidos intercept feature, this will allow me to control every
 
 Ill ensure both requests and responses are visible in intercept
 
-To do this however ill need another account in another tab that isnt being proxyed to grab the code and place it in the XSS payload 
+To do this however ill need another account in another tab that isnt being proxyed to grab the code and place it in the XSS payload then create and report the article
+
+
 
 
 
