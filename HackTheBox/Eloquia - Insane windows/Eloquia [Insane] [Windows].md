@@ -136,6 +136,8 @@ With a lot of research and with the help of AI i can craft a payload to trigger 
 <span ng-click="$event.view.alert('XSS')">DefoNotXSS</span>
 ```
 
+The downside to this payload, is that it requires a click on `DefoNotXSS`
+
 
 
 
