@@ -58,3 +58,6 @@ Going to the IP in the browser shows a redirect to this domain
 
 ![1059](Pasted%20image%2020261229170553.png)
 
+There is a few bits of functionality here:
+- Register / login
+- A
