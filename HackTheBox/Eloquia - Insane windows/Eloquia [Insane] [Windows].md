@@ -181,5 +181,5 @@ So the attack path is try to get the admin to see the article to trigger the XSS
 <span tabindex="-1" autofocus ng-focus="$event.view.location='http://eloquia.htb/accounts/oauth2/<provider>/callback/?code=<fresh-code>'">DefoNotXSS</span>
 ```
 
-So this is the payload, ill login with qooqle to get a new code, then embed this in the payload and create a new article and then report this article to get it infront of the admin 
+So this is the payload, ill login with qooqle to get a new code, then embed this in the payload and create a new article and then report this article to get it infront of the admin, they will then be redirected to the callback endpok
 
