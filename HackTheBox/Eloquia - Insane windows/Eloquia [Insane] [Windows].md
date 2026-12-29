@@ -78,5 +78,5 @@ Once logged in i can see there is a Oauth2 provider called `qooqle.htb`, once ad
 
 I can now create an account here, since my other logon will not work, then im shown this 
 
-
+Now the account is reigstered ill go back and 
 
