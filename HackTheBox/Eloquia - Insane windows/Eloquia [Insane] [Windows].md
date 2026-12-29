@@ -199,11 +199,7 @@ To do this however ill need another account in another tab that isnt being proxy
 
 Ive created another account in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
 
-I have published a test article to capture the request needed to create an article and also a request to report an article, this is becuase if i do this in another tab after publishing the article it automatically displays the article on the page which triggers the XSS on my end which invalidated the code before the admin uses it
 
-So after logging in as the other user in an unproxyed tab ill get the session id and csrf token from dev tools and place it in the captured requests for create article and report article
-
-So now once i start the exploit i can get the new code from caidos intercept and stop the automatic redirect then place it in the payload inside the captured request to create articles with the other users session ID and csrf token, once its created the response will give a article number, ill then place this number inside the other captured request to report this new created article with the payload inside, meaning the admin is the first one to use the code
 
 
 
