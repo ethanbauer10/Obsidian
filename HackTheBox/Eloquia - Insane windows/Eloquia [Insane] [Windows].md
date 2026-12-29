@@ -173,6 +173,6 @@ So if i can craft an xss payload that redirects them to the oauth endpoint `/acc
 
 This should mean i can login as the admin through qooqle 
 
-Upon clicking `Login with qooqle` it sends a GET request to `/accounts/oauth2/qooqle/authorize/`
+Upon clicking `Login with qooqle` it sends a GET request to `/accounts/oauth2/qooqle/authorize/`, this then makes a GET request to `/oauth2/authorize/?client_id=riQBUyAa4UZT3Y1z1HUf3LY7Idyu8zgWaBj4zHIi&response_type=code&redirect_uri=http://eloquia.htb/accounts/oauth2/qooqle/callback/`, this is where the authorize page is, once authorize is clicked it
 
 
