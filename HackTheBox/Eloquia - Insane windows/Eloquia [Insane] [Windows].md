@@ -197,9 +197,9 @@ To do this however ill need another account in another tab that isnt being proxy
 
 ![](Pasted%20image%2020261229212425.png)
 
-Ive created another account in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
+Ive created another account `hacker` in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
 
-
+Ill capture a create article and report article request in caido, then i need to place the session id csrf token and csrf mif
 
 
 
