@@ -116,6 +116,14 @@ Links also work
 
 ## The template injection
 
+![](Pasted%20image%2020261229193431.png)
+
+```python
+This is a test, {{7*7}}
+```
+
+There is template injection here
+
 
 
 
