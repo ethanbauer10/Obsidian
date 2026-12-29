@@ -70,3 +70,7 @@ Ill register an account on the platform and login
 
 There is quite a lot running on this site
 
+![660](Pasted%20image%2020261229174544.png)
+
+Once logged in i can see there is a Oauth2 provider called `qooqle.htb`
+
