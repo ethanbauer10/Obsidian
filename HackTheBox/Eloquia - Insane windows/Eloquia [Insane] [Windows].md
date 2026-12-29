@@ -126,6 +126,12 @@ There is template injection here
 
 ## Triggering XSS
 
+![](Pasted%20image%2020261229194456.png)
+
+![](Pasted%20image%2020261229194511.png)
+
+With a lot of research and with the help of AI i can craft a payload to trigger XSS
+
 
 
 
