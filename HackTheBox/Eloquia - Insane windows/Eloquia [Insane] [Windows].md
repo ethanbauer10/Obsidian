@@ -201,7 +201,7 @@ Ive created another account in another tab that ISNT being proxyed, this is goin
 
 I have published a test article to capture the request needed to create an article and also a request to report an article, this is becuase if i do this in another tab after publishing the article it automatically displays the article on the page which triggers the XSS on my end which invalidated the code before the admin uses it
 
-
+So after logging in as the other user in an unproxyed tab ill get the session id and csrf token and place it in the captured requests
 
 
 
