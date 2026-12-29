@@ -86,5 +86,7 @@ Now the account is reigstered ill go back connect my accounts
 
 Ill authorize this
 
+# XSS in CKEditor 5 version 41.0.0
+
 
 
