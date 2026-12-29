@@ -191,7 +191,9 @@ I can do this with caidos intercept feature, this will allow me to control every
 
 ![](Pasted%20image%2020261229212059.png)
 
-Ill ensure both 
+Ill ensure both requests and responses are visible in intercept
+
+To do this however ill need another account in another tab that isnt being proxyed to grab the code and place it in the XSS payload 
 
 
 
