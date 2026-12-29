@@ -157,7 +157,11 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 I get a request on my server
 
+Now i have a working payload i need to figure out how i can weaponize this
 
+# Chaining XSS in article creation with 
+
+![](Pasted%20image%2020261229201303.png)
 
 
 
