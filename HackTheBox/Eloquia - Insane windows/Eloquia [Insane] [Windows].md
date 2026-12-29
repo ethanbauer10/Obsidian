@@ -29,3 +29,10 @@ Nmap done: 1 IP address (1 host up) scanned in 66.20 seconds
 ```python
 
 ```
+
+# HTTP (80)
+
+![](Pasted%20image%2020261229170326.png)
+
+Going to the IP in the browser shows a redirect to this domain
+
