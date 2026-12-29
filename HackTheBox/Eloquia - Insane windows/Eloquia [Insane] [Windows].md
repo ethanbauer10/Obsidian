@@ -98,6 +98,7 @@ No official fix: AngularJS is End-of-Life; no patched version exists upstream. ‚
 
 Mitigations: Debian has released fixed packages (DLA-4242-1 for bullseye, 1.8.3-1+deb12u1 for bookworm); Ubuntu issued USN-7958-1. ‚Å† HeroDevs offers commercial NES patches (v1.9.9, v1.5.25, v1.4.16), or migrate to Angular (v2+).
 
+https://thecybersecguru.com/exploits/cve-2025-2336-angularjs-xss-fix/
 
 
 
