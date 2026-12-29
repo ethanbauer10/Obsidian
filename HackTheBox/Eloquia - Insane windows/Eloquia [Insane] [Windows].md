@@ -60,4 +60,7 @@ Going to the IP in the browser shows a redirect to this domain
 
 There is a few bits of functionality here:
 - Register / login
-- A
+- Article create (Need an account to do this)
+- Contact
+- Article search / Article visit (Uses URL parameter)
+- 
