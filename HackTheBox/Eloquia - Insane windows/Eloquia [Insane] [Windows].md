@@ -88,5 +88,17 @@ Ill authorize this
 
 At this point i cannot do anything more with this, but im thinking this may come back into it later on
 
+# AngularJS exploit (CVE-2025-2336)
+
+CVE-2025-2336 is a **Medium-severity (CVSS 4.8) sanitization bypass** in AngularJS's ngSanitize module affecting versions >=1.3.1 through 1.8.3.
+
+Issue: Improper sanitization of href and xlink:href attributes in SVG <image> elements lets attackers bypass image source restrictions, enabling content spoofing and potential DoS via oversized images (CWE-791). ⁠
+
+No official fix: AngularJS is End-of-Life; no patched version exists upstream. ⁠ Public PoC exists but exploitation rate is low (EPSS ~0.39%). ⁠
+
+Mitigations: Debian has released fixed packages (DLA-4242-1 for bullseye, 1.8.3-1+deb12u1 for bookworm); Ubuntu issued USN-7958-1. ⁠ HeroDevs offers commercial NES patches (v1.9.9, v1.5.25, v1.4.16), or migrate to Angular (v2+).
+
+
+
 
 
