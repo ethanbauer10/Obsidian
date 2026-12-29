@@ -56,3 +56,5 @@ Its running IIS 10.0 which is vulnerable to NemesIIS, but this is unintended as 
 
 Going to the IP in the browser shows a redirect to this domain
 
+![1059](Pasted%20image%2020261229170553.png)
+
