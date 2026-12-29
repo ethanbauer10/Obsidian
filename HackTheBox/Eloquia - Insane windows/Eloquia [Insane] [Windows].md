@@ -74,5 +74,9 @@ There is quite a lot running on this site
 
 Once logged in i can see there is a Oauth2 provider called `qooqle.htb`, once adding this to `/etc/hosts` i can set it up and get this screen
 
+![755](Pasted%20image%2020261229174740.png)
+
+I can now create an account here, since my other logon will not work, then im shown this 
+
 
 
