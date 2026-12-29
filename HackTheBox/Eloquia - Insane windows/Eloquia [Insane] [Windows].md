@@ -110,7 +110,9 @@ To publish an article it accepts an optional banner image, a title and the main 
 
 Ill create an article, i see it strips `<script>` tags, and further testing shows it also strips `<img>`
 
-It does allow HTML however
+It does allow HTML however, `<b>` allows me to make things bold
+
+Links also work
 
 
 
