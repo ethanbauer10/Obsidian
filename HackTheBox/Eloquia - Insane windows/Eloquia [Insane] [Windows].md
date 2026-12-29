@@ -146,6 +146,17 @@ I can modify `ng-click` to `ng-focus` to make it trigger on focus
 
 Ill adapt the payload to reach out to my webserver using `ng-focus` and also using autofocus to make this more reliable
 
+Ill create another article with this payload......
+
+```python
+❯❯❯ python3 -m http.server 80
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+10.10.14.183 - - [29/Dec/2026 20:03:52] code 404, message File not found
+10.10.14.183 - - [29/Dec/2026 20:03:52] "GET /test.txt HTTP/1.1" 404 -
+```
+
+I get a request on my server
+
 
 
 
