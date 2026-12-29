@@ -174,6 +174,7 @@ So if i can craft an xss payload that redirects them to the oauth endpoint `/acc
 This should mean i can login as the admin through qooqle 
 
 ```python
+login with qooqle -> /accounts/oauth2/qooqle/authorize/
 
 ```
 
