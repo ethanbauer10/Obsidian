@@ -195,7 +195,9 @@ Ill ensure both requests and responses are visible in intercept
 
 To do this however ill need another account in another tab that isnt being proxyed to grab the code and place it in the XSS payload then create and report the article
 
+![](Pasted%20image%2020261229212425.png)
 
+Ive created another account in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
 
 
 
