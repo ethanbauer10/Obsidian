@@ -106,7 +106,11 @@ After some research of the technologies on the site, i find this one which is in
 
 To publish an article it accepts an optional banner image, a title and the main body
 
+![](Pasted%20image%2020261229193114.png)
 
+Ill create an article, i see it strips `<script>` tags, and further testing shows it also strips `<img>`
+
+It does allow HTML however
 
 
 
