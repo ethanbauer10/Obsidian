@@ -64,4 +64,9 @@ There is a few bits of functionality here:
 - Contact
 - Article search / Article visit (Uses URL parameter)
 
-Ill register
+Ill register an account on the platform and login
+
+![](Pasted%20image%2020261229172826.png)
+
+There is quite a lot running on this site
+
