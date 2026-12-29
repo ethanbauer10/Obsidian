@@ -183,5 +183,7 @@ So the attack path is try to get the admin to see the article to trigger the XSS
 
 So this is the payload, ill login with qooqle to get a new code, then embed this in the payload and create a new article and then report this article to get it infront of the admin, they will then be redirected to the callback endpoint, linking their eloquia account to my qooqle identity
 
-The tricky part in this is that 
+The tricky part in this is that the code it single use, and the application logic automatically takes the code and logs you in
+
+I only retrieve the code after 
 
