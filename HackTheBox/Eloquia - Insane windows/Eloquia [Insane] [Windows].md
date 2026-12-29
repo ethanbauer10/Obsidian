@@ -175,6 +175,6 @@ This should mean i can login as the admin through qooqle
 
 Upon clicking `Login with qooqle` it sends a GET request to `/accounts/oauth2/qooqle/authorize/`, this then makes a GET request to `/oauth2/authorize/?client_id=riQBUyAa4UZT3Y1z1HUf3LY7Idyu8zgWaBj4zHIi&response_type=code&redirect_uri=http://eloquia.htb/accounts/oauth2/qooqle/callback/`, this is where the authorize page is, once authorize is clicked it sends the POST request to authorize it, in the response there is the code which is used to log in on `eloguia.htb`
 
-So the attack path is try to get the admin to s
+So the attack path is try to get the admin to see the article to trigger the XSS chain eventually stealing the 
 
 
