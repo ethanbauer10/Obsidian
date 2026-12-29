@@ -201,6 +201,8 @@ Ive created another account `hacker` in another tab that ISNT being proxyed, thi
 
 Ill capture a create article and report article request in caido, then i need to place the session id, csrf token and csrf middleware token of `hacker` in the requests to i can publish the malicious article and report it as well
 
+UNFINISHED
+
 
 
 
