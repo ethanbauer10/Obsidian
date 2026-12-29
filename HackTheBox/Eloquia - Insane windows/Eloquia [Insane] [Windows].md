@@ -138,6 +138,8 @@ With a lot of research and with the help of AI i can craft a payload to trigger 
 
 The downside to this payload, is that it requires a click on `DefoNotXSS`
 
+I can modify `ng-click` to `ng-focus` to make it trigger on focus
+
 
 
 
