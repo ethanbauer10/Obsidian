@@ -132,6 +132,10 @@ There is template injection here
 
 With a lot of research and with the help of AI i can craft a payload to trigger XSS
 
+```python
+<span ng-click="$event.view.alert('XSS')">DefoNotXSS</span>
+```
+
 
 
 
