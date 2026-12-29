@@ -199,9 +199,7 @@ To do this however ill need another account in another tab that isnt being proxy
 
 Ive created another account in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
 
-Ill now turn on queuing on ciado intercept
-
-
+I have published a test article to capture the request needed to create an article and also a request to 
 
 
 
