@@ -185,5 +185,7 @@ So this is the payload, ill login with qooqle to get a new code, then embed this
 
 The tricky part in this is that the code it single use, and the application logic automatically takes the code and logs you in
 
-I only retrieve the code after 
+I only retrieve the code after authorize is clicked, but after that it automatically takes the code from that response and uses it in the GET request to the callback endpoint. So ill have to do this very fast!
+
+
 
