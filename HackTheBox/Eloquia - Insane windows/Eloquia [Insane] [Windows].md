@@ -92,7 +92,7 @@ At this point i cannot do anything more with this, but im thinking this may come
 
 CVE-2025-2336 is a **Medium-severity (CVSS 4.8) sanitization bypass** in AngularJS's ngSanitize module affecting versions >=1.3.1 through 1.8.3.
 
-Issue: Improper sanitization of href and xlink:href attributes in SVG <image> elements lets attackers bypass image source restrictions, enabling content spoofing and potential DoS via oversized images (CWE-791). ⁠
+Issue: Improper sanitization of href and xlink:href attributes in SVG `<image>` elements lets attackers bypass image source restrictions, enabling content spoofing and potential DoS via oversized images (CWE-791). ⁠
 
 No official fix: AngularJS is End-of-Life; no patched version exists upstream. ⁠ Public PoC exists but exploitation rate is low (EPSS ~0.39%). ⁠
 
