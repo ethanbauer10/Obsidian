@@ -140,7 +140,9 @@ The downside to this payload, is that it requires a click on `DefoNotXSS`
 
 I can modify `ng-click` to `ng-focus` to make it trigger on focus
 
-
+```python
+<span ng-focus="$event.view.location='http://10.10.14.183/test.txt'">DefoNotXSS</span>
+```
 
 
 
