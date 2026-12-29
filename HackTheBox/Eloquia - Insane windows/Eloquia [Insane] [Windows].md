@@ -173,10 +173,6 @@ So if i can craft an xss payload that redirects them to the oauth endpoint `/acc
 
 This should mean i can login as the admin through qooqle 
 
-```python
-login with qooqle -> GET /accounts/oauth2/qooqle/authorize/
-Authorize qooqle -> GET /oauth2/authorize/?client_id=riQBUyAa4UZT3Y1z1HUf3LY7Idyu8zgWaBj4zHIi&response_type=code&redirect_uri=http://eloquia.htb/accounts/oauth2/qooqle/callback/
-Click Authorize -> POST 
-```
+
 
 
