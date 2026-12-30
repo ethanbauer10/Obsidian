@@ -269,3 +269,5 @@ python3 -m http.server 80
 
 Ill host the shellcode on my server
 
+Now im not showing my shellcode loader since i dont want it signatured by microsoft, but in there is 
+
