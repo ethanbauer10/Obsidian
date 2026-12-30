@@ -203,7 +203,7 @@ Ill create a python script that starts a server on my machine and ill use the `h
 
 ![](Pasted%20image%2020261230181528.png)
 
-Ill publish the article with this payload to redirect them to my server then immediately report it, upon reporting 
+Ill publish the article with this payload to redirect them to my server then immediately report it
 
 ```python
 ❯❯❯ python3 exploit.py
@@ -218,3 +218,11 @@ Press CTRL+C to quit
 ```
 
 Then with my server already running i can 
+
+Then ill log out of eloquia and log back in.....
+
+![](Pasted%20image%2020261230182139.png)
+
+I am now the admin
+
+# Access to 
