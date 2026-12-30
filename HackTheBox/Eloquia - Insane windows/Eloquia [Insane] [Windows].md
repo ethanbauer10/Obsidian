@@ -271,5 +271,11 @@ Ill host the shellcode on my server
 
 Now im not showing my shellcode loader since i dont want it signatured by microsoft, but in there is functionality to pull `http.x64.bin` from `http://10.10.14.183/` and load it into memory
 
-So i cannot load this DLL through a UNC path, as windows does not allows this using guest access, creds are needed and cannot be passed in `loa`
+So i cannot load this DLL through a UNC path, as windows does not allows this using guest access, creds are needed and cannot be passed in `load_extension`
+
+![770](Pasted%20image%2020261230190717.png)
+
+There is a upload feature however
+
+
 
