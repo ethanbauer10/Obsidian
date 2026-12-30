@@ -231,3 +231,7 @@ I am now the admin
 
 I now have access to the admin panel
 
+![](Pasted%20image%2020261230182353.png)
+
+This admin panel allows me to play around with SQL queries
+
