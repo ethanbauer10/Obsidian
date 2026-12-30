@@ -225,4 +225,9 @@ Then ill log out of eloquia and log back in.....
 
 I am now the admin
 
-# Access to 
+# Access to admin panel
+
+![613](Pasted%20image%2020261230182207.png)
+
+I now have access to the admin panel
+
