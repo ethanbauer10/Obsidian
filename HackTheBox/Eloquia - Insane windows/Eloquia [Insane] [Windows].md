@@ -237,3 +237,5 @@ This admin panel allows me to play around with SQL queries
 
 https://hacktricks.wiki/en/pentesting-web/sql-injection/sqlite-injection.html
 
+I can dump hashes from one table but none crack sadly
+
