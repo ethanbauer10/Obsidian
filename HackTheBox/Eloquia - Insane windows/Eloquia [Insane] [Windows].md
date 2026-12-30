@@ -199,7 +199,7 @@ To do this however ill need another account in another tab that isnt being proxy
 
 Ive created another account `hacker` in another tab that ISNT being proxyed, this is going to be the account to publish the article and place the code from the proxyed session in the XSS payload then report it
 
-Ill create a python script thas
+Ill create a python script that starts a server on my machine and ill use the `hacker` account to redirect here then 
 
 
 ![](Pasted%20image%2020261230181528.png)
