@@ -235,3 +235,5 @@ I now have access to the admin panel
 
 This admin panel allows me to play around with SQL queries
 
+https://hacktricks.wiki/en/pentesting-web/sql-injection/sqlite-injection.html
+
