@@ -271,5 +271,12 @@ Ill host the shellcode on my server
 
 Now im not showing my shellcode loader since i dont want it signatured by microsoft, but in there is functionality to pull `http.x64.bin` from `http://10.10.14.183/` and load it into memory
 
+```python
+❯❯❯ smbserver.py share $(pwd) -smb2support     
+Impacket v0.13.1 - Copyright Fortra, LLC and its affiliated companies
+```
+
+Ill also need to start an SMB server since `load_extension` will be pulled from a UNC path
+
 
 
