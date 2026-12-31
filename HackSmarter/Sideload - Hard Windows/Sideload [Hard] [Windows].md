@@ -212,5 +212,9 @@ I will target `BCrypt.dll` since this is also not a known DLL so it wont load th
 
 So to do this ill spin up Adaptix C2 and get a listener started, then ill generate some shellcode
 
-So im going to choose a multi stage process here, ill make a dll which pulls from my server
+So im going to choose a multi stage process here, ill make a dll which pulls from my server and gets an exe which will act as a stager and once executed will then pull the shellcode
+
+So i have made `http.x64.bin` this is my shellcode
+
+
 
