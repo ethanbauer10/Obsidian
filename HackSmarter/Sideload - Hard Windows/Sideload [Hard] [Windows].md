@@ -208,5 +208,7 @@ I can also get AI to pull the list for me:
 
 ![](Pasted%20image%2020261231180956.png)
 
-I will target `BCrypt.dll` sinc
+I will target `BCrypt.dll` since this is also not a known DLL so it wont load the legit one from the cache
+
+
 
