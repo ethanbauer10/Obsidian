@@ -167,4 +167,9 @@ Spring2026!
 Spring2026
 ```
 
-Ill grab some of the weak passwords, accord
+Ill grab some of the weak passwords, according to the PDF there is no account lockout, so i dont need to worry about the amount of attempts
+
+```python
+
+```
+
