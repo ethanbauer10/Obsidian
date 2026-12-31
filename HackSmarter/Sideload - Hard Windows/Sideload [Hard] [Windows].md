@@ -270,3 +270,46 @@ Then after a minute i get a request to my server that pulls the shellcode
 
 I now have a beacon as this user
 
+# Beacon as administrator
+
+```python
++--- Task [9ee6eb66] closed ----------------------------------------------------------+
+
+[31/12 22:45:34] ethan [d84af3c5] beacon > whoami
+[31/12 22:45:34] [*] BOF implementation: whoami /all
+[31/12 22:45:37] [*] Agent called server, sent [6.56 Kb]
+[31/12 22:45:37] [+] BOF output
+
+UserName		SID
+====================== ====================================
+EC2AMAZ-KQH42LS\lewis.hopkins	S-1-5-21-1147815528-3029576783-508875911-1002
+
+
+GROUP INFORMATION                                 Type                     SID                                          Attributes               
+================================================= ===================== ============================================= ==================================================
+EC2AMAZ-KQH42LS\None                              Group                    S-1-5-21-1147815528-3029576783-508875911-513  Mandatory group, Enabled by default, Enabled group, 
+Everyone                                          Well-known group         S-1-1-0                                       Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\Local account and member of Administrators groupWell-known group         S-1-5-114                                     
+BUILTIN\Administrators                            Alias                    S-1-5-32-544                                  
+BUILTIN\Users                                     Alias                    S-1-5-32-545                                  Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\INTERACTIVE                          Well-known group         S-1-5-4                                       Mandatory group, Enabled by default, Enabled group, 
+CONSOLE LOGON                                     Well-known group         S-1-2-1                                       Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\Authenticated Users                  Well-known group         S-1-5-11                                      Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\This Organization                    Well-known group         S-1-5-15                                      Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\Local account                        Well-known group         S-1-5-113                                     Mandatory group, Enabled by default, Enabled group, 
+LOCAL                                             Well-known group         S-1-2-0                                       Mandatory group, Enabled by default, Enabled group, 
+NT AUTHORITY\NTLM Authentication                  Well-known group         S-1-5-64-10                                   Mandatory group, Enabled by default, Enabled group, 
+Mandatory Label\Medium Mandatory Level            Label                    S-1-16-8192                                   Mandatory group, Enabled by default, Enabled group, 
+
+
+Privilege Name                Description                                       State                         
+============================= ================================================= ===========================
+SeChangeNotifyPrivilege       Bypass traverse checking                          Enabled                       
+SeIncreaseWorkingSetPrivilege Increase a process working set                    Disabled
+[31/12 22:45:37] [+] BOF finished
+
++--- Task [d84af3c5] closed ----------------------------------------------------------+
+```
+
+Looks like this user is in the administrators group!
+
