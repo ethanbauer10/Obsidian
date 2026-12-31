@@ -128,4 +128,13 @@ getting file \RDCMan.exe of size 68646272 as RDCMan.exe (8131.7 KiloBytes/sec) (
 
 Ill download all the files here
 
-There is nothing inte
+There is nothing interesting in the eula
+
+RDCMan is a windows sysinternal, there would be no point in reverse engineering it
+
+```python
+❯❯❯ cat notes.txt  
+Remote into the computers of Finance department to fix serial key issues
+```
+
+This is a note that probably goes along woit
