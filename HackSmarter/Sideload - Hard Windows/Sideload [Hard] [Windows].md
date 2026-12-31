@@ -212,7 +212,7 @@ I will target `DWord.dll` since this is also not a known DLL so it wont load the
 
 So to do this ill spin up Adaptix C2 and get a listener started, then ill generate some shellcode
 
-I have generate `h`
+I have generate `http.x64.exe` which is my shellcode and the final stage
 
 ```python
 ❯❯❯ python3 -m http.server 80   
@@ -227,5 +227,7 @@ Ill start the web server
 
 Then ill use my custom loader script to generate a stager in the format of an exe, this will be the second stage
 
+```python
 
+```
 
