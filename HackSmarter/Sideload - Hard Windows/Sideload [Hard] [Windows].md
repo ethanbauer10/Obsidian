@@ -36,3 +36,6 @@ SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [*] Windows 11 / Server 2025
 
 There is no SMB signing here
 
+# SMB (445)
+
+N
