@@ -313,3 +313,5 @@ SeIncreaseWorkingSetPrivilege Increase a process working set                    
 
 Looks like this user is in the administrators group!
 
+```python
+```
