@@ -216,5 +216,5 @@ So im going to choose a multi stage process here, ill make a dll which pulls fro
 
 So i have made `http.x64.bin` this is my shellcode
 
-
+Ill then make a C++ payload which will be compiled into the dll, this will pull `stager.exd`
 
