@@ -214,5 +214,13 @@ So to do this ill spin up Adaptix C2 and get a listener started, then ill genera
 
 Now ill also make a file called `stager.go` this will act as my stager, it will pull from my web server and load the shellcode into memory
 
+```python
+❯❯❯ mv stager.dll bcrypt.dll 
+```
 
+Ill also ensure the stager is named correctly
+
+```python
+
+```
 
