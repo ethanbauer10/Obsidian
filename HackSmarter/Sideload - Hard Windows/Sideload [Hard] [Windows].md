@@ -143,3 +143,5 @@ This is a note that probably goes along with RDCMan, but without creds i dont se
 
 The pdf file is interesting, only two of these findings are interesting however, the other three apply to a domain joined scenario and this machine currently isnt
 
+A weak password policy may be hinting at a password spray attack
+
