@@ -137,4 +137,8 @@ RDCMan is a windows sysinternal, there would be no point in reverse engineering 
 Remote into the computers of Finance department to fix serial key issues
 ```
 
-This is a note that probably goes along woit
+This is a note that probably goes along with RDCMan, but without creds i dont see how i can do anything with it yet
+
+![](Pasted%20image%2020261231173323.png)
+
+The p
