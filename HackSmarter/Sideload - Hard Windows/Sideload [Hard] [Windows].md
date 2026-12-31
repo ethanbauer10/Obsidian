@@ -198,5 +198,5 @@ I have write on `IT` with this user
 
 If RDCMan is being executed from the share specifically i can exploit the DLL search order by writing my own DLL to the share
 
-
+To save running procmon on a windows VM, ill research loaded DLLs when this process start
 
