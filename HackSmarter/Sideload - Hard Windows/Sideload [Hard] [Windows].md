@@ -194,5 +194,9 @@ SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IT              READ,WRITE  
 
 I have write on `IT` with this user
 
+# DLL Sideloading
+
+If RDCMan is being executed from the share specifically i can exploit the DLL search order by writing my own DLL to the share
+
 
 
