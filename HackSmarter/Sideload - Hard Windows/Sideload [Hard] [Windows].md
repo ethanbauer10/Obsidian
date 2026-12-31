@@ -145,3 +145,26 @@ The pdf file is interesting, only two of these findings are interesting however,
 
 A weak password policy may be hinting at a password spray attack
 
+# Password spray leads to user compromise
+
+```python
+❯❯❯ cat passwords.txt 
+winter2026!
+winter2026
+Winter2026!
+Winter2026
+summer2026!
+summer2026
+Summmer2026!
+Summer2026
+fall2026!
+fall2026
+Fall2026!
+Fall2026
+spring2026!
+spring2026
+Spring2026!
+Spring2026
+```
+
+Ill grab some of the weak passwords, accord
