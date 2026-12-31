@@ -102,5 +102,29 @@ lewis.hopkins
 # `IT` share
 
 ```python
+❯❯❯ smbclient //sideload.hsm/IT -U 'Guest'%''                
+Try "help" to get a list of possible commands.
+smb: \> ls
+  .                                   D        0  Mon Jan 12 03:36:47 2026
+  ..                                DHS        0  Fri Jan  9 20:05:55 2026
+  Eula.txt                            A     7490  Wed Jan  7 20:28:49 2026
+  notes.txt                           A       72  Mon Jan 12 01:46:30 2026
+  Penetration Test Results.pdf        A   100504  Wed Apr  1 20:14:54 2026
+  RDCMan.exe                          A 68646272  Wed Jan  7 20:28:49 2026
 
+		7731967 blocks of size 4096. 184845 blocks available
+smb: \> 
 ```
+
+```python
+smb: \> prompt off
+smb: \> recurse on
+smb: \> mget *
+getting file \Eula.txt of size 7490 as Eula.txt (13.5 KiloBytes/sec) (average 13.5 KiloBytes/sec)
+getting file \notes.txt of size 72 as notes.txt (0.2 KiloBytes/sec) (average 7.9 KiloBytes/sec)
+getting file \Penetration Test Results.pdf of size 100504 as Penetration Test Results.pdf (96.5 KiloBytes/sec) (average 54.2 KiloBytes/sec)
+getting file \RDCMan.exe of size 68646272 as RDCMan.exe (8131.7 KiloBytes/sec) (average 6589.1 KiloBytes/sec)
+```
+
+Ill download all the files here
+
