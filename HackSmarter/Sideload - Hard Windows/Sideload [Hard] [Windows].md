@@ -314,4 +314,23 @@ SeIncreaseWorkingSetPrivilege Increase a process working set                    
 Looks like this user is in the administrators group!
 
 ```python
++-------------------------------------------------------------------------------------+
+
+[31/12 22:48:12] ethan [8bd702db] beacon > privcheck uacstatus
+[31/12 22:48:12] [*] Task: Checks UAC Status
+[31/12 22:48:16] [*] Agent called server, sent [4.48 Kb]
+[31/12 22:48:16] [+] BOF output
+[UACSTATUS] UAC Enabled (EnableLUA): Yes
+[UACSTATUS] ConsentPromptBehaviorAdmin: 2 (Prompt for consent on secure desktop)
+[UACSTATUS] PromptOnSecureDesktop: Yes
+[UACSTATUS] Integrity Level: Medium
+[UACSTATUS] Local Admin Group Member: Yes
+[UACSTATUS] User is local admin but NOT elevated (UAC filtered token)
+[UACSTATUS] UAC bypass may be possible
+[31/12 22:48:16] [+] BOF finished
+
++--- Task [8bd702db] closed ----------------------------------------------------------+
 ```
+
+I am running with a UAC filtered token
+
