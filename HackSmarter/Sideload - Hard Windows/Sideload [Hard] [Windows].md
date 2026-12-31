@@ -14,3 +14,8 @@ As a member of the Red Team, your objective is to establish initial access by co
 
 ```
 
+# Host file setup
+
+```python
+
+```
