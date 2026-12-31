@@ -208,7 +208,7 @@ I can also get AI to pull the list for me:
 
 ![](Pasted%20image%2020261231180956.png)
 
-I will target `DWord.d` since this is also not a known DLL so it wont load the legit one from the cache
+I will target `DWord.dll` since this is also not a known DLL so it wont load the legit one from the cache
 
 So to do this ill spin up Adaptix C2 and get a listener started, then ill generate some shellcode
 
