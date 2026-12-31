@@ -72,3 +72,19 @@ SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [+] EC2AMAZ-KQH42LS\Guest:
 
 I can use this to enumerate
 
+## Shares
+```python
+❯❯❯ nxc smb sideload.hsm -u 'Guest' -p '' --shares
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [*] Windows 11 / Server 2025 Build 26100 x64 (name:EC2AMAZ-KQH42LS) (domain:EC2AMAZ-KQH42LS) (signing:False) (SMBv1:False)
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [+] EC2AMAZ-KQH42LS\Guest: 
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  [*] Enumerated shares
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  Share           Permissions     Type       Remark
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  -----           -----------     ----       ------
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  ADMIN$                          DISKTREE   Remote Admin
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  C$                              DISKTREE   Default share
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IPC$            READ            IPC        Remote IPC
+SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IT              READ            DISKTREE   
+```
+
+Read access on `IT`
+
