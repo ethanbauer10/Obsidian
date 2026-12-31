@@ -88,3 +88,19 @@ SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IT              READ        
 
 Read access on `IT`
 
+## Users
+```python
+❯❯❯ nxc smb sideload.hsm -u 'Guest' -p '' --rid-brute 20000 | grep SidTypeUser | cut -d '\' -f 2 | cut -d ' ' -f 1 | tee users.txt
+Administrator
+Guest
+DefaultAccount
+WDAGUtilityAccount
+jade.moreno
+lewis.hopkins
+```
+
+# `IT` share
+
+```python
+
+```
