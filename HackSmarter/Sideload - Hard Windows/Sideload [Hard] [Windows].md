@@ -198,5 +198,15 @@ I have write on `IT` with this user
 
 If RDCMan is being executed from the share specifically i can exploit the DLL search order by writing my own DLL to the share
 
-To save running procmon on a windows VM, ill research loaded DLLs when this process start
+To save running procmon on a windows VM, ill research loaded DLLs when this process starts
+
+I can also get AI to pull the list for me:
+
+![](Pasted%20image%2020261231180936.png)
+
+![](Pasted%20image%2020261231180946.png)
+
+![](Pasted%20image%2020261231180956.png)
+
+
 
