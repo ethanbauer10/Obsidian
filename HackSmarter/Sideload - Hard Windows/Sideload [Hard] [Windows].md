@@ -141,4 +141,5 @@ This is a note that probably goes along with RDCMan, but without creds i dont se
 
 ![](Pasted%20image%2020261231173323.png)
 
-The p
+The pdf file is interesting, only two of these findings are interesting however, the other three apply to a domain joined scenario and this machine currently isnt
+
