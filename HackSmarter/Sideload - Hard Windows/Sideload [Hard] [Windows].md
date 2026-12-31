@@ -192,5 +192,7 @@ SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IPC$            READ        
 SMB         10.0.26.97      445    EC2AMAZ-KQH42LS  IT              READ,WRITE      DISKTREE  
 ```
 
-I have wr
+I have write on `IT` with this user
+
+
 
