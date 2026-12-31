@@ -212,5 +212,5 @@ I will target `BCrypt.dll` since this is also not a known DLL so it wont load th
 
 So to do this ill spin up Adaptix C2 and get a listener started, then ill generate some shellcode
 
-
+Now ill also make a file called `stager.go` this will act as my stager, it will pull from my web server 
 
